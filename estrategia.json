@@ -1,97 +1,87 @@
 {
  "pesos": {
   "categoria": {
-   "animales": 1.47,
-   "cuerpo humano": 0.72,
+   "animales": 1.37,
+   "cuerpo humano": 0.75,
    "espacio": 1.0,
-   "historia": 1.65,
-   "ciencia cotidiana": 0.68,
-   "tecnología": 1.0,
-   "naturaleza extrema": 1.02,
-   "misterios sin resolver": 0.3
+   "historia": 1.74,
+   "ciencia cotidiana": 0.58,
+   "tecnología": 0.3,
+   "naturaleza extrema": 1.2,
+   "misterios sin resolver": 0.79
   },
   "gancho": {
-   "afirmación impactante": 0.71,
-   "dato con número sorprendente": 1.63,
-   "reto al espectador (apuesto a que no sabías...)": 0.5,
-   "contradicción (todo lo que creías sobre X es falso)": 0.91,
-   "peligro o miedo": 1.57
+   "afirmación impactante": 0.74,
+   "dato con número sorprendente": 1.05,
+   "reto al espectador (apuesto a que no sabías...)": 0.98,
+   "contradicción (todo lo que creías sobre X es falso)": 0.93,
+   "peligro o miedo": 1.24
   },
   "voz": {
-   "es-ES-AlvaroNeural": 0.99,
-   "es-ES-ElviraNeural": 1.08
+   "es-ES-AlvaroNeural": 1.06,
+   "es-ES-ElviraNeural": 1.02
   }
  },
  "lecciones": [
-  "Priorizar categorías de alto rendimiento como cuerpo humano, espacio y naturaleza extrema frente a tecnología o historia abstracta.",
-  "Utilizar exclusivamente la voz 'es-ES-ElviraNeural' para la narración, ya que domina abrumadoramente en los videos mejor posicionados.",
-  "Implementar ganchos basados en 'dato con número sorprendente' o 'peligro o miedo', evitando el gancho de 'reto al espectador' que domina en los peores vídeos.",
-  "Evitar los títulos basados en desafíos o preguntas retóricas tipo 'apuesto a que no sabías', ya que generan el peor CTR y retención.",
-  "Diseñar textos de portada cortos y directos que apelen a la curiosidad biológica o cósmica inmediata.",
-  "Mantener una duración de contenido ágil enfocada en revelaciones rápidas sobre el cuerpo humano y fenómenos cotidianos extraños."
+  "Priorizar categorías de biología corporal, anatomía extraña y espacio, evitando temas de tecnología o trucos cotidianos de dispositivos.",
+  "Utilizar preferentemente la voz 'es-ES-ElviraNeural', ya que domina abrumadoramente en el top de mejores rendimientos.",
+  "Implementar ganchos basados en 'dato con número sorprendente' o 'peligro o miedo' en lugar de afirmaciones genéricas.",
+  "Aprovechar el formato de preguntas directas sobre el funcionamiento del cuerpo humano o la naturaleza extrema.",
+  "Descartar los ganchos de contradicción ('todo lo que creías sobre X es falso') ya que mostraron un rendimiento muy bajo en los peores vídeos.",
+  "Mantener títulos cortos enfocados en curiosidades biológicas inmediatas en lugar de misterios abstractos o tecnología oculta."
  ],
  "ideas": [
   {
-   "tema": "La basura espacial en la órbita terrestre y el peligro real de colisión",
+   "tema": "La cantidad de basura espacial que orbita la Tierra y su peligro real",
    "categoria": "espacio",
-   "gancho": "peligro o miedo",
-   "voz": "es-ES-ElviraNeural"
+   "gancho": "peligro o miedo"
   },
   {
-   "tema": "Asteroides ocultos que la NASA apenas descubre a pocos días de pasar",
+   "tema": "El tamaño real de un asteroide de 300 metros comparado con la Torre Eiffel",
    "categoria": "espacio",
-   "gancho": "peligro o miedo",
-   "voz": "es-ES-ElviraNeural"
+   "gancho": "dato con número sorprendente"
   },
   {
-   "tema": "Cuántos litros de saliva produce tu cuerpo a lo largo de toda tu vida",
+   "tema": "Por qué tu cuerpo se paraliza por completo mientras duermes",
    "categoria": "cuerpo humano",
-   "gancho": "dato con número sorprendente",
-   "voz": "es-ES-ElviraNeural"
+   "gancho": "reto al espectador (apuesto a que no sabías...)"
   },
   {
-   "tema": "El tiempo exacto que el cuerpo humano puede sobrevivir sin parpadear",
-   "categoria": "cuerpo humano",
-   "gancho": "reto al espectador (apuesto a que no sabías...)",
-   "voz": "es-ES-ElviraNeural"
-  },
-  {
-   "tema": "Por qué tus ojos ven monstruos en la oscuridad absoluta",
-   "categoria": "cuerpo humano",
-   "gancho": "peligro o miedo",
-   "voz": "es-ES-ElviraNeural"
-  },
-  {
-   "tema": "El extraño animal marino que es técnicamente inmortal",
-   "categoria": "naturaleza extrema",
-   "gancho": "dato con número sorprendente",
-   "voz": "es-ES-ElviraNeural"
-  },
-  {
-   "tema": "Lo que realmente le ocurre a tu cerebro cuando te mareas en un coche",
+   "tema": "Qué le pasa exactamente a tu cerebro cuando te mareas en un coche",
    "categoria": "ciencia cotidiana",
-   "gancho": "afirmación impactante",
-   "voz": "es-ES-ElviraNeural"
+   "gancho": "afirmación impactante"
   },
   {
-   "tema": "La parte del cuerpo que sigue creciendo incluso después de que dejas de crecer",
+   "tema": "El animal marino inmortal que puede revertir su edad",
+   "categoria": "naturaleza extrema",
+   "gancho": "dato con número sorprendente"
+  },
+  {
+   "tema": "Por qué nos da hipo y qué función evolutiva extraña tenía",
    "categoria": "cuerpo humano",
-   "gancho": "dato con número sorprendente",
-   "voz": "es-ES-ElviraNeural"
+   "gancho": "reto al espectador (apuesto a que no sabías...)"
   },
   {
-   "tema": "El misterioso sonido que capta la Tierra y que los científicos no pueden explicar",
-   "categoria": "misterios sin resolver",
-   "gancho": "peligro o miedo",
-   "voz": "es-ES-ElviraNeural"
+   "tema": "El misterio del sonido más fuerte que ha registrado la humanidad",
+   "categoria": "historia",
+   "gancho": "dato con número sorprendente"
   },
   {
-   "tema": "Por qué tu corazón se acelera antes de que te des cuenta del peligro",
+   "tema": "Qué sucede en tu cerebro justo un segundo antes de estornudar",
    "categoria": "cuerpo humano",
-   "gancho": "contradicción (todo lo que creías sobre X es falso)",
-   "voz": "es-ES-ElviraNeural"
+   "gancho": "reto al espectador (apuesto a que no sabías...)"
+  },
+  {
+   "tema": "El parásito capaz de controlar la mente de otros animales",
+   "categoria": "naturaleza extrema",
+   "gancho": "peligro o miedo"
+  },
+  {
+   "tema": "Por qué algunas personas pueden mover las orejas y otras no",
+   "categoria": "animales",
+   "gancho": "reto al espectador (apuesto a que no sabías...)"
   }
  ],
- "actualizado": "2026-11-22",
+ "actualizado": "2026-11-30",
  "fuente": "estudio manual 17/11: 13 Shorts, vistas/hora"
 }
