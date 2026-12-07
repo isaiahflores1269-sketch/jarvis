@@ -23,65 +23,75 @@
   }
  },
  "lecciones": [
-  "Priorizar categorías de biología corporal, anatomía extraña y espacio, evitando temas de tecnología o trucos cotidianos de dispositivos.",
-  "Utilizar preferentemente la voz 'es-ES-ElviraNeural', ya que domina abrumadoramente en el top de mejores rendimientos.",
-  "Implementar ganchos basados en 'dato con número sorprendente' o 'peligro o miedo' en lugar de afirmaciones genéricas.",
-  "Aprovechar el formato de preguntas directas sobre el funcionamiento del cuerpo humano o la naturaleza extrema.",
-  "Descartar los ganchos de contradicción ('todo lo que creías sobre X es falso') ya que mostraron un rendimiento muy bajo en los peores vídeos.",
-  "Mantener títulos cortos enfocados en curiosidades biológicas inmediatas en lugar de misterios abstractos o tecnología oculta."
+  "Priorizar categorías de alta tracción como historia, espacio y naturaleza extrema frente a tecnología y ciencia cotidiana abstracta.",
+  "Utilizar la voz 'es-ES-ElviraNeural' en los Shorts, ya que domina abrumadoramente el top de rendimiento frente a AlvaroNeural.",
+  "Implementar ganchos basados en 'dato con número sorprendente' y 'peligro o miedo', que lideran el ranking de visualizaciones.",
+  "Evitar el gancho de contradicción ('todo lo que creías es falso') ya que ha demostrado un rendimiento extremadamente bajo en los peores videos.",
+  "Diseñar títulos y portadas centrados en respuestas corporales extrañas o amenazas espaciales directas.",
+  "Descartar temas de tecnología y anatomía sutil (como el olfato o los tendones ocultos) debido a su nulo engagement."
  ],
  "ideas": [
   {
-   "tema": "La cantidad de basura espacial que orbita la Tierra y su peligro real",
+   "titulo": "La basura espacial que amenaza con caer sobre nuestras cabezas",
    "categoria": "espacio",
-   "gancho": "peligro o miedo"
+   "gancho": "peligro o miedo",
+   "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "El tamaño real de un asteroide de 300 metros comparado con la Torre Eiffel",
-   "categoria": "espacio",
-   "gancho": "dato con número sorprendente"
-  },
-  {
-   "tema": "Por qué tu cuerpo se paraliza por completo mientras duermes",
-   "categoria": "cuerpo humano",
-   "gancho": "reto al espectador (apuesto a que no sabías...)"
-  },
-  {
-   "tema": "Qué le pasa exactamente a tu cerebro cuando te mareas en un coche",
-   "categoria": "ciencia cotidiana",
-   "gancho": "afirmación impactante"
-  },
-  {
-   "tema": "El animal marino inmortal que puede revertir su edad",
-   "categoria": "naturaleza extrema",
-   "gancho": "dato con número sorprendente"
-  },
-  {
-   "tema": "Por qué nos da hipo y qué función evolutiva extraña tenía",
-   "categoria": "cuerpo humano",
-   "gancho": "reto al espectador (apuesto a que no sabías...)"
-  },
-  {
-   "tema": "El misterio del sonido más fuerte que ha registrado la humanidad",
+   "titulo": "Por qué la Torre Eiffel se vuelve más alta en verano",
    "categoria": "historia",
-   "gancho": "dato con número sorprendente"
+   "gancho": "dato con número sorprendente",
+   "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "Qué sucede en tu cerebro justo un segundo antes de estornudar",
-   "categoria": "cuerpo humano",
-   "gancho": "reto al espectador (apuesto a que no sabías...)"
-  },
-  {
-   "tema": "El parásito capaz de controlar la mente de otros animales",
+   "titulo": "El extraño animal que puede sobrevivir a la radiación pura",
    "categoria": "naturaleza extrema",
-   "gancho": "peligro o miedo"
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "Por qué algunas personas pueden mover las orejas y otras no",
+   "titulo": "Lo que realmente le pasa a tu cuerpo cuando viajas en avión",
+   "categoria": "cuerpo humano",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-ElviraNeural"
+  },
+  {
+   "titulo": "El misterio del satélite que lleva décadas perdido en el espacio",
+   "categoria": "espacio",
+   "gancho": "peligro o miedo",
+   "voz": "es-ES-ElviraNeural"
+  },
+  {
+   "titulo": "Por qué los flamencos solo pueden comer con la cabeza al revés",
    "categoria": "animales",
-   "gancho": "reto al espectador (apuesto a que no sabías...)"
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  {
+   "titulo": "La ciudad secreta bajo tierra que resistió una guerra nuclear",
+   "categoria": "historia",
+   "gancho": "dato con número sorprendente",
+   "voz": "es-ES-ElviraNeural"
+  },
+  {
+   "titulo": "El fenómeno físico por el que el agua salada nunca se congela igual",
+   "categoria": "naturaleza extrema",
+   "gancho": "dato con número sorprendente",
+   "voz": "es-ES-ElviraNeural"
+  },
+  {
+   "titulo": "Qué pasaría si la Tierra se detuviera durante un solo segundo",
+   "categoria": "espacio",
+   "gancho": "peligro o miedo",
+   "voz": "es-ES-ElviraNeural"
+  },
+  {
+   "titulo": "El extraño motivo por el que tu cerebro te hace soñar que caes",
+   "categoria": "cuerpo humano",
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "voz": "es-ES-ElviraNeural"
   }
  ],
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-07",
  "fuente": "estudio manual 17/11: 13 Shorts, vistas/hora"
 }
