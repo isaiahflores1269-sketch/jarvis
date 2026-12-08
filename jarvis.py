@@ -169,7 +169,7 @@ def contexto_estrategia():
     if e.get("lecciones"):
         txt += "\nLECCIONES APRENDIDAS DEL CANAL (cúmplelas):\n- " + "\n- ".join(e["lecciones"][:8])
     if e.get("ideas"):
-        txt += "\nIDEAS PEDIDAS POR LA AUDIENCIA O CON POTENCIAL (elige una si encaja y no está repetida): " + " | ".join(e["ideas"][:10])
+        txt += "\nIDEAS PEDIDAS POR LA AUDIENCIA O CON POTENCIAL (elige una si encaja y no está repetida): " + " | ".join((i.get("titulo") or i.get("tema") or str(i)) if isinstance(i, dict) else str(i) for i in e["ideas"][:10])
     return txt
 
 
