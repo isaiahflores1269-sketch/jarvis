@@ -356,7 +356,7 @@
   },
   "vistas": 18,
   "likes": 0,
-  "horas": 441,
+  "horas": 453,
   "vph": 0.2
  },
  {
@@ -376,7 +376,7 @@
   },
   "vistas": 995,
   "likes": 9,
-  "horas": 435,
+  "horas": 447,
   "vph": 13.8
  },
  {
@@ -396,7 +396,7 @@
   },
   "vistas": 42,
   "likes": 0,
-  "horas": 432,
+  "horas": 444,
   "vph": 0.6
  },
  {
@@ -416,7 +416,7 @@
   },
   "vistas": 1011,
   "likes": 8,
-  "horas": 427,
+  "horas": 439,
   "vph": 14.0
  },
  {
@@ -436,7 +436,7 @@
   },
   "vistas": 51,
   "likes": 0,
-  "horas": 420,
+  "horas": 432,
   "vph": 0.7
  },
  {
@@ -456,7 +456,7 @@
   },
   "vistas": 347,
   "likes": 1,
-  "horas": 411,
+  "horas": 423,
   "vph": 4.8
  },
  {
@@ -476,7 +476,7 @@
   },
   "vistas": 1056,
   "likes": 10,
-  "horas": 411,
+  "horas": 423,
   "vph": 14.7
  },
  {
@@ -496,7 +496,7 @@
   },
   "vistas": 174,
   "likes": 3,
-  "horas": 396,
+  "horas": 408,
   "vph": 2.4
  },
  {
@@ -516,7 +516,7 @@
   },
   "vistas": 383,
   "likes": 1,
-  "horas": 393,
+  "horas": 405,
   "vph": 5.3
  },
  {
@@ -536,7 +536,7 @@
   },
   "vistas": 11,
   "likes": 0,
-  "horas": 387,
+  "horas": 399,
   "vph": 0.2
  },
  {
@@ -554,10 +554,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 292,
+  "vistas": 290,
   "likes": 3,
-  "horas": 20,
-  "vph": 14.6
+  "horas": 32,
+  "vph": 9.1
  },
  {
   "id": "NHJvzhnpOtU",
@@ -574,9 +574,9 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 16,
+  "vistas": 32,
   "likes": 1,
-  "horas": 12,
+  "horas": 24,
   "vph": 1.3
  },
  {
@@ -593,7 +593,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
-  }
+  },
+  "vistas": 944,
+  "likes": 15,
+  "horas": 18,
+  "vph": 52.9
  },
  {
   "id": "0nidNe2ytRU",
@@ -609,7 +613,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 583,
+  "likes": 18,
+  "horas": 15,
+  "vph": 39.1
  },
  {
   "id": "H8kq6BgL8aA",
@@ -622,6 +630,26 @@
   },
   "revision": {
    "gancho": 9.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 10.0
+  },
+  "vistas": 526,
+  "likes": 10,
+  "horas": 12,
+  "vph": 44.0
+ },
+ {
+  "id": "ZqdF-ZNEt7E",
+  "titulo": "La extraña verdad sobre cómo comen los flamencos",
+  "fecha": "2026-12-09 08:09",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
