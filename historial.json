@@ -376,7 +376,7 @@
   },
   "vistas": 995,
   "likes": 9,
-  "horas": 447,
+  "horas": 450,
   "vph": 13.8
  },
  {
@@ -396,7 +396,7 @@
   },
   "vistas": 42,
   "likes": 0,
-  "horas": 444,
+  "horas": 447,
   "vph": 0.6
  },
  {
@@ -416,7 +416,7 @@
   },
   "vistas": 1011,
   "likes": 8,
-  "horas": 439,
+  "horas": 442,
   "vph": 14.0
  },
  {
@@ -436,7 +436,7 @@
   },
   "vistas": 51,
   "likes": 0,
-  "horas": 432,
+  "horas": 435,
   "vph": 0.7
  },
  {
@@ -456,7 +456,7 @@
   },
   "vistas": 347,
   "likes": 1,
-  "horas": 423,
+  "horas": 426,
   "vph": 4.8
  },
  {
@@ -476,7 +476,7 @@
   },
   "vistas": 1056,
   "likes": 10,
-  "horas": 423,
+  "horas": 426,
   "vph": 14.7
  },
  {
@@ -496,7 +496,7 @@
   },
   "vistas": 174,
   "likes": 3,
-  "horas": 408,
+  "horas": 411,
   "vph": 2.4
  },
  {
@@ -516,7 +516,7 @@
   },
   "vistas": 383,
   "likes": 1,
-  "horas": 405,
+  "horas": 408,
   "vph": 5.3
  },
  {
@@ -536,7 +536,7 @@
   },
   "vistas": 11,
   "likes": 0,
-  "horas": 399,
+  "horas": 402,
   "vph": 0.2
  },
  {
@@ -556,8 +556,8 @@
   },
   "vistas": 290,
   "likes": 3,
-  "horas": 32,
-  "vph": 9.1
+  "horas": 35,
+  "vph": 8.3
  },
  {
   "id": "NHJvzhnpOtU",
@@ -576,8 +576,8 @@
   },
   "vistas": 32,
   "likes": 1,
-  "horas": 24,
-  "vph": 1.3
+  "horas": 27,
+  "vph": 1.2
  },
  {
   "id": "NqWUlepeJ2w",
@@ -596,8 +596,8 @@
   },
   "vistas": 944,
   "likes": 15,
-  "horas": 18,
-  "vph": 52.9
+  "horas": 21,
+  "vph": 45.3
  },
  {
   "id": "0nidNe2ytRU",
@@ -614,10 +614,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 583,
+  "vistas": 596,
   "likes": 18,
-  "horas": 15,
-  "vph": 39.1
+  "horas": 18,
+  "vph": 33.3
  },
  {
   "id": "H8kq6BgL8aA",
@@ -634,10 +634,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 526,
+  "vistas": 570,
   "likes": 10,
-  "horas": 12,
-  "vph": 44.0
+  "horas": 15,
+  "vph": 38.1
  },
  {
   "id": "ZqdF-ZNEt7E",
@@ -653,6 +653,22 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
+  }
+ },
+ {
+  "id": "VUmlrW6AV0M",
+  "titulo": "Cuidado con esta planta venenosa en tu casa",
+  "fecha": "2026-12-09 11:09",
+  "variante": {
+   "categoria": "naturaleza extrema",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 9.0
   }
  }
 ]
