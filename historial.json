@@ -436,7 +436,7 @@
   },
   "vistas": 51,
   "likes": 0,
-  "horas": 441,
+  "horas": 444,
   "vph": 0.7
  },
  {
@@ -456,7 +456,7 @@
   },
   "vistas": 347,
   "likes": 1,
-  "horas": 432,
+  "horas": 435,
   "vph": 4.8
  },
  {
@@ -476,7 +476,7 @@
   },
   "vistas": 1056,
   "likes": 10,
-  "horas": 432,
+  "horas": 435,
   "vph": 14.7
  },
  {
@@ -496,7 +496,7 @@
   },
   "vistas": 174,
   "likes": 3,
-  "horas": 417,
+  "horas": 420,
   "vph": 2.4
  },
  {
@@ -516,7 +516,7 @@
   },
   "vistas": 383,
   "likes": 1,
-  "horas": 414,
+  "horas": 417,
   "vph": 5.3
  },
  {
@@ -536,7 +536,7 @@
   },
   "vistas": 11,
   "likes": 0,
-  "horas": 408,
+  "horas": 411,
   "vph": 0.2
  },
  {
@@ -556,8 +556,8 @@
   },
   "vistas": 291,
   "likes": 3,
-  "horas": 41,
-  "vph": 7.1
+  "horas": 44,
+  "vph": 6.6
  },
  {
   "id": "NHJvzhnpOtU",
@@ -576,8 +576,8 @@
   },
   "vistas": 33,
   "likes": 1,
-  "horas": 33,
-  "vph": 1.0
+  "horas": 36,
+  "vph": 0.9
  },
  {
   "id": "NqWUlepeJ2w",
@@ -594,10 +594,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 944,
+  "vistas": 934,
   "likes": 15,
-  "horas": 27,
-  "vph": 35.2
+  "horas": 30,
+  "vph": 31.3
  },
  {
   "id": "0nidNe2ytRU",
@@ -614,10 +614,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 601,
-  "likes": 19,
-  "horas": 24,
-  "vph": 25.1
+  "vistas": 609,
+  "likes": 20,
+  "horas": 27,
+  "vph": 22.6
  },
  {
   "id": "H8kq6BgL8aA",
@@ -634,10 +634,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 593,
+  "vistas": 606,
   "likes": 12,
-  "horas": 21,
-  "vph": 28.3
+  "horas": 24,
+  "vph": 25.3
  },
  {
   "id": "ZqdF-ZNEt7E",
@@ -654,10 +654,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 674,
+  "vistas": 916,
   "likes": 10,
-  "horas": 9,
-  "vph": 75.2
+  "horas": 12,
+  "vph": 76.6
  },
  {
   "id": "VUmlrW6AV0M",
@@ -673,7 +673,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 216,
+  "likes": 2,
+  "horas": 9,
+  "vph": 24.1
  },
  {
   "id": "_G4hxl4fFMA",
@@ -705,6 +709,22 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
+  }
+ },
+ {
+  "id": "33ktUGQe2Gk",
+  "titulo": "La fascinante ciudad secreta bajo tierra",
+  "fecha": "2026-12-09 20:10",
+  "variante": {
+   "categoria": "historia",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 9.0
   }
  }
 ]
