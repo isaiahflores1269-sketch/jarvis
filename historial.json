@@ -456,7 +456,7 @@
   },
   "vistas": 347,
   "likes": 1,
-  "horas": 439,
+  "horas": 447,
   "vph": 4.8
  },
  {
@@ -476,7 +476,7 @@
   },
   "vistas": 1056,
   "likes": 10,
-  "horas": 439,
+  "horas": 447,
   "vph": 14.7
  },
  {
@@ -496,7 +496,7 @@
   },
   "vistas": 174,
   "likes": 3,
-  "horas": 424,
+  "horas": 432,
   "vph": 2.4
  },
  {
@@ -516,7 +516,7 @@
   },
   "vistas": 383,
   "likes": 1,
-  "horas": 421,
+  "horas": 429,
   "vph": 5.3
  },
  {
@@ -536,7 +536,7 @@
   },
   "vistas": 11,
   "likes": 0,
-  "horas": 415,
+  "horas": 423,
   "vph": 0.2
  },
  {
@@ -554,10 +554,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 291,
+  "vistas": 293,
   "likes": 3,
-  "horas": 48,
-  "vph": 6.1
+  "horas": 56,
+  "vph": 5.2
  },
  {
   "id": "NHJvzhnpOtU",
@@ -574,10 +574,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 34,
+  "vistas": 35,
   "likes": 1,
-  "horas": 40,
-  "vph": 0.9
+  "horas": 48,
+  "vph": 0.7
  },
  {
   "id": "NqWUlepeJ2w",
@@ -596,8 +596,8 @@
   },
   "vistas": 935,
   "likes": 15,
-  "horas": 34,
-  "vph": 27.6
+  "horas": 42,
+  "vph": 22.4
  },
  {
   "id": "0nidNe2ytRU",
@@ -614,10 +614,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 694,
-  "likes": 20,
-  "horas": 31,
-  "vph": 22.4
+  "vistas": 764,
+  "likes": 21,
+  "horas": 39,
+  "vph": 19.6
  },
  {
   "id": "H8kq6BgL8aA",
@@ -634,10 +634,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 647,
+  "vistas": 695,
   "likes": 13,
-  "horas": 28,
-  "vph": 23.1
+  "horas": 36,
+  "vph": 19.3
  },
  {
   "id": "ZqdF-ZNEt7E",
@@ -654,10 +654,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 926,
+  "vistas": 939,
   "likes": 10,
-  "horas": 16,
-  "vph": 58.0
+  "horas": 24,
+  "vph": 39.2
  },
  {
   "id": "VUmlrW6AV0M",
@@ -674,10 +674,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 225,
-  "likes": 2,
-  "horas": 13,
-  "vph": 17.3
+  "vistas": 284,
+  "likes": 3,
+  "horas": 21,
+  "vph": 13.5
  },
  {
   "id": "_G4hxl4fFMA",
@@ -696,7 +696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 10,
+  "horas": 18,
   "vph": 0.0
  },
  {
@@ -716,7 +716,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 7,
+  "horas": 15,
   "vph": 0.0
  },
  {
@@ -733,6 +733,10 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 12,
+  "vph": 0.0
  }
 ]
