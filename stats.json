@@ -4,26 +4,26 @@
   "titulo": "La extraña verdad sobre cómo comen los flamencos",
   "vistas": 939,
   "likes": 10,
-  "horas": 30,
-  "vph": 31.3,
+  "horas": 33,
+  "vph": 28.5,
   "like_ratio": 1.1
  },
  {
   "id": "NqWUlepeJ2w",
   "titulo": "El impresionante número de lunas de Júpiter",
-  "vistas": 935,
+  "vistas": 936,
   "likes": 15,
-  "horas": 48,
-  "vph": 19.5,
+  "horas": 51,
+  "vph": 18.4,
   "like_ratio": 1.6
  },
  {
   "id": "0nidNe2ytRU",
   "titulo": "Tu estómago se digiere solo sin esta protección",
-  "vistas": 767,
+  "vistas": 768,
   "likes": 21,
-  "horas": 45,
-  "vph": 17.1,
+  "horas": 48,
+  "vph": 16.0,
   "like_ratio": 2.7
  },
  {
@@ -31,8 +31,8 @@
   "titulo": "Viajas por el espacio a una velocidad brutal",
   "vistas": 696,
   "likes": 13,
-  "horas": 42,
-  "vph": 16.6,
+  "horas": 45,
+  "vph": 15.5,
   "like_ratio": 1.9
  },
  {
@@ -40,17 +40,17 @@
   "titulo": "¿Por qué el pulpo tiene tres corazones?",
   "vistas": 1056,
   "likes": 10,
-  "horas": 453,
+  "horas": 456,
   "vph": 14.7,
   "like_ratio": 0.9
  },
  {
   "id": "VUmlrW6AV0M",
   "titulo": "Cuidado con esta planta venenosa en tu casa",
-  "vistas": 286,
+  "vistas": 294,
   "likes": 3,
-  "horas": 27,
-  "vph": 10.6,
+  "horas": 30,
+  "vph": 9.8,
   "like_ratio": 1.0
  },
  {
@@ -58,26 +58,17 @@
   "titulo": "El murciélago vampiro que corre como un perro",
   "vistas": 383,
   "likes": 1,
-  "horas": 435,
+  "horas": 438,
   "vph": 5.3,
-  "like_ratio": 0.3
- },
- {
-  "id": "6u1OJ4PieUk",
-  "titulo": "Tu cuerpo produce una cantidad insólita de saliva",
-  "vistas": 347,
-  "likes": 1,
-  "horas": 453,
-  "vph": 4.8,
   "like_ratio": 0.3
  },
  {
   "id": "GubTxudZFig",
   "titulo": "Por qué la Torre Eiffel crece en verano",
-  "vistas": 293,
+  "vistas": 294,
   "likes": 3,
-  "horas": 62,
-  "vph": 4.7,
+  "horas": 65,
+  "vph": 4.5,
   "like_ratio": 1.0
  },
  {
@@ -85,7 +76,7 @@
   "titulo": "Tu cuerpo genera más energía de la que imaginas",
   "vistas": 174,
   "likes": 3,
-  "horas": 438,
+  "horas": 441,
   "vph": 2.4,
   "like_ratio": 1.7
  },
@@ -94,7 +85,7 @@
   "titulo": "El misterio detrás de la famosa señal Wow",
   "vistas": 35,
   "likes": 1,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.6,
   "like_ratio": 2.9
  },
@@ -103,7 +94,7 @@
   "titulo": "El peligro oculto de frotarte los ojos",
   "vistas": 11,
   "likes": 0,
-  "horas": 429,
+  "horas": 432,
   "vph": 0.2,
   "like_ratio": 0.0
  },
@@ -112,25 +103,25 @@
   "titulo": "La fascinante ciudad secreta bajo tierra",
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0,
   "like_ratio": 0
  },
  {
   "id": "18uS9jG7OCY",
   "titulo": "Por qué tu reloj biológico necesita luz solar",
-  "vistas": 0,
+  "vistas": 1,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0,
-  "like_ratio": 0
+  "like_ratio": 0.0
  },
  {
   "id": "_G4hxl4fFMA",
   "titulo": "El planeta azul donde llueve cristal fundido",
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0,
   "like_ratio": 0
  }
