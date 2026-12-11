@@ -2,28 +2,28 @@
  {
   "id": "ZqdF-ZNEt7E",
   "titulo": "La extraña verdad sobre cómo comen los flamencos",
-  "vistas": 941,
+  "vistas": 960,
   "likes": 11,
-  "horas": 51,
-  "vph": 18.5,
-  "like_ratio": 1.2
+  "horas": 54,
+  "vph": 17.8,
+  "like_ratio": 1.1
  },
  {
   "id": "NqWUlepeJ2w",
   "titulo": "El impresionante número de lunas de Júpiter",
   "vistas": 938,
   "likes": 15,
-  "horas": 69,
-  "vph": 13.6,
+  "horas": 72,
+  "vph": 13.1,
   "like_ratio": 1.6
  },
  {
   "id": "0nidNe2ytRU",
   "titulo": "Tu estómago se digiere solo sin esta protección",
-  "vistas": 772,
+  "vistas": 774,
   "likes": 21,
-  "horas": 66,
-  "vph": 11.7,
+  "horas": 69,
+  "vph": 11.2,
   "like_ratio": 2.7
  },
  {
@@ -31,8 +31,8 @@
   "titulo": "Viajas por el espacio a una velocidad brutal",
   "vistas": 697,
   "likes": 13,
-  "horas": 63,
-  "vph": 11.1,
+  "horas": 66,
+  "vph": 10.6,
   "like_ratio": 1.9
  },
  {
@@ -40,25 +40,16 @@
   "titulo": "Cuidado con esta planta venenosa en tu casa",
   "vistas": 351,
   "likes": 3,
-  "horas": 48,
-  "vph": 7.3,
+  "horas": 51,
+  "vph": 6.9,
   "like_ratio": 0.9
- },
- {
-  "id": "hhB7PO5jZjk",
-  "titulo": "El murciélago vampiro que corre como un perro",
-  "vistas": 383,
-  "likes": 1,
-  "horas": 456,
-  "vph": 5.3,
-  "like_ratio": 0.3
  },
  {
   "id": "GubTxudZFig",
   "titulo": "Por qué la Torre Eiffel crece en verano",
   "vistas": 293,
   "likes": 3,
-  "horas": 83,
+  "horas": 86,
   "vph": 4.1,
   "like_ratio": 1.0
  },
@@ -67,7 +58,7 @@
   "titulo": "El misterio detrás de la famosa señal Wow",
   "vistas": 35,
   "likes": 1,
-  "horas": 75,
+  "horas": 78,
   "vph": 0.5,
   "like_ratio": 2.9
  },
@@ -76,7 +67,7 @@
   "titulo": "El peligro oculto de frotarte los ojos",
   "vistas": 11,
   "likes": 0,
-  "horas": 450,
+  "horas": 453,
   "vph": 0.2,
   "like_ratio": 0.0
  },
@@ -85,7 +76,7 @@
   "titulo": "El animal marino con miles de dientes ocultos",
   "vistas": 1,
   "likes": 0,
-  "horas": 8,
+  "horas": 11,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -94,7 +85,7 @@
   "titulo": "El mito sobre la estatura de Napoleón que crees",
   "vistas": 2,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -103,7 +94,7 @@
   "titulo": "Cuando cayeron bombas nucleares en España",
   "vistas": 0,
   "likes": 0,
-  "horas": 15,
+  "horas": 18,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -112,7 +103,7 @@
   "titulo": "La fascinante ciudad secreta bajo tierra",
   "vistas": 1,
   "likes": 0,
-  "horas": 39,
+  "horas": 42,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -121,7 +112,7 @@
   "titulo": "Por qué tu reloj biológico necesita luz solar",
   "vistas": 1,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -130,7 +121,7 @@
   "titulo": "El planeta azul donde llueve cristal fundido",
   "vistas": 0,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0,
   "like_ratio": 0
  }
