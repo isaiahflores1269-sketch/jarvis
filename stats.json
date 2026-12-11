@@ -4,8 +4,8 @@
   "titulo": "La extraña verdad sobre cómo comen los flamencos",
   "vistas": 941,
   "likes": 11,
-  "horas": 48,
-  "vph": 19.6,
+  "horas": 51,
+  "vph": 18.5,
   "like_ratio": 1.2
  },
  {
@@ -13,8 +13,8 @@
   "titulo": "El impresionante número de lunas de Júpiter",
   "vistas": 938,
   "likes": 15,
-  "horas": 66,
-  "vph": 14.2,
+  "horas": 69,
+  "vph": 13.6,
   "like_ratio": 1.6
  },
  {
@@ -22,8 +22,8 @@
   "titulo": "Tu estómago se digiere solo sin esta protección",
   "vistas": 772,
   "likes": 21,
-  "horas": 63,
-  "vph": 12.3,
+  "horas": 66,
+  "vph": 11.7,
   "like_ratio": 2.7
  },
  {
@@ -31,17 +31,17 @@
   "titulo": "Viajas por el espacio a una velocidad brutal",
   "vistas": 697,
   "likes": 13,
-  "horas": 60,
-  "vph": 11.6,
+  "horas": 63,
+  "vph": 11.1,
   "like_ratio": 1.9
  },
  {
   "id": "VUmlrW6AV0M",
   "titulo": "Cuidado con esta planta venenosa en tu casa",
-  "vistas": 343,
+  "vistas": 351,
   "likes": 3,
-  "horas": 45,
-  "vph": 7.6,
+  "horas": 48,
+  "vph": 7.3,
   "like_ratio": 0.9
  },
  {
@@ -49,7 +49,7 @@
   "titulo": "El murciélago vampiro que corre como un perro",
   "vistas": 383,
   "likes": 1,
-  "horas": 453,
+  "horas": 456,
   "vph": 5.3,
   "like_ratio": 0.3
  },
@@ -58,7 +58,7 @@
   "titulo": "Por qué la Torre Eiffel crece en verano",
   "vistas": 293,
   "likes": 3,
-  "horas": 80,
+  "horas": 83,
   "vph": 4.1,
   "like_ratio": 1.0
  },
@@ -67,7 +67,7 @@
   "titulo": "El misterio detrás de la famosa señal Wow",
   "vistas": 35,
   "likes": 1,
-  "horas": 72,
+  "horas": 75,
   "vph": 0.5,
   "like_ratio": 2.9
  },
@@ -76,8 +76,17 @@
   "titulo": "El peligro oculto de frotarte los ojos",
   "vistas": 11,
   "likes": 0,
-  "horas": 447,
+  "horas": 450,
   "vph": 0.2,
+  "like_ratio": 0.0
+ },
+ {
+  "id": "c5yP03p5F3A",
+  "titulo": "El animal marino con miles de dientes ocultos",
+  "vistas": 1,
+  "likes": 0,
+  "horas": 8,
+  "vph": 0.1,
   "like_ratio": 0.0
  },
  {
@@ -85,7 +94,7 @@
   "titulo": "El mito sobre la estatura de Napoleón que crees",
   "vistas": 2,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -94,7 +103,7 @@
   "titulo": "Cuando cayeron bombas nucleares en España",
   "vistas": 0,
   "likes": 0,
-  "horas": 12,
+  "horas": 15,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,7 +112,7 @@
   "titulo": "La fascinante ciudad secreta bajo tierra",
   "vistas": 1,
   "likes": 0,
-  "horas": 36,
+  "horas": 39,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -112,7 +121,7 @@
   "titulo": "Por qué tu reloj biológico necesita luz solar",
   "vistas": 1,
   "likes": 0,
-  "horas": 39,
+  "horas": 42,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -121,7 +130,7 @@
   "titulo": "El planeta azul donde llueve cristal fundido",
   "vistas": 0,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0,
   "like_ratio": 0
  }

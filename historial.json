@@ -516,7 +516,7 @@
   },
   "vistas": 383,
   "likes": 1,
-  "horas": 453,
+  "horas": 456,
   "vph": 5.3
  },
  {
@@ -536,7 +536,7 @@
   },
   "vistas": 11,
   "likes": 0,
-  "horas": 447,
+  "horas": 450,
   "vph": 0.2
  },
  {
@@ -556,7 +556,7 @@
   },
   "vistas": 293,
   "likes": 3,
-  "horas": 80,
+  "horas": 83,
   "vph": 4.1
  },
  {
@@ -576,7 +576,7 @@
   },
   "vistas": 35,
   "likes": 1,
-  "horas": 72,
+  "horas": 75,
   "vph": 0.5
  },
  {
@@ -596,8 +596,8 @@
   },
   "vistas": 938,
   "likes": 15,
-  "horas": 66,
-  "vph": 14.2
+  "horas": 69,
+  "vph": 13.6
  },
  {
   "id": "0nidNe2ytRU",
@@ -616,8 +616,8 @@
   },
   "vistas": 772,
   "likes": 21,
-  "horas": 63,
-  "vph": 12.3
+  "horas": 66,
+  "vph": 11.7
  },
  {
   "id": "H8kq6BgL8aA",
@@ -636,8 +636,8 @@
   },
   "vistas": 697,
   "likes": 13,
-  "horas": 60,
-  "vph": 11.6
+  "horas": 63,
+  "vph": 11.1
  },
  {
   "id": "ZqdF-ZNEt7E",
@@ -656,8 +656,8 @@
   },
   "vistas": 941,
   "likes": 11,
-  "horas": 48,
-  "vph": 19.6
+  "horas": 51,
+  "vph": 18.5
  },
  {
   "id": "VUmlrW6AV0M",
@@ -674,10 +674,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 343,
+  "vistas": 351,
   "likes": 3,
-  "horas": 45,
-  "vph": 7.6
+  "horas": 48,
+  "vph": 7.3
  },
  {
   "id": "_G4hxl4fFMA",
@@ -696,7 +696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -716,7 +716,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 39,
+  "horas": 42,
   "vph": 0.0
  },
  {
@@ -736,7 +736,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 36,
+  "horas": 39,
   "vph": 0.0
  },
  {
@@ -756,7 +756,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.1
  },
  {
@@ -776,7 +776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 12,
+  "horas": 15,
   "vph": 0.0
  },
  {
@@ -793,6 +793,26 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
+  },
+  "vistas": 1,
+  "likes": 0,
+  "horas": 8,
+  "vph": 0.1
+ },
+ {
+  "id": "uxXp6kC9o7s",
+  "titulo": "La extraña guerra entre EE.UU. y Gran Bretaña",
+  "fecha": "2026-12-11 11:14",
+  "variante": {
+   "categoria": "historia",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 10.0
   }
  }
 ]
