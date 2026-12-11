@@ -536,7 +536,7 @@
   },
   "vistas": 11,
   "likes": 0,
-  "horas": 453,
+  "horas": 456,
   "vph": 0.2
  },
  {
@@ -556,7 +556,7 @@
   },
   "vistas": 293,
   "likes": 3,
-  "horas": 86,
+  "horas": 89,
   "vph": 4.1
  },
  {
@@ -576,7 +576,7 @@
   },
   "vistas": 35,
   "likes": 1,
-  "horas": 78,
+  "horas": 81,
   "vph": 0.5
  },
  {
@@ -596,8 +596,8 @@
   },
   "vistas": 938,
   "likes": 15,
-  "horas": 72,
-  "vph": 13.1
+  "horas": 75,
+  "vph": 13.0
  },
  {
   "id": "0nidNe2ytRU",
@@ -616,8 +616,8 @@
   },
   "vistas": 774,
   "likes": 21,
-  "horas": 69,
-  "vph": 11.2
+  "horas": 72,
+  "vph": 10.8
  },
  {
   "id": "H8kq6BgL8aA",
@@ -636,8 +636,8 @@
   },
   "vistas": 697,
   "likes": 13,
-  "horas": 66,
-  "vph": 10.6
+  "horas": 69,
+  "vph": 10.1
  },
  {
   "id": "ZqdF-ZNEt7E",
@@ -654,10 +654,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 960,
+  "vistas": 961,
   "likes": 11,
-  "horas": 54,
-  "vph": 17.8
+  "horas": 57,
+  "vph": 16.9
  },
  {
   "id": "VUmlrW6AV0M",
@@ -676,8 +676,8 @@
   },
   "vistas": 351,
   "likes": 3,
-  "horas": 51,
-  "vph": 6.9
+  "horas": 54,
+  "vph": 6.5
  },
  {
   "id": "_G4hxl4fFMA",
@@ -696,7 +696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -716,7 +716,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -736,7 +736,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -756,7 +756,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.1
  },
  {
@@ -776,7 +776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -796,7 +796,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 11,
+  "horas": 14,
   "vph": 0.1
  },
  {
@@ -813,6 +813,22 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
+  }
+ },
+ {
+  "id": "McNtkIsu8hI",
+  "titulo": "El gas invisible que respiras en tu propia casa",
+  "fecha": "2026-12-11 17:11",
+  "variante": {
+   "categoria": "ciencia cotidiana",
+   "gancho": "peligro o miedo",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 9.0
   }
  }
 ]
