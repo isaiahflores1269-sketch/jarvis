@@ -556,7 +556,7 @@
   },
   "vistas": 293,
   "likes": 3,
-  "horas": 89,
+  "horas": 92,
   "vph": 4.1
  },
  {
@@ -576,7 +576,7 @@
   },
   "vistas": 35,
   "likes": 1,
-  "horas": 81,
+  "horas": 84,
   "vph": 0.5
  },
  {
@@ -596,7 +596,7 @@
   },
   "vistas": 938,
   "likes": 15,
-  "horas": 75,
+  "horas": 78,
   "vph": 13.0
  },
  {
@@ -616,7 +616,7 @@
   },
   "vistas": 774,
   "likes": 21,
-  "horas": 72,
+  "horas": 75,
   "vph": 10.8
  },
  {
@@ -636,8 +636,8 @@
   },
   "vistas": 697,
   "likes": 13,
-  "horas": 69,
-  "vph": 10.1
+  "horas": 72,
+  "vph": 9.7
  },
  {
   "id": "ZqdF-ZNEt7E",
@@ -656,8 +656,8 @@
   },
   "vistas": 961,
   "likes": 11,
-  "horas": 57,
-  "vph": 16.9
+  "horas": 60,
+  "vph": 16.0
  },
  {
   "id": "VUmlrW6AV0M",
@@ -676,8 +676,8 @@
   },
   "vistas": 351,
   "likes": 3,
-  "horas": 54,
-  "vph": 6.5
+  "horas": 57,
+  "vph": 6.2
  },
  {
   "id": "_G4hxl4fFMA",
@@ -696,7 +696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0
  },
  {
@@ -716,7 +716,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -736,7 +736,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -756,7 +756,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.1
  },
  {
@@ -776,7 +776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -794,10 +794,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 1,
+  "vistas": 4,
   "likes": 0,
-  "horas": 14,
-  "vph": 0.1
+  "horas": 17,
+  "vph": 0.2
  },
  {
   "id": "uxXp6kC9o7s",
@@ -813,7 +813,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.0
  },
  {
   "id": "McNtkIsu8hI",
@@ -829,6 +833,22 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
+  }
+ },
+ {
+  "id": "ct8TiMCagpg",
+  "titulo": "El verdadero color de las cebras",
+  "fecha": "2026-12-11 20:09",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 10.0
   }
  }
 ]
