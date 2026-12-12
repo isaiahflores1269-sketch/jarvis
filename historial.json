@@ -576,7 +576,7 @@
   },
   "vistas": 35,
   "likes": 1,
-  "horas": 84,
+  "horas": 90,
   "vph": 0.5
  },
  {
@@ -594,9 +594,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 938,
+  "vistas": 939,
   "likes": 15,
-  "horas": 78,
+  "horas": 84,
   "vph": 13.0
  },
  {
@@ -616,7 +616,7 @@
   },
   "vistas": 774,
   "likes": 21,
-  "horas": 75,
+  "horas": 81,
   "vph": 10.8
  },
  {
@@ -636,7 +636,7 @@
   },
   "vistas": 697,
   "likes": 13,
-  "horas": 72,
+  "horas": 78,
   "vph": 9.7
  },
  {
@@ -656,8 +656,8 @@
   },
   "vistas": 961,
   "likes": 11,
-  "horas": 60,
-  "vph": 16.0
+  "horas": 66,
+  "vph": 14.5
  },
  {
   "id": "VUmlrW6AV0M",
@@ -676,8 +676,8 @@
   },
   "vistas": 351,
   "likes": 3,
-  "horas": 57,
-  "vph": 6.2
+  "horas": 63,
+  "vph": 5.5
  },
  {
   "id": "_G4hxl4fFMA",
@@ -696,7 +696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 54,
+  "horas": 60,
   "vph": 0.0
  },
  {
@@ -716,7 +716,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 51,
+  "horas": 57,
   "vph": 0.0
  },
  {
@@ -736,7 +736,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 48,
+  "horas": 54,
   "vph": 0.0
  },
  {
@@ -756,7 +756,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 30,
+  "horas": 36,
   "vph": 0.1
  },
  {
@@ -776,7 +776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -794,10 +794,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 4,
+  "vistas": 7,
   "likes": 0,
-  "horas": 17,
-  "vph": 0.2
+  "horas": 24,
+  "vph": 0.3
  },
  {
   "id": "uxXp6kC9o7s",
@@ -816,7 +816,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 9,
+  "horas": 15,
   "vph": 0.0
  },
  {
@@ -833,7 +833,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 1,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.1
  },
  {
   "id": "ct8TiMCagpg",
@@ -849,6 +853,10 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 6,
+  "vph": 0.0
  }
 ]
