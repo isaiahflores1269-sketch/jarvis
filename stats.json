@@ -4,8 +4,8 @@
   "titulo": "La extraña verdad sobre cómo comen los flamencos",
   "vistas": 961,
   "likes": 11,
-  "horas": 66,
-  "vph": 14.5,
+  "horas": 72,
+  "vph": 13.4,
   "like_ratio": 1.1
  },
  {
@@ -13,7 +13,7 @@
   "titulo": "El impresionante número de lunas de Júpiter",
   "vistas": 939,
   "likes": 15,
-  "horas": 84,
+  "horas": 90,
   "vph": 13.0,
   "like_ratio": 1.6
  },
@@ -22,7 +22,7 @@
   "titulo": "Tu estómago se digiere solo sin esta protección",
   "vistas": 774,
   "likes": 21,
-  "horas": 81,
+  "horas": 87,
   "vph": 10.8,
   "like_ratio": 2.7
  },
@@ -31,7 +31,7 @@
   "titulo": "Viajas por el espacio a una velocidad brutal",
   "vistas": 697,
   "likes": 13,
-  "horas": 78,
+  "horas": 84,
   "vph": 9.7,
   "like_ratio": 1.9
  },
@@ -40,8 +40,8 @@
   "titulo": "Cuidado con esta planta venenosa en tu casa",
   "vistas": 351,
   "likes": 3,
-  "horas": 63,
-  "vph": 5.5,
+  "horas": 69,
+  "vph": 5.1,
   "like_ratio": 0.9
  },
  {
@@ -49,34 +49,25 @@
   "titulo": "El misterio detrás de la famosa señal Wow",
   "vistas": 35,
   "likes": 1,
-  "horas": 90,
+  "horas": 96,
   "vph": 0.5,
   "like_ratio": 2.9
  },
  {
   "id": "c5yP03p5F3A",
   "titulo": "El animal marino con miles de dientes ocultos",
-  "vistas": 7,
+  "vistas": 8,
   "likes": 0,
-  "horas": 24,
+  "horas": 29,
   "vph": 0.3,
   "like_ratio": 0.0
  },
  {
   "id": "McNtkIsu8hI",
   "titulo": "El gas invisible que respiras en tu propia casa",
-  "vistas": 1,
-  "likes": 0,
-  "horas": 9,
-  "vph": 0.1,
-  "like_ratio": 0.0
- },
- {
-  "id": "F-JJkcCxoTY",
-  "titulo": "El mito sobre la estatura de Napoleón que crees",
   "vistas": 2,
   "likes": 0,
-  "horas": 36,
+  "horas": 15,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -85,7 +76,7 @@
   "titulo": "El verdadero color de las cebras",
   "vistas": 0,
   "likes": 0,
-  "horas": 6,
+  "horas": 12,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -94,7 +85,7 @@
   "titulo": "La extraña guerra entre EE.UU. y Gran Bretaña",
   "vistas": 0,
   "likes": 0,
-  "horas": 15,
+  "horas": 21,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,25 +94,34 @@
   "titulo": "Cuando cayeron bombas nucleares en España",
   "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 36,
   "vph": 0.0,
   "like_ratio": 0
+ },
+ {
+  "id": "F-JJkcCxoTY",
+  "titulo": "El mito sobre la estatura de Napoleón que crees",
+  "vistas": 2,
+  "likes": 0,
+  "horas": 42,
+  "vph": 0.0,
+  "like_ratio": 0.0
  },
  {
   "id": "33ktUGQe2Gk",
   "titulo": "La fascinante ciudad secreta bajo tierra",
   "vistas": 1,
   "likes": 0,
-  "horas": 54,
+  "horas": 60,
   "vph": 0.0,
   "like_ratio": 0.0
  },
  {
   "id": "18uS9jG7OCY",
   "titulo": "Por qué tu reloj biológico necesita luz solar",
-  "vistas": 1,
+  "vistas": 2,
   "likes": 0,
-  "horas": 57,
+  "horas": 63,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -130,7 +130,7 @@
   "titulo": "El planeta azul donde llueve cristal fundido",
   "vistas": 0,
   "likes": 0,
-  "horas": 60,
+  "horas": 66,
   "vph": 0.0,
   "like_ratio": 0
  }
