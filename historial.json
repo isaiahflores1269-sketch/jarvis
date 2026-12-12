@@ -596,7 +596,7 @@
   },
   "vistas": 939,
   "likes": 15,
-  "horas": 90,
+  "horas": 93,
   "vph": 13.0
  },
  {
@@ -616,7 +616,7 @@
   },
   "vistas": 774,
   "likes": 21,
-  "horas": 87,
+  "horas": 90,
   "vph": 10.8
  },
  {
@@ -636,7 +636,7 @@
   },
   "vistas": 697,
   "likes": 13,
-  "horas": 84,
+  "horas": 87,
   "vph": 9.7
  },
  {
@@ -656,8 +656,8 @@
   },
   "vistas": 961,
   "likes": 11,
-  "horas": 72,
-  "vph": 13.4
+  "horas": 75,
+  "vph": 13.3
  },
  {
   "id": "VUmlrW6AV0M",
@@ -676,8 +676,8 @@
   },
   "vistas": 351,
   "likes": 3,
-  "horas": 69,
-  "vph": 5.1
+  "horas": 72,
+  "vph": 4.9
  },
  {
   "id": "_G4hxl4fFMA",
@@ -696,7 +696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0
  },
  {
@@ -716,7 +716,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 63,
+  "horas": 66,
   "vph": 0.0
  },
  {
@@ -736,7 +736,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 60,
+  "horas": 63,
   "vph": 0.0
  },
  {
@@ -756,7 +756,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -776,7 +776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 36,
+  "horas": 39,
   "vph": 0.0
  },
  {
@@ -794,9 +794,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 8,
+  "vistas": 9,
   "likes": 0,
-  "horas": 29,
+  "horas": 32,
   "vph": 0.3
  },
  {
@@ -816,7 +816,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -836,7 +836,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 15,
+  "horas": 18,
   "vph": 0.1
  },
  {
@@ -856,7 +856,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 12,
+  "horas": 15,
   "vph": 0.0
  },
  {
@@ -871,6 +871,22 @@
   "revision": {
    "gancho": 6.0,
    "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 9.0
+  }
+ },
+ {
+  "id": "DQIvZKFaSMg",
+  "titulo": "El satélite olvidado que resucitó 48 años después",
+  "fecha": "2026-12-12 11:10",
+  "variante": {
+   "categoria": "misterios sin resolver",
+   "gancho": "dato con número sorprendente",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 7.0,
+   "retencion": 9.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   }
