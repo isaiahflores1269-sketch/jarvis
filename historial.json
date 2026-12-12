@@ -636,7 +636,7 @@
   },
   "vistas": 697,
   "likes": 13,
-  "horas": 90,
+  "horas": 93,
   "vph": 9.7
  },
  {
@@ -656,7 +656,7 @@
   },
   "vistas": 961,
   "likes": 11,
-  "horas": 78,
+  "horas": 81,
   "vph": 13.3
  },
  {
@@ -676,7 +676,7 @@
   },
   "vistas": 351,
   "likes": 3,
-  "horas": 75,
+  "horas": 78,
   "vph": 4.9
  },
  {
@@ -696,7 +696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 72,
+  "horas": 75,
   "vph": 0.0
  },
  {
@@ -716,7 +716,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -736,7 +736,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0
  },
  {
@@ -756,7 +756,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -776,7 +776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -796,8 +796,8 @@
   },
   "vistas": 9,
   "likes": 0,
-  "horas": 35,
-  "vph": 0.3
+  "horas": 38,
+  "vph": 0.2
  },
  {
   "id": "uxXp6kC9o7s",
@@ -816,7 +816,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -836,7 +836,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.1
  },
  {
@@ -854,9 +854,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 0,
+  "vistas": 1,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -873,7 +873,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.0
  },
  {
   "id": "DQIvZKFaSMg",
@@ -905,6 +909,22 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
+  }
+ },
+ {
+  "id": "v49reUvzAO8",
+  "titulo": "Por qué los océanos polares nunca se congelan del todo",
+  "fecha": "2026-12-12 17:09",
+  "variante": {
+   "categoria": "ciencia cotidiana",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 10.0
   }
  }
 ]
