@@ -616,7 +616,7 @@
   },
   "vistas": 774,
   "likes": 21,
-  "horas": 90,
+  "horas": 93,
   "vph": 10.8
  },
  {
@@ -636,7 +636,7 @@
   },
   "vistas": 697,
   "likes": 13,
-  "horas": 87,
+  "horas": 90,
   "vph": 9.7
  },
  {
@@ -656,7 +656,7 @@
   },
   "vistas": 961,
   "likes": 11,
-  "horas": 75,
+  "horas": 78,
   "vph": 13.3
  },
  {
@@ -676,7 +676,7 @@
   },
   "vistas": 351,
   "likes": 3,
-  "horas": 72,
+  "horas": 75,
   "vph": 4.9
  },
  {
@@ -696,7 +696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -716,7 +716,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0
  },
  {
@@ -736,7 +736,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 63,
+  "horas": 66,
   "vph": 0.0
  },
  {
@@ -756,7 +756,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -776,7 +776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 39,
+  "horas": 42,
   "vph": 0.0
  },
  {
@@ -796,7 +796,7 @@
   },
   "vistas": 9,
   "likes": 0,
-  "horas": 32,
+  "horas": 35,
   "vph": 0.3
  },
  {
@@ -816,7 +816,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -836,7 +836,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.1
  },
  {
@@ -856,7 +856,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 15,
+  "horas": 18,
   "vph": 0.0
  },
  {
@@ -888,6 +888,22 @@
    "gancho": 7.0,
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
+   "veracidad": 9.0
+  }
+ },
+ {
+  "id": "5ZKAfVTvNs8",
+  "titulo": "El error cartográfico que aisló a EE. UU.",
+  "fecha": "2026-12-12 14:13",
+  "variante": {
+   "categoria": "historia",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 8.0,
    "veracidad": 9.0
   }
  }
