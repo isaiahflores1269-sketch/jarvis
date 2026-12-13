@@ -716,7 +716,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 90,
+  "horas": 93,
   "vph": 0.0
  },
  {
@@ -736,7 +736,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 87,
+  "horas": 90,
   "vph": 0.0
  },
  {
@@ -756,7 +756,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -776,7 +776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 63,
+  "horas": 66,
   "vph": 0.0
  },
  {
@@ -796,7 +796,7 @@
   },
   "vistas": 9,
   "likes": 0,
-  "horas": 56,
+  "horas": 59,
   "vph": 0.2
  },
  {
@@ -816,7 +816,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -836,7 +836,7 @@
   },
   "vistas": 4,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.1
  },
  {
@@ -856,8 +856,8 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 39,
-  "vph": 0.1
+  "horas": 42,
+  "vph": 0.0
  },
  {
   "id": "7_Rf8kPBoLE",
@@ -876,7 +876,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -896,7 +896,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -916,7 +916,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -936,8 +936,8 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 18,
-  "vph": 0.1
+  "horas": 21,
+  "vph": 0.0
  },
  {
   "id": "DOcQvU7pP1s",
@@ -956,7 +956,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 10,
+  "horas": 13,
   "vph": 0.0
  },
  {
@@ -987,6 +987,22 @@
   "revision": {
    "gancho": 9.0,
    "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 9.0
+  }
+ },
+ {
+  "id": "VqjWrg68Rdc",
+  "titulo": "Tu contraseña segura oculta un fallo mortal",
+  "fecha": "2026-12-13 14:08",
+  "variante": {
+   "categoria": "tecnología",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 9.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   }
