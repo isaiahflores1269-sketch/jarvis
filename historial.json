@@ -736,7 +736,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 90,
+  "horas": 93,
   "vph": 0.0
  },
  {
@@ -756,7 +756,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 72,
+  "horas": 75,
   "vph": 0.0
  },
  {
@@ -776,7 +776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0
  },
  {
@@ -796,8 +796,8 @@
   },
   "vistas": 9,
   "likes": 0,
-  "horas": 59,
-  "vph": 0.2
+  "horas": 62,
+  "vph": 0.1
  },
  {
   "id": "uxXp6kC9o7s",
@@ -816,7 +816,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0
  },
  {
@@ -836,7 +836,7 @@
   },
   "vistas": 4,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.1
  },
  {
@@ -856,7 +856,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -876,7 +876,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.0
  },
  {
@@ -896,7 +896,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -916,7 +916,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -936,7 +936,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -956,7 +956,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 13,
+  "horas": 16,
   "vph": 0.0
  },
  {
@@ -973,7 +973,11 @@
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.0
  },
  {
   "id": "F-HL2CrPZB4",
@@ -1004,6 +1008,22 @@
    "gancho": 6.0,
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
+   "veracidad": 9.0
+  }
+ },
+ {
+  "id": "Y9mjPm9BaAg",
+  "titulo": "Por qué tu cuerpo da un salto al dormir",
+  "fecha": "2026-12-13 17:09",
+  "variante": {
+   "categoria": "cuerpo humano",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 8.0,
    "veracidad": 9.0
   }
  }
