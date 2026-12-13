@@ -696,7 +696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 90,
+  "horas": 93,
   "vph": 0.0
  },
  {
@@ -716,7 +716,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 87,
+  "horas": 90,
   "vph": 0.0
  },
  {
@@ -736,7 +736,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 84,
+  "horas": 87,
   "vph": 0.0
  },
  {
@@ -756,7 +756,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0
  },
  {
@@ -776,7 +776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 60,
+  "horas": 63,
   "vph": 0.0
  },
  {
@@ -796,7 +796,7 @@
   },
   "vistas": 9,
   "likes": 0,
-  "horas": 53,
+  "horas": 56,
   "vph": 0.2
  },
  {
@@ -816,7 +816,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -836,7 +836,7 @@
   },
   "vistas": 4,
   "likes": 0,
-  "horas": 39,
+  "horas": 42,
   "vph": 0.1
  },
  {
@@ -856,7 +856,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 36,
+  "horas": 39,
   "vph": 0.1
  },
  {
@@ -876,7 +876,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -896,7 +896,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -916,7 +916,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -936,7 +936,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 15,
+  "horas": 18,
   "vph": 0.1
  },
  {
@@ -956,7 +956,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 7,
+  "horas": 10,
   "vph": 0.0
  },
  {
@@ -971,6 +971,22 @@
   "revision": {
    "gancho": 8.0,
    "retencion": 9.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 9.0
+  }
+ },
+ {
+  "id": "F-HL2CrPZB4",
+  "titulo": "Viajas a 1600 km/h por el espacio",
+  "fecha": "2026-12-13 11:09",
+  "variante": {
+   "categoria": "espacio",
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
+   "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   }
