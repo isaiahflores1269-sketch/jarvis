@@ -656,7 +656,7 @@
   },
   "vistas": 961,
   "likes": 11,
-  "horas": 84,
+  "horas": 89,
   "vph": 13.3
  },
  {
@@ -676,7 +676,7 @@
   },
   "vistas": 351,
   "likes": 3,
-  "horas": 81,
+  "horas": 86,
   "vph": 4.9
  },
  {
@@ -696,7 +696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 78,
+  "horas": 83,
   "vph": 0.0
  },
  {
@@ -716,7 +716,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 75,
+  "horas": 80,
   "vph": 0.0
  },
  {
@@ -736,7 +736,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 72,
+  "horas": 77,
   "vph": 0.0
  },
  {
@@ -756,7 +756,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 54,
+  "horas": 59,
   "vph": 0.0
  },
  {
@@ -776,7 +776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 53,
   "vph": 0.0
  },
  {
@@ -796,7 +796,7 @@
   },
   "vistas": 9,
   "likes": 0,
-  "horas": 41,
+  "horas": 46,
   "vph": 0.2
  },
  {
@@ -816,7 +816,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 33,
+  "horas": 38,
   "vph": 0.0
  },
  {
@@ -836,7 +836,7 @@
   },
   "vistas": 3,
   "likes": 0,
-  "horas": 27,
+  "horas": 32,
   "vph": 0.1
  },
  {
@@ -856,7 +856,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 24,
+  "horas": 29,
   "vph": 0.1
  },
  {
@@ -876,7 +876,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 12,
+  "horas": 17,
   "vph": 0.0
  },
  {
@@ -896,7 +896,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 9,
+  "horas": 14,
   "vph": 0.0
  },
  {
@@ -913,7 +913,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 11,
+  "vph": 0.0
  },
  {
   "id": "v49reUvzAO8",
@@ -927,6 +931,26 @@
   "revision": {
    "gancho": 6.0,
    "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 10.0
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 8,
+  "vph": 0.0
+ },
+ {
+  "id": "DOcQvU7pP1s",
+  "titulo": "El año de la historia en el que no hubo verano",
+  "fecha": "2026-12-13 01:15",
+  "variante": {
+   "categoria": "historia",
+   "gancho": "dato con número sorprendente",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 8.0,
+   "retencion": 9.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   }

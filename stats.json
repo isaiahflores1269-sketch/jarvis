@@ -4,7 +4,7 @@
   "titulo": "La extraña verdad sobre cómo comen los flamencos",
   "vistas": 961,
   "likes": 11,
-  "horas": 84,
+  "horas": 89,
   "vph": 13.3,
   "like_ratio": 1.1
  },
@@ -13,7 +13,7 @@
   "titulo": "Cuidado con esta planta venenosa en tu casa",
   "vistas": 351,
   "likes": 3,
-  "horas": 81,
+  "horas": 86,
   "vph": 4.9,
   "like_ratio": 0.9
  },
@@ -22,7 +22,7 @@
   "titulo": "El animal marino con miles de dientes ocultos",
   "vistas": 9,
   "likes": 0,
-  "horas": 41,
+  "horas": 46,
   "vph": 0.2,
   "like_ratio": 0.0
  },
@@ -31,7 +31,7 @@
   "titulo": "El verdadero color de las cebras",
   "vistas": 2,
   "likes": 0,
-  "horas": 24,
+  "horas": 29,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -40,16 +40,34 @@
   "titulo": "El gas invisible que respiras en tu propia casa",
   "vistas": 3,
   "likes": 0,
-  "horas": 27,
+  "horas": 32,
   "vph": 0.1,
   "like_ratio": 0.0
+ },
+ {
+  "id": "v49reUvzAO8",
+  "titulo": "Por qué los océanos polares nunca se congelan del todo",
+  "vistas": 0,
+  "likes": 0,
+  "horas": 8,
+  "vph": 0.0,
+  "like_ratio": 0
+ },
+ {
+  "id": "5ZKAfVTvNs8",
+  "titulo": "El error cartográfico que aisló a EE. UU.",
+  "vistas": 0,
+  "likes": 0,
+  "horas": 11,
+  "vph": 0.0,
+  "like_ratio": 0
  },
  {
   "id": "DQIvZKFaSMg",
   "titulo": "El satélite olvidado que resucitó 48 años después",
   "vistas": 0,
   "likes": 0,
-  "horas": 9,
+  "horas": 14,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -58,7 +76,7 @@
   "titulo": "La basura espacial amenaza nuestra tecnología",
   "vistas": 0,
   "likes": 0,
-  "horas": 12,
+  "horas": 17,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -67,7 +85,7 @@
   "titulo": "La extraña guerra entre EE.UU. y Gran Bretaña",
   "vistas": 0,
   "likes": 0,
-  "horas": 33,
+  "horas": 38,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -76,7 +94,7 @@
   "titulo": "Cuando cayeron bombas nucleares en España",
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 53,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -85,7 +103,7 @@
   "titulo": "El mito sobre la estatura de Napoleón que crees",
   "vistas": 2,
   "likes": 0,
-  "horas": 54,
+  "horas": 59,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -94,7 +112,7 @@
   "titulo": "La fascinante ciudad secreta bajo tierra",
   "vistas": 1,
   "likes": 0,
-  "horas": 72,
+  "horas": 77,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -103,7 +121,7 @@
   "titulo": "Por qué tu reloj biológico necesita luz solar",
   "vistas": 2,
   "likes": 0,
-  "horas": 75,
+  "horas": 80,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -112,7 +130,7 @@
   "titulo": "El planeta azul donde llueve cristal fundido",
   "vistas": 0,
   "likes": 0,
-  "horas": 78,
+  "horas": 83,
   "vph": 0.0,
   "like_ratio": 0
  }
