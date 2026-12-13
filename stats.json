@@ -2,9 +2,9 @@
  {
   "id": "McNtkIsu8hI",
   "titulo": "El gas invisible que respiras en tu propia casa",
-  "vistas": 4,
+  "vistas": 3,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -13,16 +13,25 @@
   "titulo": "El animal marino con miles de dientes ocultos",
   "vistas": 9,
   "likes": 0,
-  "horas": 62,
+  "horas": 65,
   "vph": 0.1,
   "like_ratio": 0.0
+ },
+ {
+  "id": "F-HL2CrPZB4",
+  "titulo": "Viajas a 1600 km/h por el espacio",
+  "vistas": 0,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.0,
+  "like_ratio": 0
  },
  {
   "id": "hpg54t-gG0I",
   "titulo": "Así detecta tu router Wi-Fi tus movimientos",
   "vistas": 0,
   "likes": 0,
-  "horas": 9,
+  "horas": 12,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -31,7 +40,7 @@
   "titulo": "El año de la historia en el que no hubo verano",
   "vistas": 0,
   "likes": 0,
-  "horas": 16,
+  "horas": 19,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -40,7 +49,7 @@
   "titulo": "Por qué los océanos polares nunca se congelan del todo",
   "vistas": 1,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -49,7 +58,7 @@
   "titulo": "El error cartográfico que aisló a EE. UU.",
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -58,7 +67,7 @@
   "titulo": "El satélite olvidado que resucitó 48 años después",
   "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -67,7 +76,7 @@
   "titulo": "La basura espacial amenaza nuestra tecnología",
   "vistas": 0,
   "likes": 0,
-  "horas": 33,
+  "horas": 36,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -76,7 +85,7 @@
   "titulo": "El verdadero color de las cebras",
   "vistas": 2,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -85,7 +94,7 @@
   "titulo": "La extraña guerra entre EE.UU. y Gran Bretaña",
   "vistas": 0,
   "likes": 0,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -94,7 +103,7 @@
   "titulo": "Cuando cayeron bombas nucleares en España",
   "vistas": 0,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,16 +112,7 @@
   "titulo": "El mito sobre la estatura de Napoleón que crees",
   "vistas": 2,
   "likes": 0,
-  "horas": 75,
-  "vph": 0.0,
-  "like_ratio": 0.0
- },
- {
-  "id": "33ktUGQe2Gk",
-  "titulo": "La fascinante ciudad secreta bajo tierra",
-  "vistas": 1,
-  "likes": 0,
-  "horas": 93,
+  "horas": 78,
   "vph": 0.0,
   "like_ratio": 0.0
  }
