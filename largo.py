@@ -140,7 +140,7 @@ def escribir_capitulos(d):
     for i, c in enumerate(d["capitulos"]):
         rol = ("Es el GANCHO: primera frase de máx. 10 palabras, en 2ª persona, que obligue a seguir viendo; no saludes ni digas «hoy vamos a»."
                if i == 0 else
-               "Es el CIERRE: resume en 2 frases, haz UNA pregunta concreta para comentar y termina EXACTAMENTE con la frase «Suscríbete para más curiosidades.»"
+               "Es el CIERRE: escribe 90-120 palabras (4-6 frases): recuerda lo más sorprendente del vídeo, deja una reflexión final, haz UNA pregunta concreta para comentar y termina EXACTAMENTE con la frase «Suscríbete para más curiosidades.»"
                if i == n - 1 else
                "Desarrolla este punto con un dato concreto, un giro o ejemplo sorprendente y una frase puente hacia el siguiente.")
         prompt = f"""Estás escribiendo el capítulo {i+1} de {n} de un vídeo largo de curiosidades en español de España.
@@ -148,11 +148,11 @@ VÍDEO: {d['titulo']}
 ESQUEMA: {json.dumps([(x['titulo'], x['resumen']) for x in d['capitulos']], ensure_ascii=False)}
 CAPÍTULO {i+1}: «{c['titulo']}» — {c['resumen']}
 {rol}
-Escribe 130-165 palabras para leer en voz alta, tono cercano y entretenido, frases de 6-16 palabras, sin listas, sin títulos, sin emojis, sin decir «capítulo».
+Escribe 130-165 palabras (90-120 si es el cierre) para leer en voz alta, tono cercano y entretenido, frases de 6-16 palabras, sin listas, sin títulos, sin emojis, sin decir «capítulo».
 REGLA DE ORO: solo datos muy conocidos y comprobables; si dudas de un dato, no lo pongas.
 {('Lo ya dicho (no lo repitas): ' + previo[-900:]) if previo else ''}
 Devuelve SOLO JSON: {{"guion": "..."}}"""
-        minimo = 55 if i == n - 1 else 90  # el cierre puede ser más corto
+        minimo = 35 if i == n - 1 else 90  # el cierre puede ser más corto
         t = ""
         for intento in range(3):
             t = jarvis.llm(prompt, jarvis.ESCRITOR).get("guion", "").strip()
@@ -194,7 +194,7 @@ DATOS DUDOSOS: {datos}
 TEXTO: {c['guion']}
 Mantén 130-165 palabras y el mismo tono y la misma frase final si la tenía. Devuelve SOLO JSON: {{"guion": "..."}}"""
         nuevo = jarvis.llm(prompt, jarvis.ESCRITOR).get("guion", "").strip()
-        if len(nuevo.split()) >= (55 if num == len(d["capitulos"]) else 90):
+        if len(nuevo.split()) >= (35 if num == len(d["capitulos"]) else 90):
             c["guion"] = nuevo
 
 
