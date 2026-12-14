@@ -4,7 +4,7 @@
   "titulo": "Así detecta tu router Wi-Fi tus movimientos",
   "vistas": 6,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.2,
   "like_ratio": 0.0
  },
@@ -13,7 +13,7 @@
   "titulo": "El secreto oculto que esconden tus sábanas",
   "vistas": 0,
   "likes": 0,
-  "horas": 13,
+  "horas": 16,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -22,7 +22,7 @@
   "titulo": "Tu PC guarda el registro secreto de cada Wi-Fi",
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -31,7 +31,7 @@
   "titulo": "Por qué tu cuerpo da un salto al dormir",
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -40,7 +40,7 @@
   "titulo": "Tu contraseña segura oculta un fallo mortal",
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -49,7 +49,7 @@
   "titulo": "Viajas a 1600 km/h por el espacio",
   "vistas": 1,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -58,7 +58,7 @@
   "titulo": "El año de la historia en el que no hubo verano",
   "vistas": 0,
   "likes": 0,
-  "horas": 37,
+  "horas": 40,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -67,7 +67,7 @@
   "titulo": "Por qué los océanos polares nunca se congelan del todo",
   "vistas": 1,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -76,7 +76,7 @@
   "titulo": "El error cartográfico que aisló a EE. UU.",
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -85,7 +85,7 @@
   "titulo": "El satélite olvidado que resucitó 48 años después",
   "vistas": 0,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -94,7 +94,7 @@
   "titulo": "La basura espacial amenaza nuestra tecnología",
   "vistas": 1,
   "likes": 0,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -103,7 +103,7 @@
   "titulo": "El verdadero color de las cebras",
   "vistas": 2,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -112,17 +112,8 @@
   "titulo": "El gas invisible que respiras en tu propia casa",
   "vistas": 3,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0,
   "like_ratio": 0.0
- },
- {
-  "id": "uxXp6kC9o7s",
-  "titulo": "La extraña guerra entre EE.UU. y Gran Bretaña",
-  "vistas": 0,
-  "likes": 0,
-  "horas": 75,
-  "vph": 0.0,
-  "like_ratio": 0
  }
 ]
