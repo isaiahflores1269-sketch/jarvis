@@ -26,6 +26,7 @@ BUFFER_DIAS = int(os.getenv("BUFFER_DIAS", "3"))
 HORA_PUBLICACION = int(os.getenv("HORA_LARGO", "17"))  # hora de España
 TZ = ZoneInfo("Europe/Madrid")
 PEXELS_KEY = os.getenv("PEXELS_API_KEY", "")
+PIXABAY_KEY = os.getenv("PIXABAY_API_KEY", "")
 FONT = os.getenv("JARVIS_FONT", "Montserrat Black")
 RATE = os.getenv("JARVIS_RATE_LARGO", "+5%")
 N_CAP = int(os.getenv("CAPITULOS", "8"))
@@ -254,8 +255,43 @@ def voz(d):
 
 
 # ---------------------------------------------------------------- CLIPS
+def clips_pixabay(c, necesarios, usados):
+    """Clips horizontales de Pixabay (alternativa si no hay clave de Pexels)."""
+    got = []
+    kws = list(c.get("keywords", []))[:3] + [w for w in re.findall(r"[a-záéíóúñ]+", c["titulo"].lower()) if len(w) > 5][:1]
+    for kw in kws + ["nature", "science", "city"]:
+        if len(got) >= necesarios:
+            break
+        try:
+            r = requests.get("https://pixabay.com/api/videos/", timeout=30,
+                             params={"key": PIXABAY_KEY, "q": kw, "per_page": 20, "safesearch": "true"})
+            hits = r.json().get("hits", [])
+        except Exception as e:
+            print("  pixabay error", str(e)[:100]); continue
+        random.shuffle(hits)
+        for h in hits:
+            if len(got) >= necesarios:
+                break
+            if f"px{h['id']}" in usados:
+                continue
+            v = h["videos"].get("large") or {}
+            if not v.get("url") or v.get("width", 0) <= v.get("height", 1):
+                v = h["videos"].get("medium") or {}
+            if not v.get("url") or v.get("width", 0) <= v.get("height", 1):
+                continue
+            p = TMP / f"c{len(usados)}_{len(got)}_{random.randint(0, 9999)}.mp4"
+            try:
+                p.write_bytes(requests.get(v["url"], timeout=120).content)
+            except Exception as e:
+                print("  descarga falló", str(e)[:100]); continue
+            usados.add(f"px{h['id']}"); got.append(p)
+    return got
+
+
 def clips_capitulo(c, necesarios, usados):
     """Descarga clips horizontales de Pexels para un capítulo."""
+    if not PEXELS_KEY:
+        return clips_pixabay(c, necesarios, usados)
     got = []
     kws = list(c.get("keywords", []))[:3] + [w for w in re.findall(r"[a-záéíóúñ]+", c["titulo"].lower()) if len(w) > 5][:1]
     for kw in kws + ["nature", "science", "city"]:
@@ -287,8 +323,8 @@ def clips_capitulo(c, necesarios, usados):
 
 
 def fondo(d, inicios, total, out):
-    if not PEXELS_KEY:
-        raise RuntimeError("Falta PEXELS_API_KEY")
+    if not PEXELS_KEY and not PIXABAY_KEY:
+        raise RuntimeError("Falta PEXELS_API_KEY o PIXABAY_API_KEY")
     usados = set(_leer(CLIPS_L, []))
     segs, huecos = [], 0
     for i, c in enumerate(d["capitulos"]):
