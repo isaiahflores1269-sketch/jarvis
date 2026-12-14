@@ -1,5 +1,7 @@
 {
- "ok": false,
- "nota": "Error: Ningún guion largo con datos fiables: no se publica",
- "actualizado": "2026-12-14T22:10:08+00:00"
+ "ok": true,
+ "nota": "Subido y programado: El sueño en dos mitades del cerebro que la ciencia estudia",
+ "actualizado": "2026-12-14T22:21:10+00:00",
+ "programados": 1,
+ "ultimo_largo": "RwKii0nUD-0"
 }
