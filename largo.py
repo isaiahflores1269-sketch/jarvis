@@ -213,7 +213,8 @@ def preparar():
             ver = jarvis._num(rv.get("veracidad"))
             dud = rv.get("datos_dudosos") or []
             print(f"  revisión {ronda+1}: veracidad={ver} ritmo={rv.get('ritmo')} coherente={rv.get('titulo_coherente')} dudosos={dud}")
-            if ver >= 8 and not dud and jarvis._num(rv.get("titulo_coherente")) >= 7:
+            coh = jarvis._num(rv.get("titulo_coherente")) >= 7
+            if coh and ((ver >= 8 and not dud) or (ronda == 2 and ver >= 9 and len(dud) <= 1)):
                 d["revision"] = {k: rv.get(k) for k in ("veracidad", "ritmo", "titulo_coherente")}
                 return d
             if ronda < 2:
