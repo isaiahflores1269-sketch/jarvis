@@ -796,7 +796,7 @@
   },
   "vistas": 9,
   "likes": 0,
-  "horas": 77,
+  "horas": 80,
   "vph": 0.1
  },
  {
@@ -816,7 +816,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -836,7 +836,7 @@
   },
   "vistas": 3,
   "likes": 0,
-  "horas": 63,
+  "horas": 66,
   "vph": 0.0
  },
  {
@@ -856,7 +856,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 60,
+  "horas": 63,
   "vph": 0.0
  },
  {
@@ -876,7 +876,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -896,7 +896,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -916,7 +916,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -936,7 +936,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 39,
+  "horas": 42,
   "vph": 0.0
  },
  {
@@ -956,7 +956,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 31,
+  "horas": 34,
   "vph": 0.0
  },
  {
@@ -974,9 +974,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 2,
+  "vistas": 4,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.1
  },
  {
@@ -996,7 +996,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -1016,7 +1016,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -1036,7 +1036,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 15,
+  "horas": 18,
   "vph": 0.0
  },
  {
@@ -1056,7 +1056,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 12,
+  "horas": 15,
   "vph": 0.0
  },
  {
@@ -1076,7 +1076,23 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 7,
+  "horas": 10,
   "vph": 0.0
+ },
+ {
+  "id": "01nurnTQKps",
+  "titulo": "Por qué lloras al cortar cebolla",
+  "fecha": "2026-12-14 11:09",
+  "variante": {
+   "categoria": "misterios sin resolver",
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 9.0
+  }
  }
 ]
