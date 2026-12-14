@@ -4,7 +4,7 @@
   "titulo": "El gas invisible que respiras en tu propia casa",
   "vistas": 3,
   "likes": 0,
-  "horas": 51,
+  "horas": 56,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -13,16 +13,34 @@
   "titulo": "El animal marino con miles de dientes ocultos",
   "vistas": 9,
   "likes": 0,
-  "horas": 65,
+  "horas": 70,
   "vph": 0.1,
   "like_ratio": 0.0
+ },
+ {
+  "id": "Y9mjPm9BaAg",
+  "titulo": "Por qué tu cuerpo da un salto al dormir",
+  "vistas": 0,
+  "likes": 0,
+  "horas": 8,
+  "vph": 0.0,
+  "like_ratio": 0
+ },
+ {
+  "id": "VqjWrg68Rdc",
+  "titulo": "Tu contraseña segura oculta un fallo mortal",
+  "vistas": 0,
+  "likes": 0,
+  "horas": 11,
+  "vph": 0.0,
+  "like_ratio": 0
  },
  {
   "id": "F-HL2CrPZB4",
   "titulo": "Viajas a 1600 km/h por el espacio",
   "vistas": 0,
   "likes": 0,
-  "horas": 9,
+  "horas": 14,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -31,7 +49,7 @@
   "titulo": "Así detecta tu router Wi-Fi tus movimientos",
   "vistas": 0,
   "likes": 0,
-  "horas": 12,
+  "horas": 17,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -40,7 +58,7 @@
   "titulo": "El año de la historia en el que no hubo verano",
   "vistas": 0,
   "likes": 0,
-  "horas": 19,
+  "horas": 24,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -49,7 +67,7 @@
   "titulo": "Por qué los océanos polares nunca se congelan del todo",
   "vistas": 1,
   "likes": 0,
-  "horas": 27,
+  "horas": 32,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -58,7 +76,7 @@
   "titulo": "El error cartográfico que aisló a EE. UU.",
   "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 35,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -67,25 +85,25 @@
   "titulo": "El satélite olvidado que resucitó 48 años después",
   "vistas": 0,
   "likes": 0,
-  "horas": 33,
+  "horas": 38,
   "vph": 0.0,
   "like_ratio": 0
  },
  {
   "id": "7_Rf8kPBoLE",
   "titulo": "La basura espacial amenaza nuestra tecnología",
-  "vistas": 0,
+  "vistas": 1,
   "likes": 0,
-  "horas": 36,
+  "horas": 41,
   "vph": 0.0,
-  "like_ratio": 0
+  "like_ratio": 0.0
  },
  {
   "id": "ct8TiMCagpg",
   "titulo": "El verdadero color de las cebras",
   "vistas": 2,
   "likes": 0,
-  "horas": 48,
+  "horas": 53,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -94,7 +112,7 @@
   "titulo": "La extraña guerra entre EE.UU. y Gran Bretaña",
   "vistas": 0,
   "likes": 0,
-  "horas": 57,
+  "horas": 62,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,17 +121,8 @@
   "titulo": "Cuando cayeron bombas nucleares en España",
   "vistas": 0,
   "likes": 0,
-  "horas": 72,
+  "horas": 77,
   "vph": 0.0,
   "like_ratio": 0
- },
- {
-  "id": "F-JJkcCxoTY",
-  "titulo": "El mito sobre la estatura de Napoleón que crees",
-  "vistas": 2,
-  "likes": 0,
-  "horas": 78,
-  "vph": 0.0,
-  "like_ratio": 0.0
  }
 ]
