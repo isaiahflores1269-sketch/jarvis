@@ -2,7 +2,7 @@ name: Jarvis
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: "17 9,14,19 * * *"   # respaldo: 10:17, 15:17 y 20:17 hora España (invierno)
+    - cron: "17 7,11,15,19 * * *"   # 4 Shorts al día: 08:17, 12:17, 16:17 y 20:17 hora España (invierno)
 permissions:
   contents: write
 concurrency:
@@ -51,6 +51,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MAX_RESPUESTAS: "3"
         run: python jarvis.py
       - uses: actions/upload-artifact@v4
         if: always() && steps.guard.outputs.skip != 'true'

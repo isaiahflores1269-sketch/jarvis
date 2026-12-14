@@ -1,0 +1,58 @@
+name: Jarvis largo
+on:
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Generar aunque el colchón esté lleno (1 = sí)"
+        required: false
+        default: "0"
+  schedule:
+    - cron: "30 2,13 * * *"   # 03:30 y 14:30 hora España (invierno): rellena el colchón de largos programados
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: jarvis-largo
+  cancel-in-progress: false
+jobs:
+  largo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-montserrat
+          pip install -q -r requirements.txt
+      - name: Jarvis crea y programa el vídeo largo
+        env:
+          PYTHONUNBUFFERED: "1"
+          FORZAR: ${{ inputs.forzar }}
+          BUFFER_DIAS: "3"
+          HORA_LARGO: "17"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python largo.py
+      - name: Guardar memoria
+        if: always()
+        run: |
+          git config user.name "jarvis-bot"; git config user.email "jarvis@users.noreply.github.com"
+          for f in largos.json temas_largos.json clips_largos.json estado_largos.json; do [ -f "$f" ] && git add "$f"; done
+          git commit -m "Jarvis: vídeo largo" || { echo "sin cambios"; exit 0; }
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null || true; sleep $((i*5))
+          done
+          exit 1
+      - name: Avisar si falla (issue en GitHub)
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          n=$(gh issue list --state open --search "Jarvis largo falló in:title" --json number --jq 'length')
+          [ "$n" = "0" ] && gh issue create --title "⚠️ Jarvis largo falló" --body "El flujo de vídeos largos ha fallado: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
