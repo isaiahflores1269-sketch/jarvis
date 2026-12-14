@@ -856,7 +856,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -876,7 +876,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 57,
+  "horas": 60,
   "vph": 0.0
  },
  {
@@ -896,7 +896,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.0
  },
  {
@@ -916,7 +916,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0
  },
  {
@@ -936,7 +936,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -954,9 +954,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 0,
+  "vistas": 2,
   "likes": 0,
-  "horas": 40,
+  "horas": 43,
   "vph": 0.0
  },
  {
@@ -976,7 +976,7 @@
   },
   "vistas": 6,
   "likes": 0,
-  "horas": 33,
+  "horas": 36,
   "vph": 0.2
  },
  {
@@ -996,7 +996,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.0
  },
  {
@@ -1016,7 +1016,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -1036,7 +1036,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -1056,7 +1056,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -1074,10 +1074,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 0,
+  "vistas": 1,
   "likes": 0,
-  "horas": 16,
-  "vph": 0.0
+  "horas": 19,
+  "vph": 0.1
  },
  {
   "id": "01nurnTQKps",
@@ -1093,7 +1093,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.0
  },
  {
   "id": "i7UclPXyrhc",
@@ -1125,6 +1129,22 @@
    "retencion": 9.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
+  }
+ },
+ {
+  "id": "18dPkLo5zhY",
+  "titulo": "El escudo invisible que nos protege del Sol",
+  "fecha": "2026-12-14 20:29",
+  "variante": {
+   "categoria": "espacio",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 10.0
   }
  }
 ]
