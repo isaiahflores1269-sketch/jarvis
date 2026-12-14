@@ -152,8 +152,14 @@ Escribe 130-165 palabras para leer en voz alta, tono cercano y entretenido, fras
 REGLA DE ORO: solo datos muy conocidos y comprobables; si dudas de un dato, no lo pongas.
 {('Lo ya dicho (no lo repitas): ' + previo[-900:]) if previo else ''}
 Devuelve SOLO JSON: {{"guion": "..."}}"""
-        t = jarvis.llm(prompt, jarvis.ESCRITOR).get("guion", "").strip()
-        if len(t.split()) < 90:
+        minimo = 55 if i == n - 1 else 90  # el cierre puede ser más corto
+        t = ""
+        for intento in range(3):
+            t = jarvis.llm(prompt, jarvis.ESCRITOR).get("guion", "").strip()
+            if len(t.split()) >= minimo:
+                break
+            print(f"  capítulo {i+1} corto ({len(t.split())} palabras), reintento {intento+1}")
+        else:
             raise RuntimeError(f"Capítulo {i+1} demasiado corto ({len(t.split())} palabras)")
         c["guion"] = t
         previo += " " + t
@@ -188,7 +194,7 @@ DATOS DUDOSOS: {datos}
 TEXTO: {c['guion']}
 Mantén 130-165 palabras y el mismo tono y la misma frase final si la tenía. Devuelve SOLO JSON: {{"guion": "..."}}"""
         nuevo = jarvis.llm(prompt, jarvis.ESCRITOR).get("guion", "").strip()
-        if len(nuevo.split()) >= 90:
+        if len(nuevo.split()) >= (55 if num == len(d["capitulos"]) else 90):
             c["guion"] = nuevo
 
 
