@@ -896,7 +896,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -916,7 +916,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0
  },
  {
@@ -936,7 +936,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 63,
+  "horas": 66,
   "vph": 0.0
  },
  {
@@ -956,7 +956,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 55,
+  "horas": 58,
   "vph": 0.0
  },
  {
@@ -974,9 +974,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 8,
+  "vistas": 9,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.2
  },
  {
@@ -996,7 +996,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -1016,7 +1016,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -1036,7 +1036,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 39,
+  "horas": 42,
   "vph": 0.0
  },
  {
@@ -1056,7 +1056,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 36,
+  "horas": 39,
   "vph": 0.0
  },
  {
@@ -1076,7 +1076,7 @@
   },
   "vistas": 7,
   "likes": 0,
-  "horas": 31,
+  "horas": 34,
   "vph": 0.2
  },
  {
@@ -1096,7 +1096,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -1116,7 +1116,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -1136,7 +1136,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 15,
+  "horas": 18,
   "vph": 0.0
  },
  {
@@ -1156,7 +1156,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 12,
+  "horas": 15,
   "vph": 0.1
  },
  {
@@ -1172,6 +1172,22 @@
    "gancho": 5.0,
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
+   "veracidad": 9.0
+  }
+ },
+ {
+  "id": "2q3rPdOIC6g",
+  "titulo": "El sorprendente motivo por el que bostezas",
+  "fecha": "2026-12-15 11:10",
+  "variante": {
+   "categoria": "misterios sin resolver",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 8.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 9.0,
    "veracidad": 9.0
   }
  }
