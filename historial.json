@@ -954,9 +954,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 2,
+  "vistas": 3,
   "likes": 0,
-  "horas": 61,
+  "horas": 64,
   "vph": 0.0
  },
  {
@@ -976,7 +976,7 @@
   },
   "vistas": 9,
   "likes": 0,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.2
  },
  {
@@ -996,7 +996,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0
  },
  {
@@ -1016,7 +1016,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -1034,9 +1034,9 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 0,
+  "vistas": 1,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -1054,9 +1054,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 0,
+  "vistas": 1,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -1074,9 +1074,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 7,
+  "vistas": 9,
   "likes": 0,
-  "horas": 37,
+  "horas": 40,
   "vph": 0.2
  },
  {
@@ -1094,9 +1094,9 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 0,
+  "vistas": 1,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -1114,10 +1114,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 0,
+  "vistas": 8,
   "likes": 0,
-  "horas": 24,
-  "vph": 0.0
+  "horas": 27,
+  "vph": 0.3
  },
  {
   "id": "NPwVDtFfJko",
@@ -1134,10 +1134,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 0,
+  "vistas": 20,
   "likes": 0,
-  "horas": 21,
-  "vph": 0.0
+  "horas": 24,
+  "vph": 0.8
  },
  {
   "id": "18dPkLo5zhY",
@@ -1154,10 +1154,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 1,
-  "likes": 0,
-  "horas": 18,
-  "vph": 0.1
+  "vistas": 4,
+  "likes": 1,
+  "horas": 21,
+  "vph": 0.2
  },
  {
   "id": "4ckoRpnswos",
@@ -1173,7 +1173,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 10,
+  "likes": 0,
+  "horas": 9,
+  "vph": 1.1
  },
  {
   "id": "2q3rPdOIC6g",
@@ -1204,6 +1208,22 @@
    "gancho": 9.0,
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
+   "veracidad": 10.0
+  }
+ },
+ {
+  "id": "3rkKmR5R2ZU",
+  "titulo": "El mito del toro y el color rojo",
+  "fecha": "2026-12-15 17:13",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 8.0,
    "veracidad": 10.0
   }
  }
