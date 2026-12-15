@@ -876,7 +876,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 60,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -896,7 +896,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 57,
+  "horas": 69,
   "vph": 0.0
  },
  {
@@ -916,7 +916,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 54,
+  "horas": 66,
   "vph": 0.0
  },
  {
@@ -936,7 +936,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 51,
+  "horas": 63,
   "vph": 0.0
  },
  {
@@ -956,7 +956,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 43,
+  "horas": 55,
   "vph": 0.0
  },
  {
@@ -974,9 +974,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 6,
+  "vistas": 8,
   "likes": 0,
-  "horas": 36,
+  "horas": 48,
   "vph": 0.2
  },
  {
@@ -996,7 +996,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 33,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -1016,7 +1016,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 42,
   "vph": 0.0
  },
  {
@@ -1036,7 +1036,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 39,
   "vph": 0.0
  },
  {
@@ -1056,7 +1056,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 36,
   "vph": 0.0
  },
  {
@@ -1074,10 +1074,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 1,
+  "vistas": 7,
   "likes": 0,
-  "horas": 19,
-  "vph": 0.1
+  "horas": 31,
+  "vph": 0.2
  },
  {
   "id": "01nurnTQKps",
@@ -1096,7 +1096,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 9,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -1113,7 +1113,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 18,
+  "vph": 0.0
  },
  {
   "id": "NPwVDtFfJko",
@@ -1129,7 +1133,11 @@
    "retencion": 9.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 15,
+  "vph": 0.0
  },
  {
   "id": "18dPkLo5zhY",
@@ -1145,6 +1153,26 @@
    "retencion": 9.0,
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
+  },
+  "vistas": 1,
+  "likes": 0,
+  "horas": 12,
+  "vph": 0.1
+ },
+ {
+  "id": "4ckoRpnswos",
+  "titulo": "El espacio exterior no es totalmente silencioso",
+  "fecha": "2026-12-15 08:09",
+  "variante": {
+   "categoria": "espacio",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 5.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 9.0
   }
  }
 ]
