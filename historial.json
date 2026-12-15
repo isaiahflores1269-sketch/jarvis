@@ -916,7 +916,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -936,7 +936,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0
  },
  {
@@ -956,7 +956,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 58,
+  "horas": 61,
   "vph": 0.0
  },
  {
@@ -976,7 +976,7 @@
   },
   "vistas": 9,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.2
  },
  {
@@ -996,7 +996,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -1016,7 +1016,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -1036,7 +1036,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -1056,7 +1056,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 39,
+  "horas": 42,
   "vph": 0.0
  },
  {
@@ -1076,7 +1076,7 @@
   },
   "vistas": 7,
   "likes": 0,
-  "horas": 34,
+  "horas": 37,
   "vph": 0.2
  },
  {
@@ -1096,7 +1096,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -1116,7 +1116,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -1136,7 +1136,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -1156,7 +1156,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 15,
+  "horas": 18,
   "vph": 0.1
  },
  {
@@ -1189,6 +1189,22 @@
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
+  }
+ },
+ {
+  "id": "mytxPlf5RO8",
+  "titulo": "El secreto del animal que puede vivir para siempre",
+  "fecha": "2026-12-15 14:14",
+  "variante": {
+   "categoria": "naturaleza extrema",
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 10.0
   }
  }
 ]
