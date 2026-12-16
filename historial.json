@@ -1076,8 +1076,8 @@
   },
   "vistas": 100,
   "likes": 1,
-  "horas": 64,
-  "vph": 1.6
+  "horas": 67,
+  "vph": 1.5
  },
  {
   "id": "01nurnTQKps",
@@ -1096,7 +1096,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.0
  },
  {
@@ -1116,8 +1116,8 @@
   },
   "vistas": 72,
   "likes": 0,
-  "horas": 51,
-  "vph": 1.4
+  "horas": 54,
+  "vph": 1.3
  },
  {
   "id": "NPwVDtFfJko",
@@ -1134,10 +1134,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 180,
+  "vistas": 190,
   "likes": 0,
-  "horas": 48,
-  "vph": 3.8
+  "horas": 51,
+  "vph": 3.7
  },
  {
   "id": "18dPkLo5zhY",
@@ -1154,9 +1154,9 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 21,
+  "vistas": 24,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.5
  },
  {
@@ -1174,10 +1174,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 70,
+  "vistas": 72,
   "likes": 0,
-  "horas": 33,
-  "vph": 2.1
+  "horas": 36,
+  "vph": 2.0
  },
  {
   "id": "2q3rPdOIC6g",
@@ -1196,8 +1196,8 @@
   },
   "vistas": 971,
   "likes": 14,
-  "horas": 30,
-  "vph": 32.4
+  "horas": 33,
+  "vph": 29.5
  },
  {
   "id": "mytxPlf5RO8",
@@ -1214,10 +1214,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 73,
-  "likes": 2,
-  "horas": 27,
-  "vph": 2.7
+  "vistas": 76,
+  "likes": 3,
+  "horas": 30,
+  "vph": 2.5
  },
  {
   "id": "3rkKmR5R2ZU",
@@ -1234,10 +1234,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 877,
+  "vistas": 875,
   "likes": 9,
-  "horas": 24,
-  "vph": 36.7
+  "horas": 27,
+  "vph": 32.5
  },
  {
   "id": "y9dgmibVo3E",
@@ -1254,10 +1254,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 332,
+  "vistas": 328,
   "likes": 2,
-  "horas": 21,
-  "vph": 15.8
+  "horas": 24,
+  "vph": 13.7
  },
  {
   "id": "LWH0pCjteKM",
@@ -1276,8 +1276,8 @@
   },
   "vistas": 101,
   "likes": 0,
-  "horas": 14,
-  "vph": 7.2
+  "horas": 17,
+  "vph": 5.9
  },
  {
   "id": "JBRGoJ4uaMw",
@@ -1309,6 +1309,22 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
+  }
+ },
+ {
+  "id": "G454rUAYaKk",
+  "titulo": "Tu gato tiene 32 músculos en cada oreja para esto",
+  "fecha": "2026-12-16 20:14",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "dato con número sorprendente",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 10.0
   }
  }
 ]
