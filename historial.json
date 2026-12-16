@@ -1016,7 +1016,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -1036,7 +1036,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0
  },
  {
@@ -1056,7 +1056,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 63,
+  "horas": 66,
   "vph": 0.0
  },
  {
@@ -1076,8 +1076,8 @@
   },
   "vistas": 100,
   "likes": 1,
-  "horas": 58,
-  "vph": 1.7
+  "horas": 61,
+  "vph": 1.6
  },
  {
   "id": "01nurnTQKps",
@@ -1096,7 +1096,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -1116,8 +1116,8 @@
   },
   "vistas": 72,
   "likes": 0,
-  "horas": 45,
-  "vph": 1.6
+  "horas": 48,
+  "vph": 1.5
  },
  {
   "id": "NPwVDtFfJko",
@@ -1136,8 +1136,8 @@
   },
   "vistas": 180,
   "likes": 0,
-  "horas": 42,
-  "vph": 4.3
+  "horas": 45,
+  "vph": 4.0
  },
  {
   "id": "18dPkLo5zhY",
@@ -1156,7 +1156,7 @@
   },
   "vistas": 21,
   "likes": 0,
-  "horas": 39,
+  "horas": 42,
   "vph": 0.5
  },
  {
@@ -1176,8 +1176,8 @@
   },
   "vistas": 69,
   "likes": 0,
-  "horas": 27,
-  "vph": 2.6
+  "horas": 30,
+  "vph": 2.3
  },
  {
   "id": "2q3rPdOIC6g",
@@ -1196,8 +1196,8 @@
   },
   "vistas": 973,
   "likes": 14,
-  "horas": 24,
-  "vph": 40.6
+  "horas": 27,
+  "vph": 36.1
  },
  {
   "id": "mytxPlf5RO8",
@@ -1216,8 +1216,8 @@
   },
   "vistas": 73,
   "likes": 2,
-  "horas": 21,
-  "vph": 3.5
+  "horas": 24,
+  "vph": 3.1
  },
  {
   "id": "3rkKmR5R2ZU",
@@ -1236,8 +1236,8 @@
   },
   "vistas": 875,
   "likes": 9,
-  "horas": 18,
-  "vph": 48.9
+  "horas": 21,
+  "vph": 41.9
  },
  {
   "id": "y9dgmibVo3E",
@@ -1256,8 +1256,8 @@
   },
   "vistas": 332,
   "likes": 2,
-  "horas": 15,
-  "vph": 22.2
+  "horas": 18,
+  "vph": 18.5
  },
  {
   "id": "LWH0pCjteKM",
@@ -1276,7 +1276,23 @@
   },
   "vistas": 100,
   "likes": 0,
-  "horas": 8,
-  "vph": 12.4
+  "horas": 11,
+  "vph": 9.0
+ },
+ {
+  "id": "JBRGoJ4uaMw",
+  "titulo": "Lo que te enseñaron sobre la Gran Muralla es mentira",
+  "fecha": "2026-12-16 14:22",
+  "variante": {
+   "categoria": "historia",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 9.0
+  }
  }
 ]
