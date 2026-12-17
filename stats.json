@@ -4,8 +4,8 @@
   "titulo": "El mito del toro y el color rojo",
   "vistas": 875,
   "likes": 9,
-  "horas": 27,
-  "vph": 32.5,
+  "horas": 32,
+  "vph": 27.6,
   "like_ratio": 1.0
  },
  {
@@ -13,88 +13,106 @@
   "titulo": "El sorprendente motivo por el que bostezas",
   "vistas": 971,
   "likes": 14,
-  "horas": 33,
-  "vph": 29.5,
+  "horas": 38,
+  "vph": 25.7,
   "like_ratio": 1.4
+ },
+ {
+  "id": "rEVZYkJ2P1k",
+  "titulo": "El día que el frío extremo paralizó Winnipeg",
+  "vistas": 134,
+  "likes": 0,
+  "horas": 8,
+  "vph": 17.3,
+  "like_ratio": 0.0
  },
  {
   "id": "y9dgmibVo3E",
   "titulo": "El impresionante órgano que puede regenerarse solo",
   "vistas": 328,
   "likes": 2,
-  "horas": 24,
-  "vph": 13.7,
+  "horas": 29,
+  "vph": 11.4,
   "like_ratio": 0.6
  },
  {
   "id": "LWH0pCjteKM",
   "titulo": "El peligro invisible que escondes en tus manos",
-  "vistas": 101,
+  "vistas": 99,
   "likes": 0,
-  "horas": 17,
-  "vph": 5.9,
+  "horas": 22,
+  "vph": 4.5,
   "like_ratio": 0.0
  },
  {
   "id": "NPwVDtFfJko",
   "titulo": "Dónde empieza el espacio exterior exactamente",
-  "vistas": 190,
+  "vistas": 192,
   "likes": 0,
-  "horas": 51,
-  "vph": 3.7,
+  "horas": 56,
+  "vph": 3.4,
   "like_ratio": 0.0
  },
  {
   "id": "mytxPlf5RO8",
   "titulo": "El secreto del animal que puede vivir para siempre",
-  "vistas": 76,
-  "likes": 3,
-  "horas": 30,
-  "vph": 2.5,
-  "like_ratio": 3.9
+  "vistas": 80,
+  "likes": 4,
+  "horas": 35,
+  "vph": 2.3,
+  "like_ratio": 5.0
  },
  {
   "id": "4ckoRpnswos",
   "titulo": "El espacio exterior no es totalmente silencioso",
-  "vistas": 72,
+  "vistas": 76,
   "likes": 0,
-  "horas": 36,
-  "vph": 2.0,
+  "horas": 41,
+  "vph": 1.9,
   "like_ratio": 0.0
- },
- {
-  "id": "lQHMclypkXU",
-  "titulo": "El secreto oculto que esconden tus sábanas",
-  "vistas": 100,
-  "likes": 1,
-  "horas": 67,
-  "vph": 1.5,
-  "like_ratio": 1.0
  },
  {
   "id": "i7UclPXyrhc",
   "titulo": "Apuesto a que no sabías esto sobre tu propio peso en la Luna",
   "vistas": 72,
   "likes": 0,
-  "horas": 54,
-  "vph": 1.3,
+  "horas": 58,
+  "vph": 1.2,
   "like_ratio": 0.0
  },
  {
   "id": "18dPkLo5zhY",
   "titulo": "El escudo invisible que nos protege del Sol",
-  "vistas": 24,
+  "vistas": 25,
   "likes": 0,
-  "horas": 48,
+  "horas": 52,
   "vph": 0.5,
   "like_ratio": 0.0
+ },
+ {
+  "id": "B6IMr59m6xY",
+  "titulo": "El motivo científico por el que tu cuerpo olvida lo que ibas a hacer al entrar en una habitación",
+  "vistas": 0,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.0,
+  "like_ratio": 0
+ },
+ {
+  "id": "JBRGoJ4uaMw",
+  "titulo": "Lo que te enseñaron sobre la Gran Muralla es mentira",
+  "vistas": 0,
+  "likes": 0,
+  "horas": 11,
+  "vph": 0.0,
+  "like_ratio": 0
  },
  {
   "id": "RwKii0nUD-0",
   "titulo": "El sueño en dos mitades del cerebro que la ciencia estudia",
   "vistas": 0,
   "likes": 0,
-  "horas": 28,
+  "horas": 33,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,7 +121,7 @@
   "titulo": "Por qué lloras al cortar cebolla",
   "vistas": 2,
   "likes": 0,
-  "horas": 57,
+  "horas": 62,
   "vph": 0.0,
   "like_ratio": 0.0
  }
