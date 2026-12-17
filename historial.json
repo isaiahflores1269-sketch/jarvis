@@ -1116,8 +1116,8 @@
   },
   "vistas": 72,
   "likes": 0,
-  "horas": 66,
-  "vph": 1.1
+  "horas": 69,
+  "vph": 1.0
  },
  {
   "id": "NPwVDtFfJko",
@@ -1136,8 +1136,8 @@
   },
   "vistas": 192,
   "likes": 0,
-  "horas": 63,
-  "vph": 3.1
+  "horas": 66,
+  "vph": 2.9
  },
  {
   "id": "18dPkLo5zhY",
@@ -1156,7 +1156,7 @@
   },
   "vistas": 25,
   "likes": 0,
-  "horas": 60,
+  "horas": 63,
   "vph": 0.4
  },
  {
@@ -1176,8 +1176,8 @@
   },
   "vistas": 77,
   "likes": 0,
-  "horas": 48,
-  "vph": 1.6
+  "horas": 51,
+  "vph": 1.5
  },
  {
   "id": "2q3rPdOIC6g",
@@ -1194,10 +1194,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 971,
+  "vistas": 1043,
   "likes": 15,
-  "horas": 45,
-  "vph": 21.6
+  "horas": 48,
+  "vph": 21.8
  },
  {
   "id": "mytxPlf5RO8",
@@ -1216,8 +1216,8 @@
   },
   "vistas": 91,
   "likes": 3,
-  "horas": 42,
-  "vph": 2.2
+  "horas": 45,
+  "vph": 2.0
  },
  {
   "id": "3rkKmR5R2ZU",
@@ -1236,8 +1236,8 @@
   },
   "vistas": 923,
   "likes": 10,
-  "horas": 39,
-  "vph": 23.7
+  "horas": 42,
+  "vph": 22.0
  },
  {
   "id": "y9dgmibVo3E",
@@ -1256,8 +1256,8 @@
   },
   "vistas": 328,
   "likes": 2,
-  "horas": 36,
-  "vph": 9.1
+  "horas": 39,
+  "vph": 8.4
  },
  {
   "id": "LWH0pCjteKM",
@@ -1274,10 +1274,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 99,
+  "vistas": 100,
   "likes": 0,
-  "horas": 29,
-  "vph": 3.4
+  "horas": 32,
+  "vph": 3.1
  },
  {
   "id": "JBRGoJ4uaMw",
@@ -1296,7 +1296,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -1316,8 +1316,8 @@
   },
   "vistas": 134,
   "likes": 0,
-  "horas": 15,
-  "vph": 9.0
+  "horas": 18,
+  "vph": 7.5
  },
  {
   "id": "G454rUAYaKk",
@@ -1336,8 +1336,8 @@
   },
   "vistas": 269,
   "likes": 7,
-  "horas": 12,
-  "vph": 22.6
+  "horas": 15,
+  "vph": 18.1
  },
  {
   "id": "3wi3LVjmI2Q",
@@ -1353,6 +1353,22 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
+  }
+ },
+ {
+  "id": "4akchAXqUrY",
+  "titulo": "La física secreta detrás de las caídas de los gatos",
+  "fecha": "2026-12-17 11:16",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 9.0
   }
  }
 ]
