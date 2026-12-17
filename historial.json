@@ -1176,8 +1176,8 @@
   },
   "vistas": 79,
   "likes": 0,
-  "horas": 54,
-  "vph": 1.5
+  "horas": 57,
+  "vph": 1.4
  },
  {
   "id": "2q3rPdOIC6g",
@@ -1196,8 +1196,8 @@
   },
   "vistas": 1043,
   "likes": 15,
-  "horas": 51,
-  "vph": 20.5
+  "horas": 54,
+  "vph": 19.3
  },
  {
   "id": "mytxPlf5RO8",
@@ -1216,8 +1216,8 @@
   },
   "vistas": 91,
   "likes": 3,
-  "horas": 48,
-  "vph": 1.9
+  "horas": 51,
+  "vph": 1.8
  },
  {
   "id": "3rkKmR5R2ZU",
@@ -1234,10 +1234,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 947,
+  "vistas": 948,
   "likes": 10,
-  "horas": 45,
-  "vph": 21.1
+  "horas": 48,
+  "vph": 19.8
  },
  {
   "id": "y9dgmibVo3E",
@@ -1256,8 +1256,8 @@
   },
   "vistas": 328,
   "likes": 2,
-  "horas": 42,
-  "vph": 7.8
+  "horas": 45,
+  "vph": 7.3
  },
  {
   "id": "LWH0pCjteKM",
@@ -1276,8 +1276,8 @@
   },
   "vistas": 100,
   "likes": 0,
-  "horas": 35,
-  "vph": 2.9
+  "horas": 38,
+  "vph": 2.6
  },
  {
   "id": "JBRGoJ4uaMw",
@@ -1296,7 +1296,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -1316,8 +1316,8 @@
   },
   "vistas": 134,
   "likes": 0,
-  "horas": 21,
-  "vph": 6.4
+  "horas": 24,
+  "vph": 5.6
  },
  {
   "id": "G454rUAYaKk",
@@ -1334,10 +1334,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 270,
+  "vistas": 267,
   "likes": 7,
-  "horas": 18,
-  "vph": 15.1
+  "horas": 21,
+  "vph": 12.8
  },
  {
   "id": "3wi3LVjmI2Q",
@@ -1353,7 +1353,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
-  }
+  },
+  "vistas": 446,
+  "likes": 15,
+  "horas": 9,
+  "vph": 50.1
  },
  {
   "id": "4akchAXqUrY",
