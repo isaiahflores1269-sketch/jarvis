@@ -2,46 +2,46 @@
  {
   "id": "EphTDHs-zHw",
   "titulo": "El verdadero significado del parpadeo de tu gato",
-  "vistas": 924,
-  "likes": 39,
-  "horas": 12,
-  "vph": 75.2,
-  "like_ratio": 4.2
- },
- {
-  "id": "ktL-JM1YF4A",
-  "titulo": "Por qué el cielo es azul y no violeta",
-  "vistas": 489,
-  "likes": 5,
-  "horas": 12,
-  "vph": 40.9,
-  "like_ratio": 1.0
+  "vistas": 925,
+  "likes": 41,
+  "horas": 15,
+  "vph": 60.5,
+  "like_ratio": 4.4
  },
  {
   "id": "3wi3LVjmI2Q",
   "titulo": "El chocolate es un peligro mortal para tu perro",
   "vistas": 916,
   "likes": 20,
-  "horas": 24,
-  "vph": 38.3,
+  "horas": 27,
+  "vph": 34.0,
   "like_ratio": 2.2
+ },
+ {
+  "id": "ktL-JM1YF4A",
+  "titulo": "Por qué el cielo es azul y no violeta",
+  "vistas": 492,
+  "likes": 5,
+  "horas": 15,
+  "vph": 32.9,
+  "like_ratio": 1.0
  },
  {
   "id": "4akchAXqUrY",
   "titulo": "La física secreta detrás de las caídas de los gatos",
   "vistas": 756,
   "likes": 24,
-  "horas": 21,
-  "vph": 36.3,
+  "horas": 24,
+  "vph": 31.7,
   "like_ratio": 3.2
  },
  {
   "id": "3rkKmR5R2ZU",
   "titulo": "El mito del toro y el color rojo",
-  "vistas": 956,
+  "vistas": 957,
   "likes": 10,
-  "horas": 63,
-  "vph": 15.2,
+  "horas": 66,
+  "vph": 14.5,
   "like_ratio": 1.0
  },
  {
@@ -49,8 +49,8 @@
   "titulo": "Por qué te mareas al leer en el coche",
   "vistas": 187,
   "likes": 0,
-  "horas": 18,
-  "vph": 10.5,
+  "horas": 21,
+  "vph": 9.0,
   "like_ratio": 0.0
  },
  {
@@ -58,8 +58,8 @@
   "titulo": "Tu gato tiene 32 músculos en cada oreja para esto",
   "vistas": 272,
   "likes": 7,
-  "horas": 36,
-  "vph": 7.6,
+  "horas": 39,
+  "vph": 7.0,
   "like_ratio": 2.6
  },
  {
@@ -67,8 +67,8 @@
   "titulo": "El impresionante órgano que puede regenerarse solo",
   "vistas": 328,
   "likes": 2,
-  "horas": 60,
-  "vph": 5.5,
+  "horas": 63,
+  "vph": 5.2,
   "like_ratio": 0.6
  },
  {
@@ -76,8 +76,8 @@
   "titulo": "El día que el frío extremo paralizó Winnipeg",
   "vistas": 134,
   "likes": 0,
-  "horas": 39,
-  "vph": 3.4,
+  "horas": 42,
+  "vph": 3.2,
   "like_ratio": 0.0
  },
  {
@@ -85,26 +85,17 @@
   "titulo": "El peligro invisible que escondes en tus manos",
   "vistas": 100,
   "likes": 0,
-  "horas": 53,
-  "vph": 1.9,
+  "horas": 56,
+  "vph": 1.8,
   "like_ratio": 0.0
- },
- {
-  "id": "mytxPlf5RO8",
-  "titulo": "El secreto del animal que puede vivir para siempre",
-  "vistas": 91,
-  "likes": 3,
-  "horas": 66,
-  "vph": 1.4,
-  "like_ratio": 3.3
  },
  {
   "id": "t6ahhfEuy6s",
   "titulo": "Por qué las vacas se alinean siempre hacia el mismo punto cardinal",
   "vistas": 8,
   "likes": 0,
-  "horas": 16,
-  "vph": 0.5,
+  "horas": 19,
+  "vph": 0.4,
   "like_ratio": 0.0
  },
  {
@@ -112,7 +103,7 @@
   "titulo": "El motivo científico por el que tu cuerpo olvida lo que ibas a hacer al entrar en una habitación",
   "vistas": 0,
   "likes": 0,
-  "horas": 40,
+  "horas": 43,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -121,7 +112,7 @@
   "titulo": "Lo que te enseñaron sobre la Gran Muralla es mentira",
   "vistas": 2,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -130,7 +121,7 @@
   "titulo": "El sueño en dos mitades del cerebro que la ciencia estudia",
   "vistas": 0,
   "likes": 0,
-  "horas": 64,
+  "horas": 67,
   "vph": 0.0,
   "like_ratio": 0
  }

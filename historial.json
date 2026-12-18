@@ -1234,10 +1234,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 956,
+  "vistas": 957,
   "likes": 10,
-  "horas": 63,
-  "vph": 15.2
+  "horas": 66,
+  "vph": 14.5
  },
  {
   "id": "y9dgmibVo3E",
@@ -1256,8 +1256,8 @@
   },
   "vistas": 328,
   "likes": 2,
-  "horas": 60,
-  "vph": 5.5
+  "horas": 63,
+  "vph": 5.2
  },
  {
   "id": "LWH0pCjteKM",
@@ -1276,8 +1276,8 @@
   },
   "vistas": 100,
   "likes": 0,
-  "horas": 53,
-  "vph": 1.9
+  "horas": 56,
+  "vph": 1.8
  },
  {
   "id": "JBRGoJ4uaMw",
@@ -1296,7 +1296,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -1316,8 +1316,8 @@
   },
   "vistas": 134,
   "likes": 0,
-  "horas": 39,
-  "vph": 3.4
+  "horas": 42,
+  "vph": 3.2
  },
  {
   "id": "G454rUAYaKk",
@@ -1336,8 +1336,8 @@
   },
   "vistas": 272,
   "likes": 7,
-  "horas": 36,
-  "vph": 7.6
+  "horas": 39,
+  "vph": 7.0
  },
  {
   "id": "3wi3LVjmI2Q",
@@ -1356,8 +1356,8 @@
   },
   "vistas": 916,
   "likes": 20,
-  "horas": 24,
-  "vph": 38.3
+  "horas": 27,
+  "vph": 34.0
  },
  {
   "id": "4akchAXqUrY",
@@ -1376,8 +1376,8 @@
   },
   "vistas": 756,
   "likes": 24,
-  "horas": 21,
-  "vph": 36.3
+  "horas": 24,
+  "vph": 31.7
  },
  {
   "id": "X2ZW3XG-Bv0",
@@ -1396,8 +1396,8 @@
   },
   "vistas": 187,
   "likes": 0,
-  "horas": 18,
-  "vph": 10.5
+  "horas": 21,
+  "vph": 9.0
  },
  {
   "id": "EphTDHs-zHw",
@@ -1414,10 +1414,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 924,
-  "likes": 39,
-  "horas": 12,
-  "vph": 75.2
+  "vistas": 925,
+  "likes": 41,
+  "horas": 15,
+  "vph": 60.5
  },
  {
   "id": "ktL-JM1YF4A",
@@ -1434,10 +1434,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 489,
+  "vistas": 492,
   "likes": 5,
-  "horas": 12,
-  "vph": 40.9
+  "horas": 15,
+  "vph": 32.9
  },
  {
   "id": "riI6UwZXlIg",
@@ -1453,6 +1453,22 @@
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
+  }
+ },
+ {
+  "id": "OGpxKiCWjb0",
+  "titulo": "El misterioso zumbido secreto de la Tierra",
+  "fecha": "2026-12-18 11:11",
+  "variante": {
+   "categoria": "misterios sin resolver",
+   "gancho": "dato con número sorprendente",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 5.0,
+   "retencion": 7.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 9.0
   }
  }
 ]
