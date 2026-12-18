@@ -1236,8 +1236,8 @@
   },
   "vistas": 957,
   "likes": 10,
-  "horas": 66,
-  "vph": 14.5
+  "horas": 69,
+  "vph": 13.9
  },
  {
   "id": "y9dgmibVo3E",
@@ -1256,8 +1256,8 @@
   },
   "vistas": 328,
   "likes": 2,
-  "horas": 63,
-  "vph": 5.2
+  "horas": 66,
+  "vph": 5.0
  },
  {
   "id": "LWH0pCjteKM",
@@ -1276,8 +1276,8 @@
   },
   "vistas": 100,
   "likes": 0,
-  "horas": 56,
-  "vph": 1.8
+  "horas": 59,
+  "vph": 1.7
  },
  {
   "id": "JBRGoJ4uaMw",
@@ -1296,7 +1296,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -1316,8 +1316,8 @@
   },
   "vistas": 134,
   "likes": 0,
-  "horas": 42,
-  "vph": 3.2
+  "horas": 45,
+  "vph": 3.0
  },
  {
   "id": "G454rUAYaKk",
@@ -1336,8 +1336,8 @@
   },
   "vistas": 272,
   "likes": 7,
-  "horas": 39,
-  "vph": 7.0
+  "horas": 42,
+  "vph": 6.5
  },
  {
   "id": "3wi3LVjmI2Q",
@@ -1356,8 +1356,8 @@
   },
   "vistas": 916,
   "likes": 20,
-  "horas": 27,
-  "vph": 34.0
+  "horas": 30,
+  "vph": 30.8
  },
  {
   "id": "4akchAXqUrY",
@@ -1376,8 +1376,8 @@
   },
   "vistas": 756,
   "likes": 24,
-  "horas": 24,
-  "vph": 31.7
+  "horas": 27,
+  "vph": 28.3
  },
  {
   "id": "X2ZW3XG-Bv0",
@@ -1396,8 +1396,8 @@
   },
   "vistas": 187,
   "likes": 0,
-  "horas": 21,
-  "vph": 9.0
+  "horas": 24,
+  "vph": 7.9
  },
  {
   "id": "EphTDHs-zHw",
@@ -1414,10 +1414,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 925,
+  "vistas": 937,
   "likes": 41,
-  "horas": 15,
-  "vph": 60.5
+  "horas": 18,
+  "vph": 51.7
  },
  {
   "id": "ktL-JM1YF4A",
@@ -1434,10 +1434,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 492,
+  "vistas": 493,
   "likes": 5,
-  "horas": 15,
-  "vph": 32.9
+  "horas": 18,
+  "vph": 27.7
  },
  {
   "id": "riI6UwZXlIg",
@@ -1469,6 +1469,22 @@
    "retencion": 7.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
+  }
+ },
+ {
+  "id": "oPqczTa8H-I",
+  "titulo": "El órgano que te pueden extirpar y seguir vivo",
+  "fecha": "2026-12-18 14:02",
+  "variante": {
+   "categoria": "cuerpo humano",
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 10.0
   }
  }
 ]
