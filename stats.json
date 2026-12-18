@@ -2,37 +2,37 @@
  {
   "id": "EphTDHs-zHw",
   "titulo": "El verdadero significado del parpadeo de tu gato",
-  "vistas": 944,
+  "vistas": 945,
   "likes": 41,
-  "horas": 18,
-  "vph": 51.6,
+  "horas": 21,
+  "vph": 44.4,
   "like_ratio": 4.3
  },
  {
   "id": "3wi3LVjmI2Q",
   "titulo": "El chocolate es un peligro mortal para tu perro",
-  "vistas": 916,
+  "vistas": 914,
   "likes": 20,
-  "horas": 30,
-  "vph": 30.6,
+  "horas": 33,
+  "vph": 27.8,
   "like_ratio": 2.2
  },
  {
   "id": "4akchAXqUrY",
   "titulo": "La física secreta detrás de las caídas de los gatos",
-  "vistas": 756,
+  "vistas": 752,
   "likes": 24,
-  "horas": 27,
-  "vph": 28.2,
+  "horas": 30,
+  "vph": 25.2,
   "like_ratio": 3.2
  },
  {
   "id": "ktL-JM1YF4A",
   "titulo": "Por qué el cielo es azul y no violeta",
-  "vistas": 493,
+  "vistas": 503,
   "likes": 5,
-  "horas": 18,
-  "vph": 27.4,
+  "horas": 21,
+  "vph": 24.0,
   "like_ratio": 1.0
  },
  {
@@ -40,8 +40,8 @@
   "titulo": "Por qué te mareas al leer en el coche",
   "vistas": 187,
   "likes": 0,
-  "horas": 24,
-  "vph": 7.8,
+  "horas": 27,
+  "vph": 7.0,
   "like_ratio": 0.0
  },
  {
@@ -49,26 +49,17 @@
   "titulo": "Tu gato tiene 32 músculos en cada oreja para esto",
   "vistas": 272,
   "likes": 7,
-  "horas": 42,
-  "vph": 6.5,
+  "horas": 45,
+  "vph": 6.1,
   "like_ratio": 2.6
- },
- {
-  "id": "y9dgmibVo3E",
-  "titulo": "El impresionante órgano que puede regenerarse solo",
-  "vistas": 328,
-  "likes": 2,
-  "horas": 66,
-  "vph": 5.0,
-  "like_ratio": 0.6
  },
  {
   "id": "rEVZYkJ2P1k",
   "titulo": "El día que el frío extremo paralizó Winnipeg",
   "vistas": 134,
   "likes": 0,
-  "horas": 45,
-  "vph": 3.0,
+  "horas": 48,
+  "vph": 2.8,
   "like_ratio": 0.0
  },
  {
@@ -76,8 +67,8 @@
   "titulo": "El peligro invisible que escondes en tus manos",
   "vistas": 100,
   "likes": 0,
-  "horas": 59,
-  "vph": 1.7,
+  "horas": 62,
+  "vph": 1.6,
   "like_ratio": 0.0
  },
  {
@@ -85,8 +76,17 @@
   "titulo": "Por qué las vacas se alinean siempre hacia el mismo punto cardinal",
   "vistas": 8,
   "likes": 0,
-  "horas": 22,
-  "vph": 0.4,
+  "horas": 25,
+  "vph": 0.3,
+  "like_ratio": 0.0
+ },
+ {
+  "id": "riI6UwZXlIg",
+  "titulo": "La guerra más corta de la historia duró minutos",
+  "vistas": 1,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.1,
   "like_ratio": 0.0
  },
  {
@@ -94,7 +94,7 @@
   "titulo": "El motivo científico por el que tu cuerpo olvida lo que ibas a hacer al entrar en una habitación",
   "vistas": 0,
   "likes": 0,
-  "horas": 46,
+  "horas": 49,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,7 +103,7 @@
   "titulo": "Lo que te enseñaron sobre la Gran Muralla es mentira",
   "vistas": 2,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0,
   "like_ratio": 0.0
  }
