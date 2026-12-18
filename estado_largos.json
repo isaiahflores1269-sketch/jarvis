@@ -1,7 +1,7 @@
 {
- "ok": true,
- "nota": "Subido y programado: La razón científica por la que el cielo es azul",
- "actualizado": "2026-12-17T18:43:04+00:00",
+ "ok": false,
+ "nota": "Error: Duración fuera de rango: 349s",
+ "actualizado": "2026-12-18T08:34:05+00:00",
  "programados": 2,
  "ultimo_largo": "xo_F-c-uCfM"
 }
