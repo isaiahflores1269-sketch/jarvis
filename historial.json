@@ -1216,8 +1216,8 @@
   },
   "vistas": 91,
   "likes": 3,
-  "horas": 54,
-  "vph": 1.7
+  "horas": 66,
+  "vph": 1.4
  },
  {
   "id": "3rkKmR5R2ZU",
@@ -1236,8 +1236,8 @@
   },
   "vistas": 956,
   "likes": 10,
-  "horas": 51,
-  "vph": 18.8
+  "horas": 63,
+  "vph": 15.2
  },
  {
   "id": "y9dgmibVo3E",
@@ -1256,8 +1256,8 @@
   },
   "vistas": 328,
   "likes": 2,
-  "horas": 48,
-  "vph": 6.8
+  "horas": 60,
+  "vph": 5.5
  },
  {
   "id": "LWH0pCjteKM",
@@ -1276,8 +1276,8 @@
   },
   "vistas": 100,
   "likes": 0,
-  "horas": 41,
-  "vph": 2.4
+  "horas": 53,
+  "vph": 1.9
  },
  {
   "id": "JBRGoJ4uaMw",
@@ -1294,9 +1294,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 0,
+  "vistas": 2,
   "likes": 0,
-  "horas": 30,
+  "horas": 42,
   "vph": 0.0
  },
  {
@@ -1316,8 +1316,8 @@
   },
   "vistas": 134,
   "likes": 0,
-  "horas": 27,
-  "vph": 5.0
+  "horas": 39,
+  "vph": 3.4
  },
  {
   "id": "G454rUAYaKk",
@@ -1334,10 +1334,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 267,
+  "vistas": 272,
   "likes": 7,
-  "horas": 24,
-  "vph": 11.2
+  "horas": 36,
+  "vph": 7.6
  },
  {
   "id": "3wi3LVjmI2Q",
@@ -1354,10 +1354,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 723,
-  "likes": 21,
-  "horas": 12,
-  "vph": 60.7
+  "vistas": 916,
+  "likes": 20,
+  "horas": 24,
+  "vph": 38.3
  },
  {
   "id": "4akchAXqUrY",
@@ -1374,10 +1374,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 475,
-  "likes": 21,
-  "horas": 9,
-  "vph": 53.7
+  "vistas": 756,
+  "likes": 24,
+  "horas": 21,
+  "vph": 36.3
  },
  {
   "id": "X2ZW3XG-Bv0",
@@ -1393,7 +1393,11 @@
    "retencion": 7.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 187,
+  "likes": 0,
+  "horas": 18,
+  "vph": 10.5
  },
  {
   "id": "EphTDHs-zHw",
@@ -1409,7 +1413,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 924,
+  "likes": 39,
+  "horas": 12,
+  "vph": 75.2
  },
  {
   "id": "ktL-JM1YF4A",
@@ -1423,6 +1431,26 @@
   "revision": {
    "gancho": 6.0,
    "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 10.0
+  },
+  "vistas": 489,
+  "likes": 5,
+  "horas": 12,
+  "vph": 40.9
+ },
+ {
+  "id": "riI6UwZXlIg",
+  "titulo": "La guerra más corta de la historia duró minutos",
+  "fecha": "2026-12-18 08:12",
+  "variante": {
+   "categoria": "historia",
+   "gancho": "dato con número sorprendente",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 9.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   }
