@@ -1,7 +1,7 @@
 {
  "ok": false,
- "nota": "Error: Duración fuera de rango: 353s",
- "actualizado": "2026-12-19T17:45:22+00:00",
+ "nota": "Error: could not convert string to float: ''",
+ "actualizado": "2026-12-19T18:34:55+00:00",
  "programados": 2,
  "ultimo_largo": "vVxP_e43AUg"
 }
