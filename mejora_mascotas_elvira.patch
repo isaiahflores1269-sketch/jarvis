@@ -1,0 +1,18 @@
+diff --git a/jarvis.py b/jarvis.py
+index ab24125..09709dc 100644
+--- a/jarvis.py
++++ b/jarvis.py
+@@ -134,11 +134,11 @@ ESTRATEGIA = pathlib.Path("estrategia.json")
+ HISTORIAL = pathlib.Path("historial.json")
+ COMENTARIOS = pathlib.Path("comentarios.json")
+ VARIANTES = {
+-    "categoria": ["animales", "cuerpo humano", "espacio", "historia", "ciencia cotidiana",
++    "categoria": ["mascotas (perros y gatos)", "animales", "cuerpo humano", "espacio", "historia", "ciencia cotidiana",
+                   "tecnología", "naturaleza extrema", "misterios sin resolver"],
+     "gancho": ["afirmación impactante", "dato con número sorprendente", "reto al espectador (apuesto a que no sabías...)",
+                "contradicción (todo lo que creías sobre X es falso)", "peligro o miedo"],
+-    "voz": ["es-ES-AlvaroNeural", "es-ES-ElviraNeural"],  # voces de España (el público es español)
++    "voz": ["es-ES-ElviraNeural"],  # voces de España (el público es español)
+ }
+ EXPLORAR = 0.3  # 30% de vídeos prueban opciones al azar; 70% usan lo que mejor funciona
+ 
