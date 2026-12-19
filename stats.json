@@ -4,8 +4,8 @@
   "titulo": "El verdadero significado del parpadeo de tu gato",
   "vistas": 951,
   "likes": 41,
-  "horas": 36,
-  "vph": 26.2,
+  "horas": 39,
+  "vph": 24.2,
   "like_ratio": 4.3
  },
  {
@@ -13,8 +13,8 @@
   "titulo": "El chocolate es un peligro mortal para tu perro",
   "vistas": 919,
   "likes": 20,
-  "horas": 48,
-  "vph": 19.2,
+  "horas": 51,
+  "vph": 18.1,
   "like_ratio": 2.2
  },
  {
@@ -22,8 +22,8 @@
   "titulo": "La física secreta detrás de las caídas de los gatos",
   "vistas": 752,
   "likes": 24,
-  "horas": 45,
-  "vph": 16.8,
+  "horas": 48,
+  "vph": 15.7,
   "like_ratio": 3.2
  },
  {
@@ -31,26 +31,26 @@
   "titulo": "Por qué el cielo es azul y no violeta",
   "vistas": 503,
   "likes": 5,
-  "horas": 36,
-  "vph": 14.0,
+  "horas": 39,
+  "vph": 12.9,
   "like_ratio": 1.0
  },
  {
   "id": "G454rUAYaKk",
   "titulo": "Tu gato tiene 32 músculos en cada oreja para esto",
-  "vistas": 274,
+  "vistas": 275,
   "likes": 7,
-  "horas": 60,
-  "vph": 4.6,
-  "like_ratio": 2.6
+  "horas": 63,
+  "vph": 4.4,
+  "like_ratio": 2.5
  },
  {
   "id": "X2ZW3XG-Bv0",
   "titulo": "Por qué te mareas al leer en el coche",
   "vistas": 188,
   "likes": 0,
-  "horas": 42,
-  "vph": 4.5,
+  "horas": 45,
+  "vph": 4.2,
   "like_ratio": 0.0
  },
  {
@@ -58,8 +58,8 @@
   "titulo": "El día que el frío extremo paralizó Winnipeg",
   "vistas": 134,
   "likes": 0,
-  "horas": 63,
-  "vph": 2.1,
+  "horas": 66,
+  "vph": 2.0,
   "like_ratio": 0.0
  },
  {
@@ -67,7 +67,7 @@
   "titulo": "El misterioso zumbido secreto de la Tierra",
   "vistas": 7,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.3,
   "like_ratio": 0.0
  },
@@ -76,7 +76,7 @@
   "titulo": "Por qué las vacas se alinean siempre hacia el mismo punto cardinal",
   "vistas": 8,
   "likes": 0,
-  "horas": 40,
+  "horas": 43,
   "vph": 0.2,
   "like_ratio": 0.0
  },
@@ -85,7 +85,7 @@
   "titulo": "La fascinante historia del origen real de las huellas dactilares en la justicia",
   "vistas": 2,
   "likes": 0,
-  "horas": 16,
+  "horas": 19,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -94,7 +94,7 @@
   "titulo": "El animal microscópico que sobrevive en el espacio",
   "vistas": 0,
   "likes": 0,
-  "horas": 12,
+  "horas": 15,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,7 +103,7 @@
   "titulo": "El órgano que te pueden extirpar y seguir vivo",
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -112,7 +112,7 @@
   "titulo": "La guerra más corta de la historia duró minutos",
   "vistas": 1,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -121,17 +121,8 @@
   "titulo": "El motivo científico por el que tu cuerpo olvida lo que ibas a hacer al entrar en una habitación",
   "vistas": 0,
   "likes": 0,
-  "horas": 64,
+  "horas": 67,
   "vph": 0.0,
   "like_ratio": 0
- },
- {
-  "id": "JBRGoJ4uaMw",
-  "titulo": "Lo que te enseñaron sobre la Gran Muralla es mentira",
-  "vistas": 2,
-  "likes": 0,
-  "horas": 66,
-  "vph": 0.0,
-  "like_ratio": 0.0
  }
 ]
