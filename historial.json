@@ -1336,8 +1336,8 @@
   },
   "vistas": 280,
   "likes": 7,
-  "horas": 69,
-  "vph": 4.1
+  "horas": 72,
+  "vph": 3.9
  },
  {
   "id": "3wi3LVjmI2Q",
@@ -1356,8 +1356,8 @@
   },
   "vistas": 919,
   "likes": 20,
-  "horas": 57,
-  "vph": 16.1
+  "horas": 60,
+  "vph": 15.3
  },
  {
   "id": "4akchAXqUrY",
@@ -1376,8 +1376,8 @@
   },
   "vistas": 752,
   "likes": 24,
-  "horas": 54,
-  "vph": 14.0
+  "horas": 57,
+  "vph": 13.2
  },
  {
   "id": "X2ZW3XG-Bv0",
@@ -1396,8 +1396,8 @@
   },
   "vistas": 188,
   "likes": 0,
-  "horas": 51,
-  "vph": 3.7
+  "horas": 54,
+  "vph": 3.5
  },
  {
   "id": "EphTDHs-zHw",
@@ -1416,8 +1416,8 @@
   },
   "vistas": 951,
   "likes": 41,
-  "horas": 45,
-  "vph": 21.0
+  "horas": 48,
+  "vph": 19.7
  },
  {
   "id": "ktL-JM1YF4A",
@@ -1436,8 +1436,8 @@
   },
   "vistas": 503,
   "likes": 5,
-  "horas": 45,
-  "vph": 11.2
+  "horas": 48,
+  "vph": 10.5
  },
  {
   "id": "riI6UwZXlIg",
@@ -1456,7 +1456,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 33,
+  "horas": 36,
   "vph": 0.0
  },
  {
@@ -1476,7 +1476,7 @@
   },
   "vistas": 7,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.2
  },
  {
@@ -1496,7 +1496,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -1516,7 +1516,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -1536,7 +1536,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 9,
+  "horas": 12,
   "vph": 0.0
  },
  {
@@ -1550,6 +1550,22 @@
   },
   "revision": {
    "gancho": 9.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 9.0
+  }
+ },
+ {
+  "id": "h4_Ibd5JmbE",
+  "titulo": "El parásito mental que tu gato podría ocultar",
+  "fecha": "2026-12-19 20:09",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "peligro o miedo",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 7.0,
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
