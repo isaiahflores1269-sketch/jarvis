@@ -1296,7 +1296,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 53,
+  "horas": 66,
   "vph": 0.0
  },
  {
@@ -1316,8 +1316,8 @@
   },
   "vistas": 134,
   "likes": 0,
-  "horas": 51,
-  "vph": 2.6
+  "horas": 63,
+  "vph": 2.1
  },
  {
   "id": "G454rUAYaKk",
@@ -1334,10 +1334,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 272,
+  "vistas": 274,
   "likes": 7,
-  "horas": 48,
-  "vph": 5.7
+  "horas": 60,
+  "vph": 4.6
  },
  {
   "id": "3wi3LVjmI2Q",
@@ -1354,10 +1354,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 914,
+  "vistas": 919,
   "likes": 20,
-  "horas": 36,
-  "vph": 25.7
+  "horas": 48,
+  "vph": 19.2
  },
  {
   "id": "4akchAXqUrY",
@@ -1376,8 +1376,8 @@
   },
   "vistas": 752,
   "likes": 24,
-  "horas": 33,
-  "vph": 23.1
+  "horas": 45,
+  "vph": 16.8
  },
  {
   "id": "X2ZW3XG-Bv0",
@@ -1394,10 +1394,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 187,
+  "vistas": 188,
   "likes": 0,
-  "horas": 30,
-  "vph": 6.3
+  "horas": 42,
+  "vph": 4.5
  },
  {
   "id": "EphTDHs-zHw",
@@ -1414,10 +1414,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 946,
+  "vistas": 951,
   "likes": 41,
-  "horas": 24,
-  "vph": 39.4
+  "horas": 36,
+  "vph": 26.2
  },
  {
   "id": "ktL-JM1YF4A",
@@ -1436,8 +1436,8 @@
   },
   "vistas": 503,
   "likes": 5,
-  "horas": 24,
-  "vph": 21.3
+  "horas": 36,
+  "vph": 14.0
  },
  {
   "id": "riI6UwZXlIg",
@@ -1456,8 +1456,8 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 12,
-  "vph": 0.1
+  "horas": 24,
+  "vph": 0.0
  },
  {
   "id": "OGpxKiCWjb0",
@@ -1474,10 +1474,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 4,
+  "vistas": 7,
   "likes": 0,
-  "horas": 9,
-  "vph": 0.5
+  "horas": 21,
+  "vph": 0.3
  },
  {
   "id": "oPqczTa8H-I",
@@ -1493,7 +1493,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 18,
+  "vph": 0.0
  },
  {
   "id": "HAhavz-tADI",
@@ -1509,6 +1513,26 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 12,
+  "vph": 0.0
+ },
+ {
+  "id": "UpjYsoTGxMQ",
+  "titulo": "El animal que coexistió con el Antiguo Egipto",
+  "fecha": "2026-12-19 08:13",
+  "variante": {
+   "categoria": "historia",
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 8.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 10.0
   }
  }
 ]
