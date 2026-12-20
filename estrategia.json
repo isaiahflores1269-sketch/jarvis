@@ -1,97 +1,97 @@
 {
  "pesos": {
   "categoria": {
-   "animales": 1.3,
-   "cuerpo humano": 1.09,
-   "espacio": 2.04,
-   "historia": 0.69,
+   "animales": 1.9,
+   "cuerpo humano": 1.02,
+   "espacio": 1.17,
+   "historia": 0.5,
    "ciencia cotidiana": 0.53,
    "tecnología": 0.3,
-   "naturaleza extrema": 1.33,
-   "misterios sin resolver": 0.77
+   "naturaleza extrema": 1.44,
+   "misterios sin resolver": 0.97
   },
   "gancho": {
-   "afirmación impactante": 0.76,
-   "dato con número sorprendente": 0.98,
-   "reto al espectador (apuesto a que no sabías...)": 1.15,
-   "contradicción (todo lo que creías sobre X es falso)": 1.15,
-   "peligro o miedo": 0.98
+   "afirmación impactante": 0.8,
+   "dato con número sorprendente": 0.84,
+   "reto al espectador (apuesto a que no sabías...)": 0.89,
+   "contradicción (todo lo que creías sobre X es falso)": 1.46,
+   "peligro o miedo": 1.04
   },
   "voz": {
-   "es-ES-AlvaroNeural": 0.89,
-   "es-ES-ElviraNeural": 1.1
+   "es-ES-AlvaroNeural": 0.71,
+   "es-ES-ElviraNeural": 1.22
   }
  },
  "lecciones": [
-  "Priorizar la voz 'es-ES-ElviraNeural', ya que domina abrumadoramente en los videos con mejor rendimiento frente a 'es-ES-AlvaroNeural'.",
-  "Utilizar ganchos basados en 'reto al espectador' (apuesto a que no sabías...) y 'dato con número sorprendente' para maximizar la retención inicial.",
-  "Evitar las categorías de 'ciencia cotidiana' y temas históricos complejos con ganchos de 'afirmación impactante', ya que han demostrado un fracaso rotundo (0.0 vistas/h).",
-  "Enfocar los temas en el cuerpo humano, biología animal inusual y espacio cercano, que son los nichos que generan mayor interés inmediato.",
-  "Diseñar títulos y textos de portada centrados en la curiosidad anatómica o biológica cotidiana (como los dedos en el agua o los pulpos).",
-  "Aprovechar los comentarios de la audiencia para extraer objeciones o datos ampliatorios (por ejemplo, por qué los flamencos son rosas) para futuros ganchos."
+  "Prioriza la voz es-ES-ElviraNeural frente a es-ES-AlvaroNeural, ya que domina abrumadoramente en el top de rendimiento frente a los peores.",
+  "Evita la categoría de tecnología y cuerpo humano con 0.0 vistas/h; céntrate en animales, naturaleza extrema y misterios sin resolver.",
+  "Utiliza ganchos de contradicción ('todo lo que creías sobre X es falso') y datos con números sorprendentes, que encabezan los mejores resultados.",
+  "No uses el gancho de 'reto al espectador' (apuesto a que no sabías...) con la voz de AlvaroNeural, ya que genera 0 vistas en múltiples ocasiones.",
+  "Mantén los títulos centrados en curiosidades biológicas cotidianas o fenómenos extraños de la naturaleza, que atraen mayor retención inicial.",
+  "Aprovecha las dudas directas de los comentarios de la audiencia para crear nuevos temas virales con interés ya validado."
  ],
  "ideas": [
   {
-   "tema": "Por qué los flamencos pierden su color en cautiverio",
+   "tema": "Por qué los flamencos pierden su color rosa en cautiverio y cómo lo recuperan",
    "categoria": "animales",
    "gancho": "contradicción (todo lo que creías sobre X es falso)",
    "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "Qué pasaría si la basura espacial cae sobre una ciudad",
+   "tema": "El verdadero peligro real de los satélites basura acumulados en la órbita terrestre",
    "categoria": "espacio",
    "gancho": "peligro o miedo",
    "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "Por qué tu cerebro te marea cuando intentas leer en un coche",
-   "categoria": "cuerpo humano",
-   "gancho": "reto al espectador (apuesto a que no sabías...)",
-   "voz": "es-ES-ElviraNeural"
-  },
-  {
-   "tema": "El extraño animal que es prácticamente inmortal",
-   "categoria": "naturaleza extrema",
+   "tema": "Por qué las palomas siempre mueven la cabeza extrañamente al caminar",
+   "categoria": "animales",
    "gancho": "dato con número sorprendente",
    "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "Por qué bostezar es contagioso incluso para los perros",
-   "categoria": "animales",
-   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "tema": "El misterio de los lagos que se vuelven completamente rojos de la noche a la mañana",
+   "categoria": "naturaleza extrema",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
    "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "Lo que ocurre realmente en tu cerebro cuando te quedas dormido y sientes que caes",
+   "tema": "Qué sucede exactamente en tu cerebro cuando sientes mareos o vértigo repentino",
    "categoria": "cuerpo humano",
    "gancho": "afirmación impactante",
    "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "Por qué los gatos caen siempre de pie según la física",
-   "categoria": "animales",
-   "gancho": "reto al espectador (apuesto a que no sabías...)",
-   "voz": "es-ES-ElviraNeural"
-  },
-  {
-   "tema": "El misterioso sonido del espacio que la NASA logró grabar",
-   "categoria": "espacio",
-   "gancho": "peligro o miedo",
-   "voz": "es-ES-ElviraNeural"
-  },
-  {
-   "tema": "Por qué tus ojos lloran cuando cortas cebolla",
-   "categoria": "ciencia cotidiana",
+   "tema": "El animal marino inmortal que desafía todas las leyes de la biología",
+   "categoria": "naturaleza extrema",
    "gancho": "dato con número sorprendente",
    "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "El órgano de tu cuerpo que puedes extirpar y sigue funcionando",
-   "categoria": "cuerpo humano",
+   "tema": "Por qué los gatos caen siempre de pie desafiando la física básica",
+   "categoria": "animales",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  {
+   "tema": "El extraño fenómeno por el cual algunas plantas carnívoras pueden contar",
+   "categoria": "naturaleza extrema",
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  {
+   "tema": "Por qué el océano profundo esconde criaturas que brillan en la oscuridad total",
+   "categoria": "naturaleza extrema",
+   "gancho": "peligro o miedo",
+   "voz": "es-ES-ElviraNeural"
+  },
+  {
+   "tema": "La verdadera razón por la cual los cuervos pueden reconocer rostros humanos y recordar rencores",
+   "categoria": "animales",
    "gancho": "contradicción (todo lo que creías sobre X es falso)",
    "voz": "es-ES-ElviraNeural"
   }
  ],
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-20",
  "fuente": "estudio manual 17/11: 13 Shorts, vistas/hora"
 }

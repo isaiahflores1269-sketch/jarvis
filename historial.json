@@ -1416,7 +1416,7 @@
   },
   "vistas": 953,
   "likes": 41,
-  "horas": 72,
+  "horas": 74,
   "vph": 13.2
  },
  {
@@ -1436,7 +1436,7 @@
   },
   "vistas": 503,
   "likes": 5,
-  "horas": 72,
+  "horas": 73,
   "vph": 7.0
  },
  {
@@ -1456,7 +1456,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 60,
+  "horas": 61,
   "vph": 0.0
  },
  {
@@ -1476,7 +1476,7 @@
   },
   "vistas": 7,
   "likes": 0,
-  "horas": 57,
+  "horas": 58,
   "vph": 0.1
  },
  {
@@ -1496,7 +1496,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 54,
+  "horas": 55,
   "vph": 0.0
  },
  {
@@ -1516,7 +1516,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 50,
   "vph": 0.0
  },
  {
@@ -1536,7 +1536,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 36,
+  "horas": 37,
   "vph": 0.0
  },
  {
@@ -1556,7 +1556,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 31,
   "vph": 0.0
  },
  {
@@ -1576,7 +1576,7 @@
   },
   "vistas": 9,
   "likes": 0,
-  "horas": 24,
+  "horas": 25,
   "vph": 0.4
  },
  {
@@ -1596,7 +1596,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 12,
+  "horas": 13,
   "vph": 0.0
  },
  {
@@ -1613,7 +1613,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 7,
+  "vph": 0.0
  },
  {
   "id": "t3dbVbHXpB0",
