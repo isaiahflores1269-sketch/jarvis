@@ -4,43 +4,25 @@
   "titulo": "El verdadero significado del parpadeo de tu gato",
   "vistas": 952,
   "likes": 41,
-  "horas": 66,
-  "vph": 14.4,
+  "horas": 69,
+  "vph": 13.7,
   "like_ratio": 4.3
- },
- {
-  "id": "4akchAXqUrY",
-  "titulo": "La física secreta detrás de las caídas de los gatos",
-  "vistas": 752,
-  "likes": 24,
-  "horas": 75,
-  "vph": 10.4,
-  "like_ratio": 3.2
  },
  {
   "id": "ktL-JM1YF4A",
   "titulo": "Por qué el cielo es azul y no violeta",
   "vistas": 503,
   "likes": 5,
-  "horas": 66,
-  "vph": 7.6,
+  "horas": 69,
+  "vph": 7.3,
   "like_ratio": 1.0
- },
- {
-  "id": "X2ZW3XG-Bv0",
-  "titulo": "Por qué te mareas al leer en el coche",
-  "vistas": 188,
-  "likes": 0,
-  "horas": 72,
-  "vph": 2.6,
-  "like_ratio": 0.0
  },
  {
   "id": "h4_Ibd5JmbE",
   "titulo": "El parásito mental que tu gato podría ocultar",
   "vistas": 8,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.4,
   "like_ratio": 0.0
  },
@@ -49,7 +31,7 @@
   "titulo": "El misterioso zumbido secreto de la Tierra",
   "vistas": 7,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -58,16 +40,25 @@
   "titulo": "Por qué las vacas se alinean siempre hacia el mismo punto cardinal",
   "vistas": 8,
   "likes": 0,
-  "horas": 70,
+  "horas": 73,
   "vph": 0.1,
   "like_ratio": 0.0
+ },
+ {
+  "id": "U7HRTnLiLOI",
+  "titulo": "¿De qué color es realmente el Sol?",
+  "vistas": 0,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.0,
+  "like_ratio": 0
  },
  {
   "id": "xo_F-c-uCfM",
   "titulo": "La razón científica por la que el cielo es azul",
   "vistas": 1,
   "likes": 0,
-  "horas": 22,
+  "horas": 25,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -76,7 +67,7 @@
   "titulo": "El frío extremo que congeló una guerra histórica",
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -85,7 +76,7 @@
   "titulo": "El animal que coexistió con el Antiguo Egipto",
   "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -94,7 +85,7 @@
   "titulo": "El animal microscópico que sobrevive en el espacio",
   "vistas": 0,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,7 +94,7 @@
   "titulo": "La fascinante historia del origen real de las huellas dactilares en la justicia",
   "vistas": 2,
   "likes": 0,
-  "horas": 46,
+  "horas": 49,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -112,7 +103,7 @@
   "titulo": "El órgano que te pueden extirpar y seguir vivo",
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -121,7 +112,7 @@
   "titulo": "La guerra más corta de la historia duró minutos",
   "vistas": 1,
   "likes": 0,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.0,
   "like_ratio": 0.0
  }
