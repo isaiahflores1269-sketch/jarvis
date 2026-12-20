@@ -1376,8 +1376,8 @@
   },
   "vistas": 752,
   "likes": 24,
-  "horas": 72,
-  "vph": 10.5
+  "horas": 75,
+  "vph": 10.4
  },
  {
   "id": "X2ZW3XG-Bv0",
@@ -1396,8 +1396,8 @@
   },
   "vistas": 188,
   "likes": 0,
-  "horas": 69,
-  "vph": 2.7
+  "horas": 72,
+  "vph": 2.6
  },
  {
   "id": "EphTDHs-zHw",
@@ -1416,8 +1416,8 @@
   },
   "vistas": 952,
   "likes": 41,
-  "horas": 63,
-  "vph": 15.0
+  "horas": 66,
+  "vph": 14.4
  },
  {
   "id": "ktL-JM1YF4A",
@@ -1436,8 +1436,8 @@
   },
   "vistas": 503,
   "likes": 5,
-  "horas": 63,
-  "vph": 8.0
+  "horas": 66,
+  "vph": 7.6
  },
  {
   "id": "riI6UwZXlIg",
@@ -1456,7 +1456,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0
  },
  {
@@ -1476,7 +1476,7 @@
   },
   "vistas": 7,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.1
  },
  {
@@ -1496,7 +1496,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -1516,7 +1516,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 39,
+  "horas": 42,
   "vph": 0.0
  },
  {
@@ -1536,7 +1536,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -1556,7 +1556,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -1576,8 +1576,8 @@
   },
   "vistas": 8,
   "likes": 0,
-  "horas": 15,
-  "vph": 0.5
+  "horas": 18,
+  "vph": 0.4
  },
  {
   "id": "U7HRTnLiLOI",
@@ -1591,6 +1591,22 @@
   "revision": {
    "gancho": 9.0,
    "retencion": 9.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 10.0
+  }
+ },
+ {
+  "id": "Obhl9xHR1_4",
+  "titulo": "Los secretos ocultos del cuerpo de tu gato",
+  "fecha": "2026-12-20 14:08",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "dato con número sorprendente",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
+   "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   }
