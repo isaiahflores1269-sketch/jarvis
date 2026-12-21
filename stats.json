@@ -4,17 +4,26 @@
   "titulo": "Los 8 datos animales reales que la ciencia ha demostrado",
   "vistas": 37,
   "likes": 0,
-  "horas": 22,
-  "vph": 1.7,
+  "horas": 25,
+  "vph": 1.5,
   "like_ratio": 0.0
  },
  {
   "id": "h4_Ibd5JmbE",
   "titulo": "El parásito mental que tu gato podría ocultar",
-  "vistas": 12,
+  "vistas": 13,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.3,
+  "like_ratio": 0.0
+ },
+ {
+  "id": "cbFHg5qPMPo",
+  "titulo": "Por qué las palomas mueven la cabeza al caminar",
+  "vistas": 1,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.1,
   "like_ratio": 0.0
  },
  {
@@ -22,7 +31,7 @@
   "titulo": "El animal que resiste mil atmósferas",
   "vistas": 2,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -31,7 +40,7 @@
   "titulo": "El misterioso zumbido secreto de la Tierra",
   "vistas": 7,
   "likes": 0,
-  "horas": 75,
+  "horas": 78,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -40,25 +49,25 @@
   "titulo": "Los secretos ocultos del cuerpo de tu gato",
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0,
   "like_ratio": 0
  },
  {
   "id": "U7HRTnLiLOI",
   "titulo": "¿De qué color es realmente el Sol?",
-  "vistas": 1,
+  "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.0,
-  "like_ratio": 0.0
+  "like_ratio": 0
  },
  {
   "id": "xo_F-c-uCfM",
   "titulo": "La razón científica por la que el cielo es azul",
   "vistas": 1,
   "likes": 0,
-  "horas": 46,
+  "horas": 49,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -67,7 +76,7 @@
   "titulo": "El frío extremo que congeló una guerra histórica",
   "vistas": 1,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -76,7 +85,7 @@
   "titulo": "El animal que coexistió con el Antiguo Egipto",
   "vistas": 0,
   "likes": 0,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -85,7 +94,7 @@
   "titulo": "El animal microscópico que sobrevive en el espacio",
   "vistas": 0,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -94,7 +103,7 @@
   "titulo": "La fascinante historia del origen real de las huellas dactilares en la justicia",
   "vistas": 2,
   "likes": 0,
-  "horas": 70,
+  "horas": 73,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -103,17 +112,8 @@
   "titulo": "El órgano que te pueden extirpar y seguir vivo",
   "vistas": 0,
   "likes": 0,
-  "horas": 72,
+  "horas": 75,
   "vph": 0.0,
   "like_ratio": 0
- },
- {
-  "id": "riI6UwZXlIg",
-  "titulo": "La guerra más corta de la historia duró minutos",
-  "vistas": 1,
-  "likes": 0,
-  "horas": 78,
-  "vph": 0.0,
-  "like_ratio": 0.0
  }
 ]
