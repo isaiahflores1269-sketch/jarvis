@@ -1414,9 +1414,9 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 953,
+  "vistas": 951,
   "likes": 41,
-  "horas": 74,
+  "horas": 84,
   "vph": 13.2
  },
  {
@@ -1434,9 +1434,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 503,
+  "vistas": 501,
   "likes": 5,
-  "horas": 73,
+  "horas": 84,
   "vph": 7.0
  },
  {
@@ -1456,7 +1456,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 61,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -1476,7 +1476,7 @@
   },
   "vistas": 7,
   "likes": 0,
-  "horas": 58,
+  "horas": 69,
   "vph": 0.1
  },
  {
@@ -1496,7 +1496,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 55,
+  "horas": 66,
   "vph": 0.0
  },
  {
@@ -1516,7 +1516,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 50,
+  "horas": 60,
   "vph": 0.0
  },
  {
@@ -1536,7 +1536,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 37,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -1556,7 +1556,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 31,
+  "horas": 42,
   "vph": 0.0
  },
  {
@@ -1574,10 +1574,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 9,
+  "vistas": 12,
   "likes": 0,
-  "horas": 25,
-  "vph": 0.4
+  "horas": 36,
+  "vph": 0.3
  },
  {
   "id": "U7HRTnLiLOI",
@@ -1594,9 +1594,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 0,
+  "vistas": 1,
   "likes": 0,
-  "horas": 13,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -1616,7 +1616,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 7,
+  "horas": 18,
   "vph": 0.0
  },
  {
@@ -1633,6 +1633,26 @@
    "retencion": 9.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
+  },
+  "vistas": 2,
+  "likes": 0,
+  "horas": 12,
+  "vph": 0.2
+ },
+ {
+  "id": "cbFHg5qPMPo",
+  "titulo": "Por qué las palomas mueven la cabeza al caminar",
+  "fecha": "2026-12-21 08:12",
+  "variante": {
+   "categoria": "ciencia cotidiana",
+   "gancho": "dato con número sorprendente",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 10.0
   }
  }
 ]
