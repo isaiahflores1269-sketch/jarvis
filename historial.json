@@ -1436,7 +1436,7 @@
   },
   "vistas": 501,
   "likes": 5,
-  "horas": 84,
+  "horas": 87,
   "vph": 7.0
  },
  {
@@ -1456,7 +1456,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 72,
+  "horas": 75,
   "vph": 0.0
  },
  {
@@ -1476,7 +1476,7 @@
   },
   "vistas": 7,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.1
  },
  {
@@ -1496,7 +1496,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0
  },
  {
@@ -1516,7 +1516,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 60,
+  "horas": 63,
   "vph": 0.0
  },
  {
@@ -1536,7 +1536,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -1554,9 +1554,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 0,
+  "vistas": 1,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -1576,7 +1576,7 @@
   },
   "vistas": 12,
   "likes": 0,
-  "horas": 36,
+  "horas": 39,
   "vph": 0.3
  },
  {
@@ -1596,7 +1596,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -1616,7 +1616,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -1636,8 +1636,8 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 12,
-  "vph": 0.2
+  "horas": 15,
+  "vph": 0.1
  },
  {
   "id": "cbFHg5qPMPo",
@@ -1651,6 +1651,22 @@
   "revision": {
    "gancho": 6.0,
    "retencion": 9.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 10.0
+  }
+ },
+ {
+  "id": "QcdoHkoPD-k",
+  "titulo": "Por qué Venus gira al revés que la Tierra",
+  "fecha": "2026-12-21 11:09",
+  "variante": {
+   "categoria": "espacio",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   }
