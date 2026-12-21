@@ -2,10 +2,19 @@
  {
   "id": "vVxP_e43AUg",
   "titulo": "Los 8 datos animales reales que la ciencia ha demostrado",
-  "vistas": 37,
+  "vistas": 38,
   "likes": 0,
-  "horas": 25,
-  "vph": 1.5,
+  "horas": 28,
+  "vph": 1.4,
+  "like_ratio": 0.0
+ },
+ {
+  "id": "cbFHg5qPMPo",
+  "titulo": "Por qué las palomas mueven la cabeza al caminar",
+  "vistas": 4,
+  "likes": 0,
+  "horas": 12,
+  "vph": 0.3,
   "like_ratio": 0.0
  },
  {
@@ -13,17 +22,8 @@
   "titulo": "El parásito mental que tu gato podría ocultar",
   "vistas": 13,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.3,
-  "like_ratio": 0.0
- },
- {
-  "id": "cbFHg5qPMPo",
-  "titulo": "Por qué las palomas mueven la cabeza al caminar",
-  "vistas": 1,
-  "likes": 0,
-  "horas": 9,
-  "vph": 0.1,
   "like_ratio": 0.0
  },
  {
@@ -31,7 +31,7 @@
   "titulo": "El animal que resiste mil atmósferas",
   "vistas": 2,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -40,34 +40,43 @@
   "titulo": "El misterioso zumbido secreto de la Tierra",
   "vistas": 7,
   "likes": 0,
-  "horas": 78,
+  "horas": 81,
   "vph": 0.1,
   "like_ratio": 0.0
  },
  {
-  "id": "Obhl9xHR1_4",
-  "titulo": "Los secretos ocultos del cuerpo de tu gato",
+  "id": "QcdoHkoPD-k",
+  "titulo": "Por qué Venus gira al revés que la Tierra",
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 9,
   "vph": 0.0,
   "like_ratio": 0
  },
  {
+  "id": "Obhl9xHR1_4",
+  "titulo": "Los secretos ocultos del cuerpo de tu gato",
+  "vistas": 1,
+  "likes": 0,
+  "horas": 30,
+  "vph": 0.0,
+  "like_ratio": 0.0
+ },
+ {
   "id": "U7HRTnLiLOI",
   "titulo": "¿De qué color es realmente el Sol?",
-  "vistas": 0,
+  "vistas": 1,
   "likes": 0,
-  "horas": 33,
+  "horas": 36,
   "vph": 0.0,
-  "like_ratio": 0
+  "like_ratio": 0.0
  },
  {
   "id": "xo_F-c-uCfM",
   "titulo": "La razón científica por la que el cielo es azul",
   "vistas": 1,
   "likes": 0,
-  "horas": 49,
+  "horas": 52,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -76,7 +85,7 @@
   "titulo": "El frío extremo que congeló una guerra histórica",
   "vistas": 1,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -85,7 +94,7 @@
   "titulo": "El animal que coexistió con el Antiguo Egipto",
   "vistas": 0,
   "likes": 0,
-  "horas": 57,
+  "horas": 60,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -94,7 +103,7 @@
   "titulo": "El animal microscópico que sobrevive en el espacio",
   "vistas": 0,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,7 +112,7 @@
   "titulo": "La fascinante historia del origen real de las huellas dactilares en la justicia",
   "vistas": 2,
   "likes": 0,
-  "horas": 73,
+  "horas": 76,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -112,7 +121,7 @@
   "titulo": "El órgano que te pueden extirpar y seguir vivo",
   "vistas": 0,
   "likes": 0,
-  "horas": 75,
+  "horas": 78,
   "vph": 0.0,
   "like_ratio": 0
  }
