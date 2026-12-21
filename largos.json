@@ -110,5 +110,19 @@
    "ritmo": 9,
    "titulo_coherente": 10
   }
+ },
+ {
+  "id": "SmEc6EjVg_4",
+  "titulo": "La ciencia oculta tras el funcionamiento de los semáforos inteligentes",
+  "publicar": "2026-12-23T16:00:00+00:00",
+  "duracion": 363,
+  "fecha_creado": "2026-12-21 09:28",
+  "formato": "explicación a fondo",
+  "categoria": "ciencia cotidiana",
+  "revision": {
+   "veracidad": 9,
+   "ritmo": 8,
+   "titulo_coherente": 9
+  }
  }
 ]
