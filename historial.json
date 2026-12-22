@@ -1516,7 +1516,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 87,
+  "horas": 90,
   "vph": 0.0
  },
  {
@@ -1536,7 +1536,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 75,
+  "horas": 78,
   "vph": 0.0
  },
  {
@@ -1556,7 +1556,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -1576,7 +1576,7 @@
   },
   "vistas": 13,
   "likes": 0,
-  "horas": 63,
+  "horas": 66,
   "vph": 0.2
  },
  {
@@ -1596,7 +1596,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0
  },
  {
@@ -1616,7 +1616,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -1636,8 +1636,8 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 39,
-  "vph": 0.1
+  "horas": 42,
+  "vph": 0.0
  },
  {
   "id": "cbFHg5qPMPo",
@@ -1654,9 +1654,9 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 20,
+  "vistas": 21,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.7
  },
  {
@@ -1676,7 +1676,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -1696,7 +1696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 15,
+  "horas": 18,
   "vph": 0.0
  },
  {
@@ -1716,8 +1716,8 @@
   },
   "vistas": 15,
   "likes": 0,
-  "horas": 10,
-  "vph": 1.6
+  "horas": 13,
+  "vph": 1.2
  },
  {
   "id": "wSiT2vnnlEo",
@@ -1733,6 +1733,22 @@
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
+  }
+ },
+ {
+  "id": "GBIv9-RynbA",
+  "titulo": "El misterio del mar que brilla de noche",
+  "fecha": "2026-12-22 14:12",
+  "variante": {
+   "categoria": "naturaleza extrema",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 10.0
   }
  }
 ]
