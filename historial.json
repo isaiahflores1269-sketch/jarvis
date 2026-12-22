@@ -1496,7 +1496,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 78,
+  "horas": 83,
   "vph": 0.0
  },
  {
@@ -1516,7 +1516,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 72,
+  "horas": 78,
   "vph": 0.0
  },
  {
@@ -1536,7 +1536,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 60,
+  "horas": 65,
   "vph": 0.0
  },
  {
@@ -1556,7 +1556,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 54,
+  "horas": 59,
   "vph": 0.0
  },
  {
@@ -1576,8 +1576,8 @@
   },
   "vistas": 13,
   "likes": 0,
-  "horas": 48,
-  "vph": 0.3
+  "horas": 53,
+  "vph": 0.2
  },
  {
   "id": "U7HRTnLiLOI",
@@ -1596,7 +1596,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 36,
+  "horas": 41,
   "vph": 0.0
  },
  {
@@ -1616,7 +1616,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 30,
+  "horas": 35,
   "vph": 0.0
  },
  {
@@ -1636,7 +1636,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 24,
+  "horas": 29,
   "vph": 0.1
  },
  {
@@ -1654,10 +1654,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 4,
+  "vistas": 16,
   "likes": 0,
-  "horas": 12,
-  "vph": 0.3
+  "horas": 17,
+  "vph": 0.9
  },
  {
   "id": "QcdoHkoPD-k",
@@ -1676,7 +1676,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 9,
+  "horas": 14,
   "vph": 0.0
  },
  {
@@ -1693,6 +1693,22 @@
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
+  }
+ },
+ {
+  "id": "SRGuw2tjMfM",
+  "titulo": "El misterio detrás de los lagos rojos",
+  "fecha": "2026-12-22 01:34",
+  "variante": {
+   "categoria": "naturaleza extrema",
+   "gancho": "peligro o miedo",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 9.0
   }
  }
 ]
