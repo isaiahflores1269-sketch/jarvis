@@ -1,7 +1,7 @@
 {
- "ok": true,
- "nota": "Colchón lleno (3 programados)",
- "actualizado": "2026-12-22T09:16:38+00:00",
+ "ok": false,
+ "nota": "Error: Esquema incompleto",
+ "actualizado": "2026-12-22T20:17:15+00:00",
  "programados": 3,
  "ultimo_largo": "2d8SKtcGLaY"
 }
