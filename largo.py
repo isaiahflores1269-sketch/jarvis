@@ -201,7 +201,7 @@ Mantén 130-165 palabras y el mismo tono y la misma frase final si la tenía. De
 
 def preparar():
     descartados = []
-    for intento in range(3):
+    for intento in range(5):
         d = esquema(descartados)
         print(f"TEMA {intento+1}:", d["titulo"])
         rep = _repetido(d["titulo"])

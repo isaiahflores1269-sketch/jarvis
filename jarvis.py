@@ -284,7 +284,7 @@ def preparar_guion():
     audiencia = contexto_audiencia(estudio_canal())
     var = elegir_variante()
     print("EXPERIMENTO:", var)
-    for tema in range(4):
+    for tema in range(6):
         d = guion(descartados, audiencia, var)
         print(f"TEMA {tema+1}:", d["titulo"])
         rep = es_repetido(d["titulo"]) or mismo_tema(d["titulo"])
