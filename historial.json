@@ -1654,10 +1654,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 27,
+  "vistas": 28,
   "likes": 0,
   "horas": 51,
-  "vph": 0.5
+  "vph": 0.6
  },
  {
   "id": "QcdoHkoPD-k",
@@ -1714,10 +1714,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 161,
+  "vistas": 162,
   "likes": 2,
   "horas": 33,
-  "vph": 4.8
+  "vph": 4.9
  },
  {
   "id": "wSiT2vnnlEo",
@@ -1778,5 +1778,21 @@
   "likes": 0,
   "horas": 15,
   "vph": 0.0
+ },
+ {
+  "id": "oDMPFRHzlEc",
+  "titulo": "La verdad oculta sobre la tumba de Colón",
+  "fecha": "2026-12-23 11:04",
+  "variante": {
+   "categoria": "historia",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 9.0
+  }
  }
 ]
