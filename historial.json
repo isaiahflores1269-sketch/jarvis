@@ -1576,7 +1576,7 @@
   },
   "vistas": 13,
   "likes": 0,
-  "horas": 84,
+  "horas": 87,
   "vph": 0.2
  },
  {
@@ -1596,7 +1596,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 72,
+  "horas": 75,
   "vph": 0.0
  },
  {
@@ -1616,7 +1616,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0
  },
  {
@@ -1636,7 +1636,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 60,
+  "horas": 63,
   "vph": 0.0
  },
  {
@@ -1656,8 +1656,8 @@
   },
   "vistas": 27,
   "likes": 0,
-  "horas": 48,
-  "vph": 0.6
+  "horas": 51,
+  "vph": 0.5
  },
  {
   "id": "QcdoHkoPD-k",
@@ -1676,7 +1676,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -1696,7 +1696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 36,
+  "horas": 39,
   "vph": 0.0
  },
  {
@@ -1716,8 +1716,8 @@
   },
   "vistas": 161,
   "likes": 2,
-  "horas": 31,
-  "vph": 5.3
+  "horas": 33,
+  "vph": 4.8
  },
  {
   "id": "wSiT2vnnlEo",
@@ -1734,9 +1734,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 5,
+  "vistas": 6,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.2
  },
  {
@@ -1756,7 +1756,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -1776,7 +1776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 12,
+  "horas": 15,
   "vph": 0.0
  }
 ]
