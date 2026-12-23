@@ -244,7 +244,7 @@ def _num(x):
         return 0.0
 
 
-_VACIAS = set("el la los las un una unos unas de del al a en y o que tu tus te se su sus es son por para con sin lo le les mas más muy como cada nunca siempre este esta esto ese esa tiene tienen puede pueden hay ser ver tú qué cómo".split())
+_VACIAS = set("el la los las un una unos unas de del al a en y o que tu tus te se su sus es son por para con sin lo le les mas más muy como cada nunca siempre este esta esto ese esa tiene tienen puede pueden hay ser ver tú qué cómo todo todos toda todas creías sobre falso falsa extraño extraña secreto secretos fascinante oculta oculto esconde guarda mundo cosas cosa razón porque sabías".split())
 
 
 def _palabras(t):
