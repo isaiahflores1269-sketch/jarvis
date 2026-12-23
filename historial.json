@@ -1657,7 +1657,7 @@
   "vistas": 28,
   "likes": 0,
   "horas": 51,
-  "vph": 0.6
+  "vph": 0.5
  },
  {
   "id": "QcdoHkoPD-k",
@@ -1716,8 +1716,8 @@
   },
   "vistas": 162,
   "likes": 2,
-  "horas": 33,
-  "vph": 4.9
+  "horas": 34,
+  "vph": 4.8
  },
  {
   "id": "wSiT2vnnlEo",
@@ -1792,6 +1792,22 @@
    "gancho": 6.0,
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
+   "veracidad": 9.0
+  }
+ },
+ {
+  "id": "nebIqUptJy4",
+  "titulo": "La verdad oculta sobre las temibles hienas",
+  "fecha": "2026-12-23 11:16",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
    "veracidad": 9.0
   }
  }

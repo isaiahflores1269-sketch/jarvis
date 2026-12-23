@@ -4,18 +4,9 @@
   "titulo": "El misterio detrás de los lagos rojos",
   "vistas": 162,
   "likes": 2,
-  "horas": 33,
-  "vph": 4.9,
+  "horas": 34,
+  "vph": 4.8,
   "like_ratio": 1.2
- },
- {
-  "id": "cbFHg5qPMPo",
-  "titulo": "Por qué las palomas mueven la cabeza al caminar",
-  "vistas": 28,
-  "likes": 0,
-  "horas": 51,
-  "vph": 0.6,
-  "like_ratio": 0.0
  },
  {
   "id": "vVxP_e43AUg",
@@ -24,6 +15,15 @@
   "likes": 0,
   "horas": 67,
   "vph": 0.6,
+  "like_ratio": 0.0
+ },
+ {
+  "id": "cbFHg5qPMPo",
+  "titulo": "Por qué las palomas mueven la cabeza al caminar",
+  "vistas": 28,
+  "likes": 0,
+  "horas": 51,
+  "vph": 0.5,
   "like_ratio": 0.0
  },
  {
@@ -122,15 +122,6 @@
   "vistas": 1,
   "likes": 0,
   "horas": 75,
-  "vph": 0.0,
-  "like_ratio": 0.0
- },
- {
-  "id": "xo_F-c-uCfM",
-  "titulo": "La razón científica por la que el cielo es azul",
-  "vistas": 1,
-  "likes": 0,
-  "horas": 91,
   "vph": 0.0,
   "like_ratio": 0.0
  }
