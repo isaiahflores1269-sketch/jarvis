@@ -1636,7 +1636,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0
  },
  {
@@ -1656,7 +1656,7 @@
   },
   "vistas": 28,
   "likes": 0,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.5
  },
  {
@@ -1676,7 +1676,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0
  },
  {
@@ -1696,7 +1696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -1714,10 +1714,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 162,
+  "vistas": 166,
   "likes": 2,
-  "horas": 37,
-  "vph": 4.4
+  "horas": 40,
+  "vph": 4.2
  },
  {
   "id": "wSiT2vnnlEo",
@@ -1736,7 +1736,7 @@
   },
   "vistas": 6,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.2
  },
  {
@@ -1756,7 +1756,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -1776,7 +1776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -1793,7 +1793,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 1,
+  "likes": 0,
+  "horas": 6,
+  "vph": 0.2
  },
  {
   "id": "nebIqUptJy4",
@@ -1824,6 +1828,22 @@
    "gancho": 9.0,
    "retencion": 9.0,
    "titulo_miniatura": 8.0,
+   "veracidad": 9.0
+  }
+ },
+ {
+  "id": "ugb4ybhUAkk",
+  "titulo": "Las plantas carnívoras detectan presas con lógica",
+  "fecha": "2026-12-23 17:13",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
    "veracidad": 9.0
   }
  }
