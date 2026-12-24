@@ -4,61 +4,52 @@
   "titulo": "El misterio detrás de los lagos rojos",
   "vistas": 239,
   "likes": 2,
-  "horas": 64,
-  "vph": 3.8,
+  "horas": 67,
+  "vph": 3.6,
   "like_ratio": 0.8
  },
  {
   "id": "ugb4ybhUAkk",
   "titulo": "Las plantas carnívoras detectan presas con lógica",
-  "vistas": 18,
+  "vistas": 21,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.8,
   "like_ratio": 0.0
+ },
+ {
+  "id": "FEqStCfjk8U",
+  "titulo": "El misterio de la verdadera tumba de Cleopatra",
+  "vistas": 2,
+  "likes": 1,
+  "horas": 12,
+  "vph": 0.2,
+  "like_ratio": 50.0
  },
  {
   "id": "wSiT2vnnlEo",
   "titulo": "El animal con más de 25 mil dientes",
   "vistas": 9,
   "likes": 1,
-  "horas": 57,
+  "horas": 60,
   "vph": 0.2,
   "like_ratio": 11.1
  },
  {
   "id": "oDMPFRHzlEc",
   "titulo": "La verdad oculta sobre la tumba de Colón",
-  "vistas": 2,
+  "vistas": 3,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.1,
   "like_ratio": 0.0
- },
- {
-  "id": "Bjus3-pOLQk",
-  "titulo": "Por qué tu sentido del equilibrio reside en el oído interno",
-  "vistas": 10,
-  "likes": 0,
-  "horas": 73,
-  "vph": 0.1,
-  "like_ratio": 0.0
- },
- {
-  "id": "FEqStCfjk8U",
-  "titulo": "El misterio de la verdadera tumba de Cleopatra",
-  "vistas": 0,
-  "likes": 1,
-  "horas": 9,
-  "vph": 0.0,
-  "like_ratio": 0
  },
  {
   "id": "SmEc6EjVg_4",
   "titulo": "La ciencia oculta tras el funcionamiento de los semáforos inteligentes",
   "vistas": 0,
   "likes": 0,
-  "horas": 25,
+  "horas": 28,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -67,7 +58,7 @@
   "titulo": "Tu sentido del gusto es una mentira total",
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -76,7 +67,7 @@
   "titulo": "La verdad oculta sobre las temibles hienas",
   "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -85,7 +76,7 @@
   "titulo": "El árbol que vive más de 4000 años",
   "vistas": 0,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -94,7 +85,7 @@
   "titulo": "Los 8 objetos cotidianos que miden el tiempo con física",
   "vistas": 0,
   "likes": 0,
-  "horas": 49,
+  "horas": 52,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,7 +94,7 @@
   "titulo": "El misterio del mar que brilla de noche",
   "vistas": 2,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -112,7 +103,7 @@
   "titulo": "Todo lo que creías sobre los cuervos es falso",
   "vistas": 0,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0,
   "like_ratio": 0
  }
