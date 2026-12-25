@@ -4,8 +4,17 @@
   "titulo": "Las plantas carnívoras detectan presas con lógica",
   "vistas": 22,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.5,
+  "like_ratio": 0.0
+ },
+ {
+  "id": "wc2D0I2TWS4",
+  "titulo": "El agua helada que desafía la física",
+  "vistas": 2,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.2,
   "like_ratio": 0.0
  },
  {
@@ -13,7 +22,7 @@
   "titulo": "El músculo oculto que esconde tu antebrazo",
   "vistas": 3,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -22,25 +31,16 @@
   "titulo": "El misterio de la verdadera tumba de Cleopatra",
   "vistas": 4,
   "likes": 1,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.1,
   "like_ratio": 25.0
- },
- {
-  "id": "wSiT2vnnlEo",
-  "titulo": "El animal con más de 25 mil dientes",
-  "vistas": 9,
-  "likes": 1,
-  "horas": 78,
-  "vph": 0.1,
-  "like_ratio": 11.1
  },
  {
   "id": "kZYCHORLqvo",
   "titulo": "El secreto oculto detrás de cada parpadeo",
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -49,7 +49,7 @@
   "titulo": "Siete mitos sobre el sistema solar que la ciencia desmiente",
   "vistas": 0,
   "likes": 0,
-  "horas": 22,
+  "horas": 25,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -58,7 +58,7 @@
   "titulo": "La ciencia oculta tras el funcionamiento de los semáforos inteligentes",
   "vistas": 0,
   "likes": 0,
-  "horas": 46,
+  "horas": 49,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -67,7 +67,7 @@
   "titulo": "Tu sentido del gusto es una mentira total",
   "vistas": 1,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -76,7 +76,7 @@
   "titulo": "La verdad oculta sobre las temibles hienas",
   "vistas": 0,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -85,7 +85,7 @@
   "titulo": "La verdad oculta sobre la tumba de Colón",
   "vistas": 2,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -94,7 +94,7 @@
   "titulo": "El árbol que vive más de 4000 años",
   "vistas": 0,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,16 +103,7 @@
   "titulo": "Los 8 objetos cotidianos que miden el tiempo con física",
   "vistas": 1,
   "likes": 0,
-  "horas": 70,
-  "vph": 0.0,
-  "like_ratio": 0.0
- },
- {
-  "id": "GBIv9-RynbA",
-  "titulo": "El misterio del mar que brilla de noche",
-  "vistas": 2,
-  "likes": 0,
-  "horas": 72,
+  "horas": 73,
   "vph": 0.0,
   "like_ratio": 0.0
  }
