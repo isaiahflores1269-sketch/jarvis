@@ -1696,7 +1696,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 72,
+  "horas": 84,
   "vph": 0.0
  },
  {
@@ -1714,10 +1714,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 239,
+  "vistas": 238,
   "likes": 2,
-  "horas": 67,
-  "vph": 3.6
+  "horas": 79,
+  "vph": 3.3
  },
  {
   "id": "wSiT2vnnlEo",
@@ -1736,8 +1736,8 @@
   },
   "vistas": 9,
   "likes": 1,
-  "horas": 60,
-  "vph": 0.2
+  "horas": 72,
+  "vph": 0.1
  },
  {
   "id": "GBIv9-RynbA",
@@ -1756,7 +1756,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 54,
+  "horas": 66,
   "vph": 0.0
  },
  {
@@ -1776,7 +1776,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 60,
   "vph": 0.0
  },
  {
@@ -1796,7 +1796,7 @@
   },
   "vistas": 3,
   "likes": 0,
-  "horas": 33,
+  "horas": 45,
   "vph": 0.1
  },
  {
@@ -1816,7 +1816,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 33,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -1834,9 +1834,9 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 0,
+  "vistas": 1,
   "likes": 0,
-  "horas": 30,
+  "horas": 42,
   "vph": 0.0
  },
  {
@@ -1854,10 +1854,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 21,
+  "vistas": 22,
   "likes": 0,
-  "horas": 27,
-  "vph": 0.8
+  "horas": 39,
+  "vph": 0.6
  },
  {
   "id": "FEqStCfjk8U",
@@ -1874,9 +1874,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 2,
+  "vistas": 4,
   "likes": 1,
-  "horas": 12,
+  "horas": 24,
   "vph": 0.2
  },
  {
@@ -1893,7 +1893,11 @@
    "retencion": 9.0,
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
-  }
+  },
+  "vistas": 2,
+  "likes": 0,
+  "horas": 18,
+  "vph": 0.1
  },
  {
   "id": "kZYCHORLqvo",
@@ -1909,6 +1913,26 @@
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 15,
+  "vph": 0.0
+ },
+ {
+  "id": "wc2D0I2TWS4",
+  "titulo": "El agua helada que desafía la física",
+  "fecha": "2026-12-25 08:09",
+  "variante": {
+   "categoria": "ciencia cotidiana",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 8.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 10.0
   }
  }
 ]
