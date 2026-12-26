@@ -4,17 +4,8 @@
   "titulo": "Las plantas carnívoras detectan presas con lógica",
   "vistas": 22,
   "likes": 0,
-  "horas": 63,
+  "horas": 66,
   "vph": 0.3,
-  "like_ratio": 0.0
- },
- {
-  "id": "wc2D0I2TWS4",
-  "titulo": "El agua helada que desafía la física",
-  "vistas": 4,
-  "likes": 0,
-  "horas": 24,
-  "vph": 0.2,
   "like_ratio": 0.0
  },
  {
@@ -22,7 +13,7 @@
   "titulo": "Los 8 datos sobre el espacio que demuestran la física real",
   "vistas": 2,
   "likes": 0,
-  "horas": 16,
+  "horas": 19,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -31,7 +22,16 @@
   "titulo": "Tus manos esconden un cuarto de tu esqueleto",
   "vistas": 3,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
+  "vph": 0.1,
+  "like_ratio": 0.0
+ },
+ {
+  "id": "wc2D0I2TWS4",
+  "titulo": "El agua helada que desafía la física",
+  "vistas": 4,
+  "likes": 0,
+  "horas": 27,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -40,25 +40,25 @@
   "titulo": "El músculo oculto que esconde tu antebrazo",
   "vistas": 4,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.1,
   "like_ratio": 0.0
  },
  {
   "id": "FEqStCfjk8U",
   "titulo": "El misterio de la verdadera tumba de Cleopatra",
-  "vistas": 4,
+  "vistas": 6,
   "likes": 1,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.1,
-  "like_ratio": 25.0
+  "like_ratio": 16.7
  },
  {
   "id": "T61X59DfuG4",
   "titulo": "El extraño secreto del hielo que te sorprenderá",
   "vistas": 0,
   "likes": 0,
-  "horas": 15,
+  "horas": 18,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -67,7 +67,7 @@
   "titulo": "El diminuto animal que te mata sin dolor",
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -76,7 +76,7 @@
   "titulo": "El secreto oculto detrás de cada parpadeo",
   "vistas": 0,
   "likes": 0,
-  "horas": 39,
+  "horas": 42,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -85,7 +85,7 @@
   "titulo": "Siete mitos sobre el sistema solar que la ciencia desmiente",
   "vistas": 0,
   "likes": 0,
-  "horas": 40,
+  "horas": 43,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -94,7 +94,7 @@
   "titulo": "La ciencia oculta tras el funcionamiento de los semáforos inteligentes",
   "vistas": 0,
   "likes": 0,
-  "horas": 64,
+  "horas": 67,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,7 +103,7 @@
   "titulo": "Tu sentido del gusto es una mentira total",
   "vistas": 1,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -112,7 +112,7 @@
   "titulo": "La verdad oculta sobre las temibles hienas",
   "vistas": 0,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -121,17 +121,8 @@
   "titulo": "La verdad oculta sobre la tumba de Colón",
   "vistas": 2,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0,
   "like_ratio": 0.0
- },
- {
-  "id": "Q6aTBvuymco",
-  "titulo": "El árbol que vive más de 4000 años",
-  "vistas": 0,
-  "likes": 0,
-  "horas": 84,
-  "vph": 0.0,
-  "like_ratio": 0
  }
 ]
