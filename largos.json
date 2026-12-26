@@ -194,5 +194,19 @@
    "ritmo": 9,
    "titulo_coherente": 10
   }
+ },
+ {
+  "id": "0oJNB3vLWK8",
+  "titulo": "De un cable submarino a internet: cómo los datos cruzan el océano",
+  "publicar": "2026-12-29T16:00:00+00:00",
+  "duracion": 370,
+  "fecha_creado": "2026-12-26 18:30",
+  "formato": "viaje por un tema",
+  "categoria": "tecnología",
+  "revision": {
+   "veracidad": 9,
+   "ritmo": 8,
+   "titulo_coherente": 9
+  }
  }
 ]
