@@ -1796,7 +1796,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 72,
+  "horas": 75,
   "vph": 0.0
  },
  {
@@ -1816,7 +1816,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 72,
+  "horas": 75,
   "vph": 0.0
  },
  {
@@ -1836,7 +1836,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -1856,7 +1856,7 @@
   },
   "vistas": 22,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.3
  },
  {
@@ -1876,7 +1876,7 @@
   },
   "vistas": 6,
   "likes": 1,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.1
  },
  {
@@ -1896,7 +1896,7 @@
   },
   "vistas": 4,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.1
  },
  {
@@ -1916,7 +1916,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -1936,7 +1936,7 @@
   },
   "vistas": 4,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.1
  },
  {
@@ -1956,7 +1956,7 @@
   },
   "vistas": 3,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.1
  },
  {
@@ -1976,7 +1976,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -1996,7 +1996,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -2013,6 +2013,22 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
+  }
+ },
+ {
+  "id": "clto6_XdXHo",
+  "titulo": "La verdad oculta sobre el vacío del espacio",
+  "fecha": "2026-12-26 14:09",
+  "variante": {
+   "categoria": "espacio",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 7.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 9.0
   }
  }
 ]
