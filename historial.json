@@ -1836,7 +1836,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 75,
+  "horas": 78,
   "vph": 0.0
  },
  {
@@ -1854,9 +1854,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 22,
+  "vistas": 23,
   "likes": 0,
-  "horas": 72,
+  "horas": 75,
   "vph": 0.3
  },
  {
@@ -1876,7 +1876,7 @@
   },
   "vistas": 6,
   "likes": 1,
-  "horas": 57,
+  "horas": 60,
   "vph": 0.1
  },
  {
@@ -1896,7 +1896,7 @@
   },
   "vistas": 4,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.1
  },
  {
@@ -1916,7 +1916,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -1936,7 +1936,7 @@
   },
   "vistas": 4,
   "likes": 0,
-  "horas": 33,
+  "horas": 36,
   "vph": 0.1
  },
  {
@@ -1956,7 +1956,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.1
  },
  {
@@ -1976,7 +1976,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -1996,7 +1996,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -2014,10 +2014,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 0,
+  "vistas": 1,
   "likes": 0,
-  "horas": 9,
-  "vph": 0.0
+  "horas": 12,
+  "vph": 0.1
  },
  {
   "id": "clto6_XdXHo",
@@ -2030,6 +2030,22 @@
   },
   "revision": {
    "gancho": 7.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 9.0
+  }
+ },
+ {
+  "id": "Bw4JlRzR0YM",
+  "titulo": "La oscura verdad sobre los delfines",
+  "fecha": "2026-12-26 20:13",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "peligro o miedo",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0

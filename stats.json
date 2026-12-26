@@ -2,10 +2,19 @@
  {
   "id": "ugb4ybhUAkk",
   "titulo": "Las plantas carnívoras detectan presas con lógica",
-  "vistas": 22,
+  "vistas": 23,
   "likes": 0,
-  "horas": 72,
+  "horas": 75,
   "vph": 0.3,
+  "like_ratio": 0.0
+ },
+ {
+  "id": "MxKnw54ebnI",
+  "titulo": "El oscuro secreto de la tumba de Tutankamón",
+  "vistas": 1,
+  "likes": 0,
+  "horas": 12,
+  "vph": 0.1,
   "like_ratio": 0.0
  },
  {
@@ -13,7 +22,7 @@
   "titulo": "Los 8 datos sobre el espacio que demuestran la física real",
   "vistas": 2,
   "likes": 0,
-  "horas": 25,
+  "horas": 28,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -22,7 +31,7 @@
   "titulo": "Tus manos esconden un cuarto de tu esqueleto",
   "vistas": 2,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -31,7 +40,7 @@
   "titulo": "El agua helada que desafía la física",
   "vistas": 4,
   "likes": 0,
-  "horas": 33,
+  "horas": 36,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -40,7 +49,7 @@
   "titulo": "El músculo oculto que esconde tu antebrazo",
   "vistas": 4,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -49,25 +58,16 @@
   "titulo": "El misterio de la verdadera tumba de Cleopatra",
   "vistas": 6,
   "likes": 1,
-  "horas": 57,
+  "horas": 60,
   "vph": 0.1,
   "like_ratio": 16.7
- },
- {
-  "id": "MxKnw54ebnI",
-  "titulo": "El oscuro secreto de la tumba de Tutankamón",
-  "vistas": 0,
-  "likes": 0,
-  "horas": 9,
-  "vph": 0.0,
-  "like_ratio": 0
  },
  {
   "id": "T61X59DfuG4",
   "titulo": "El extraño secreto del hielo que te sorprenderá",
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -76,7 +76,7 @@
   "titulo": "El diminuto animal que te mata sin dolor",
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -85,7 +85,7 @@
   "titulo": "El secreto oculto detrás de cada parpadeo",
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -94,7 +94,7 @@
   "titulo": "Siete mitos sobre el sistema solar que la ciencia desmiente",
   "vistas": 0,
   "likes": 0,
-  "horas": 49,
+  "horas": 52,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,7 +103,7 @@
   "titulo": "La ciencia oculta tras el funcionamiento de los semáforos inteligentes",
   "vistas": 0,
   "likes": 0,
-  "horas": 73,
+  "horas": 76,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -112,7 +112,7 @@
   "titulo": "Tu sentido del gusto es una mentira total",
   "vistas": 1,
   "likes": 0,
-  "horas": 75,
+  "horas": 78,
   "vph": 0.0,
   "like_ratio": 0.0
  }
