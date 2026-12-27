@@ -1,97 +1,96 @@
 {
  "pesos": {
   "categoria": {
-   "animales": 1.9,
-   "cuerpo humano": 1.02,
-   "espacio": 1.17,
-   "historia": 0.5,
-   "ciencia cotidiana": 0.53,
+   "animales": 1.52,
+   "cuerpo humano": 1.0,
+   "espacio": 1.29,
+   "historia": 0.48,
+   "ciencia cotidiana": 0.52,
    "tecnología": 0.3,
-   "naturaleza extrema": 1.44,
-   "misterios sin resolver": 0.97
+   "naturaleza extrema": 1.33,
+   "misterios sin resolver": 1.25
   },
   "gancho": {
-   "afirmación impactante": 0.8,
-   "dato con número sorprendente": 0.84,
-   "reto al espectador (apuesto a que no sabías...)": 0.89,
-   "contradicción (todo lo que creías sobre X es falso)": 1.46,
-   "peligro o miedo": 1.04
+   "afirmación impactante": 0.88,
+   "dato con número sorprendente": 0.73,
+   "reto al espectador (apuesto a que no sabías...)": 0.99,
+   "contradicción (todo lo que creías sobre X es falso)": 1.32,
+   "peligro o miedo": 1.06
   },
   "voz": {
-   "es-ES-AlvaroNeural": 0.71,
-   "es-ES-ElviraNeural": 1.22
+   "es-ES-AlvaroNeural": 0.72,
+   "es-ES-ElviraNeural": 1.2
   }
  },
  "lecciones": [
-  "Prioriza la voz es-ES-ElviraNeural frente a es-ES-AlvaroNeural, ya que domina abrumadoramente en el top de rendimiento frente a los peores.",
-  "Evita la categoría de tecnología y cuerpo humano con 0.0 vistas/h; céntrate en animales, naturaleza extrema y misterios sin resolver.",
-  "Utiliza ganchos de contradicción ('todo lo que creías sobre X es falso') y datos con números sorprendentes, que encabezan los mejores resultados.",
-  "No uses el gancho de 'reto al espectador' (apuesto a que no sabías...) con la voz de AlvaroNeural, ya que genera 0 vistas en múltiples ocasiones.",
-  "Mantén los títulos centrados en curiosidades biológicas cotidianas o fenómenos extraños de la naturaleza, que atraen mayor retención inicial.",
-  "Aprovecha las dudas directas de los comentarios de la audiencia para crear nuevos temas virales con interés ya validado."
+  "Prioriza la voz 'es-ES-ElviraNeural', ya que domina casi por completo el top de mejores vídeos, mientras que 'es-ES-AlvaroNeural' predomina en los peores.",
+  "Utiliza ganchos basados en 'dato con número sorprendente' o 'peligro o miedo', ya que generan las tasas de vistas por hora más altas.",
+  "Evita usar en exceso el gancho de 'contradicción (todo lo que creías sobre X es falso)' con la voz de Álvaro, ya que ha demostrado un rendimiento de 0.0 vistas/h en múltiples ocasiones.",
+  "Enfoca los temas en el cuerpo humano, misterios cotidianos extraños y espacio, alejándote de enfoques genéricos sobre animales o naturaleza que ya han fallado.",
+  "Incorpora los datos curiosos específicos y las correcciones que los usuarios aportan en la sección de comentarios para crear nuevo contenido validado por la audiencia."
  ],
  "ideas": [
   {
-   "tema": "Por qué los flamencos pierden su color rosa en cautiverio y cómo lo recuperan",
+   "tema": "Por qué los flamencos rosados pierden su color en cautiverio",
    "categoria": "animales",
    "gancho": "contradicción (todo lo que creías sobre X es falso)",
    "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "El verdadero peligro real de los satélites basura acumulados en la órbita terrestre",
+   "tema": "El peligro real de la basura espacial acumulada orbitando la Tierra",
    "categoria": "espacio",
    "gancho": "peligro o miedo",
    "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "Por qué las palomas siempre mueven la cabeza extrañamente al caminar",
-   "categoria": "animales",
+   "tema": "Lo que le pasa a tu cerebro cuando te mareas por culpa del cerebelo",
+   "categoria": "cuerpo humano",
    "gancho": "dato con número sorprendente",
    "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "El misterio de los lagos que se vuelven completamente rojos de la noche a la mañana",
-   "categoria": "naturaleza extrema",
-   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "tema": "Por qué tus ojos parpadean exactamente 15.000 veces al día",
+   "categoria": "cuerpo humano",
+   "gancho": "dato con número sorprendente",
    "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "Qué sucede exactamente en tu cerebro cuando sientes mareos o vértigo repentino",
-   "categoria": "cuerpo humano",
+   "tema": "El misterio de las mareas bioluminiscentes que encienden las playas",
+   "categoria": "naturaleza extrema",
    "gancho": "afirmación impactante",
    "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "El animal marino inmortal que desafía todas las leyes de la biología",
-   "categoria": "naturaleza extrema",
-   "gancho": "dato con número sorprendente",
-   "voz": "es-ES-ElviraNeural"
-  },
-  {
-   "tema": "Por qué los gatos caen siempre de pie desafiando la física básica",
-   "categoria": "animales",
-   "gancho": "contradicción (todo lo que creías sobre X es falso)",
-   "voz": "es-ES-ElviraNeural"
-  },
-  {
-   "tema": "El extraño fenómeno por el cual algunas plantas carnívoras pueden contar",
+   "tema": "El árbol más antiguo del planeta y por qué es imposible de matar",
    "categoria": "naturaleza extrema",
    "gancho": "reto al espectador (apuesto a que no sabías...)",
    "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "Por qué el océano profundo esconde criaturas que brillan en la oscuridad total",
-   "categoria": "naturaleza extrema",
+   "tema": "La verdad prohibida sobre la verdadera ubicación de la tumba de Colón",
+   "categoria": "historia",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  {
+   "tema": "El parásito microscópico letal que habita en el agua dulce",
+   "categoria": "animales",
    "gancho": "peligro o miedo",
    "voz": "es-ES-ElviraNeural"
   },
   {
-   "tema": "La verdadera razón por la cual los cuervos pueden reconocer rostros humanos y recordar rencores",
-   "categoria": "animales",
+   "tema": "Por qué el hielo cruje de esa forma tan extraña al sacarlo del congelador",
+   "categoria": "ciencia cotidiana",
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  {
+   "tema": "La razón científica por la que tu lengua es capaz de mentirle a tu cerebro",
+   "categoria": "cuerpo humano",
    "gancho": "contradicción (todo lo que creías sobre X es falso)",
    "voz": "es-ES-ElviraNeural"
   }
  ],
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-27",
  "fuente": "estudio manual 17/11: 13 Shorts, vistas/hora"
 }

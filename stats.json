@@ -4,8 +4,8 @@
   "titulo": "El fenómeno físico por el cual las estatuas de piedra se desgastan más",
   "vistas": 10,
   "likes": 0,
-  "horas": 28,
-  "vph": 0.4,
+  "horas": 30,
+  "vph": 0.3,
   "like_ratio": 0.0
  },
  {
@@ -13,7 +13,7 @@
   "titulo": "El oscuro secreto de la tumba de Tutankamón",
   "vistas": 6,
   "likes": 0,
-  "horas": 36,
+  "horas": 38,
   "vph": 0.2,
   "like_ratio": 0.0
  },
@@ -22,16 +22,25 @@
   "titulo": "El agua helada que desafía la física",
   "vistas": 5,
   "likes": 0,
-  "horas": 60,
+  "horas": 62,
   "vph": 0.1,
   "like_ratio": 0.0
+ },
+ {
+  "id": "ux4uhjVbfZU",
+  "titulo": "Cómo funciona el sistema GPS de tu teléfono móvil paso a paso",
+  "vistas": 0,
+  "likes": 0,
+  "horas": 6,
+  "vph": 0.0,
+  "like_ratio": 0
  },
  {
   "id": "tdUABYaTtQw",
   "titulo": "El misterio final de los anillos de Saturno",
   "vistas": 0,
   "likes": 0,
-  "horas": 12,
+  "horas": 14,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -40,7 +49,7 @@
   "titulo": "La oscura verdad sobre los delfines",
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 26,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -49,7 +58,7 @@
   "titulo": "La verdad oculta sobre el vacío del espacio",
   "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 32,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -58,7 +67,7 @@
   "titulo": "El extraño secreto del hielo que te sorprenderá",
   "vistas": 0,
   "likes": 0,
-  "horas": 51,
+  "horas": 53,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -67,7 +76,7 @@
   "titulo": "Los 8 datos sobre el espacio que demuestran la física real",
   "vistas": 2,
   "likes": 0,
-  "horas": 52,
+  "horas": 54,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -76,7 +85,7 @@
   "titulo": "El diminuto animal que te mata sin dolor",
   "vistas": 0,
   "likes": 0,
-  "horas": 54,
+  "horas": 56,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -85,7 +94,7 @@
   "titulo": "Tus manos esconden un cuarto de tu esqueleto",
   "vistas": 2,
   "likes": 0,
-  "horas": 57,
+  "horas": 59,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -94,7 +103,7 @@
   "titulo": "El secreto oculto detrás de cada parpadeo",
   "vistas": 0,
   "likes": 0,
-  "horas": 75,
+  "horas": 77,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,7 +112,7 @@
   "titulo": "Siete mitos sobre el sistema solar que la ciencia desmiente",
   "vistas": 0,
   "likes": 0,
-  "horas": 76,
+  "horas": 78,
   "vph": 0.0,
   "like_ratio": 0
  }
