@@ -1896,7 +1896,7 @@
   },
   "vistas": 4,
   "likes": 0,
-  "horas": 75,
+  "horas": 78,
   "vph": 0.1
  },
  {
@@ -1916,7 +1916,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 72,
+  "horas": 75,
   "vph": 0.0
  },
  {
@@ -1936,7 +1936,7 @@
   },
   "vistas": 5,
   "likes": 0,
-  "horas": 57,
+  "horas": 60,
   "vph": 0.1
  },
  {
@@ -1956,7 +1956,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.0
  },
  {
@@ -1976,7 +1976,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0
  },
  {
@@ -1996,7 +1996,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -2016,7 +2016,7 @@
   },
   "vistas": 6,
   "likes": 0,
-  "horas": 33,
+  "horas": 36,
   "vph": 0.2
  },
  {
@@ -2036,7 +2036,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -2056,7 +2056,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -2076,7 +2076,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 9,
+  "horas": 12,
   "vph": 0.0
  },
  {
@@ -2092,6 +2092,22 @@
    "gancho": 9.0,
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
+   "veracidad": 9.0
+  }
+ },
+ {
+  "id": "vfeI3t5z4SA",
+  "titulo": "La verdad oculta sobre la Torre de Pisa",
+  "fecha": "2026-12-27 19:59",
+  "variante": {
+   "categoria": "historia",
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 4.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 8.0,
    "veracidad": 9.0
   }
  }
