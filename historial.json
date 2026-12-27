@@ -1876,7 +1876,7 @@
   },
   "vistas": 6,
   "likes": 1,
-  "horas": 78,
+  "horas": 81,
   "vph": 0.1
  },
  {
@@ -1896,7 +1896,7 @@
   },
   "vistas": 4,
   "likes": 0,
-  "horas": 72,
+  "horas": 75,
   "vph": 0.1
  },
  {
@@ -1916,7 +1916,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -1936,7 +1936,7 @@
   },
   "vistas": 5,
   "likes": 0,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.1
  },
  {
@@ -1956,7 +1956,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0
  },
  {
@@ -1976,7 +1976,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -1996,7 +1996,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -2016,7 +2016,7 @@
   },
   "vistas": 6,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.2
  },
  {
@@ -2036,7 +2036,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -2056,7 +2056,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -2070,6 +2070,26 @@
   },
   "revision": {
    "gancho": 8.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 9.0
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.0
+ },
+ {
+  "id": "pJQQnGJ1toY",
+  "titulo": "El verdadero centro de la Tierra",
+  "fecha": "2026-12-27 17:09",
+  "variante": {
+   "categoria": "espacio",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
