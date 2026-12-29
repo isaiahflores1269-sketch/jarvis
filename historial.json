@@ -1996,7 +1996,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 75,
+  "horas": 81,
   "vph": 0.0
  },
  {
@@ -2016,7 +2016,7 @@
   },
   "vistas": 6,
   "likes": 0,
-  "horas": 60,
+  "horas": 66,
   "vph": 0.1
  },
  {
@@ -2036,7 +2036,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 54,
+  "horas": 60,
   "vph": 0.0
  },
  {
@@ -2056,7 +2056,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 54,
   "vph": 0.0
  },
  {
@@ -2076,8 +2076,8 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 36,
-  "vph": 0.1
+  "horas": 42,
+  "vph": 0.0
  },
  {
   "id": "pJQQnGJ1toY",
@@ -2094,9 +2094,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 5,
+  "vistas": 6,
   "likes": 0,
-  "horas": 27,
+  "horas": 33,
   "vph": 0.2
  },
  {
@@ -2116,7 +2116,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 31,
   "vph": 0.0
  },
  {
@@ -2136,7 +2136,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 12,
+  "horas": 18,
   "vph": 0.0
  },
  {
@@ -2156,7 +2156,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 9,
+  "horas": 15,
   "vph": 0.0
  },
  {
@@ -2173,7 +2173,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 12,
+  "vph": 0.0
  },
  {
   "id": "cxnkNhdCPbw",
@@ -2189,7 +2193,11 @@
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 2,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.2
  },
  {
   "id": "UZh_K8JiHqk",
@@ -2205,6 +2213,26 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 6,
+  "vph": 0.0
+ },
+ {
+  "id": "k82NNzup44w",
+  "titulo": "El secreto detrás del color de los flamencos",
+  "fecha": "2026-12-29 02:33",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 10.0
   }
  }
 ]
