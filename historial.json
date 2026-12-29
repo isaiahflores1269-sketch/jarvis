@@ -2076,7 +2076,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 57,
+  "horas": 60,
   "vph": 0.0
  },
  {
@@ -2096,7 +2096,7 @@
   },
   "vistas": 7,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.1
  },
  {
@@ -2116,7 +2116,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -2136,7 +2136,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 33,
+  "horas": 36,
   "vph": 0.0
  },
  {
@@ -2156,7 +2156,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.0
  },
  {
@@ -2176,7 +2176,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -2196,7 +2196,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.1
  },
  {
@@ -2216,7 +2216,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -2236,7 +2236,7 @@
   },
   "vistas": 3,
   "likes": 0,
-  "horas": 15,
+  "horas": 18,
   "vph": 0.2
  },
  {
@@ -2256,7 +2256,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 9,
+  "horas": 12,
   "vph": 0.0
  },
  {
@@ -2289,6 +2289,22 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
+  }
+ },
+ {
+  "id": "siNWe15GM5Y",
+  "titulo": "Por qué tu gato es capaz de pasar por cualquier lado",
+  "fecha": "2026-12-29 20:11",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 9.0
   }
  }
 ]
