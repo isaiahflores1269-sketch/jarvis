@@ -2036,7 +2036,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 69,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -2056,7 +2056,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 63,
+  "horas": 66,
   "vph": 0.0
  },
  {
@@ -2076,7 +2076,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.0
  },
  {
@@ -2096,7 +2096,7 @@
   },
   "vistas": 7,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.2
  },
  {
@@ -2116,7 +2116,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 39,
+  "horas": 42,
   "vph": 0.0
  },
  {
@@ -2136,7 +2136,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -2156,7 +2156,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -2176,7 +2176,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -2196,7 +2196,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.1
  },
  {
@@ -2216,7 +2216,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 15,
+  "horas": 18,
   "vph": 0.0
  },
  {
@@ -2236,8 +2236,8 @@
   },
   "vistas": 3,
   "likes": 0,
-  "horas": 9,
-  "vph": 0.4
+  "horas": 12,
+  "vph": 0.3
  },
  {
   "id": "UGzNhUZp2oU",
@@ -2253,6 +2253,22 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
+  }
+ },
+ {
+  "id": "YV-U6FXUTMA",
+  "titulo": "Tu cerebro borra casi todo lo que ves hoy",
+  "fecha": "2026-12-29 14:09",
+  "variante": {
+   "categoria": "cuerpo humano",
+   "gancho": "dato con número sorprendente",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 10.0
   }
  }
 ]
