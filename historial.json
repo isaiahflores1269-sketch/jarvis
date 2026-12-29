@@ -2056,7 +2056,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0
  },
  {
@@ -2076,7 +2076,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.0
  },
  {
@@ -2096,8 +2096,8 @@
   },
   "vistas": 7,
   "likes": 0,
-  "horas": 45,
-  "vph": 0.2
+  "horas": 48,
+  "vph": 0.1
  },
  {
   "id": "vfeI3t5z4SA",
@@ -2116,7 +2116,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -2136,7 +2136,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.0
  },
  {
@@ -2156,7 +2156,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -2176,7 +2176,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -2196,7 +2196,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.1
  },
  {
@@ -2216,7 +2216,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -2236,8 +2236,8 @@
   },
   "vistas": 3,
   "likes": 0,
-  "horas": 12,
-  "vph": 0.3
+  "horas": 15,
+  "vph": 0.2
  },
  {
   "id": "UGzNhUZp2oU",
@@ -2253,7 +2253,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.0
  },
  {
   "id": "YV-U6FXUTMA",
@@ -2262,6 +2266,22 @@
   "variante": {
    "categoria": "cuerpo humano",
    "gancho": "dato con número sorprendente",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 9.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 10.0
+  }
+ },
+ {
+  "id": "9An1EdVfghI",
+  "titulo": "Apuesto a que no sabías esto sobre la memoria de tu móvil",
+  "fecha": "2026-12-29 17:14",
+  "variante": {
+   "categoria": "tecnología",
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
    "voz": "es-ES-AlvaroNeural"
   },
   "revision": {

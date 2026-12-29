@@ -4,16 +4,7 @@
   "titulo": "El secreto detrás del color de los flamencos",
   "vistas": 3,
   "likes": 0,
-  "horas": 12,
-  "vph": 0.3,
-  "like_ratio": 0.0
- },
- {
-  "id": "pJQQnGJ1toY",
-  "titulo": "El verdadero centro de la Tierra",
-  "vistas": 7,
-  "likes": 0,
-  "horas": 45,
+  "horas": 15,
   "vph": 0.2,
   "like_ratio": 0.0
  },
@@ -22,7 +13,16 @@
   "titulo": "El secreto oculto en la nariz de tu perro",
   "vistas": 2,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
+  "vph": 0.1,
+  "like_ratio": 0.0
+ },
+ {
+  "id": "pJQQnGJ1toY",
+  "titulo": "El verdadero centro de la Tierra",
+  "vistas": 7,
+  "likes": 0,
+  "horas": 48,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -31,25 +31,25 @@
   "titulo": "Cómo funciona el sistema GPS de tu teléfono móvil paso a paso",
   "vistas": 3,
   "likes": 0,
-  "horas": 46,
+  "horas": 49,
   "vph": 0.1,
   "like_ratio": 0.0
  },
  {
-  "id": "7zhk4ZLt5x4",
-  "titulo": "El fenómeno físico por el cual las estatuas de piedra se desgastan más",
-  "vistas": 10,
+  "id": "UGzNhUZp2oU",
+  "titulo": "El peligro invisible que viaja a gran velocidad",
+  "vistas": 0,
   "likes": 0,
-  "horas": 70,
-  "vph": 0.1,
-  "like_ratio": 0.0
+  "horas": 9,
+  "vph": 0.0,
+  "like_ratio": 0
  },
  {
   "id": "UZh_K8JiHqk",
   "titulo": "El peligro mortal que se oculta en el agua dulce",
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -58,7 +58,7 @@
   "titulo": "Cómo calculan los científicos la distancia exacta a las estrellas",
   "vistas": 0,
   "likes": 0,
-  "horas": 22,
+  "horas": 25,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -67,7 +67,7 @@
   "titulo": "El secreto mortal de la saliva de murciélago",
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -76,7 +76,7 @@
   "titulo": "Tu móvil mide a qué altura estás",
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -85,7 +85,7 @@
   "titulo": "Por qué tu lengua confunde los sabores",
   "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 33,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -94,7 +94,7 @@
   "titulo": "La verdad oculta sobre la Torre de Pisa",
   "vistas": 0,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -103,7 +103,7 @@
   "titulo": "El misterio final de los anillos de Saturno",
   "vistas": 2,
   "likes": 0,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -112,16 +112,7 @@
   "titulo": "La oscura verdad sobre los delfines",
   "vistas": 0,
   "likes": 0,
-  "horas": 66,
-  "vph": 0.0,
-  "like_ratio": 0
- },
- {
-  "id": "clto6_XdXHo",
-  "titulo": "La verdad oculta sobre el vacío del espacio",
-  "vistas": 0,
-  "likes": 0,
-  "horas": 72,
+  "horas": 69,
   "vph": 0.0,
   "like_ratio": 0
  }
