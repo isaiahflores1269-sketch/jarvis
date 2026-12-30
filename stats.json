@@ -2,46 +2,46 @@
  {
   "id": "cxnkNhdCPbw",
   "titulo": "El secreto oculto en la nariz de tu perro",
-  "vistas": 788,
+  "vistas": 816,
   "likes": 41,
-  "horas": 45,
-  "vph": 17.6,
-  "like_ratio": 5.2
+  "horas": 48,
+  "vph": 17.0,
+  "like_ratio": 5.0
  },
  {
   "id": "siNWe15GM5Y",
   "titulo": "Por qué tu gato es capaz de pasar por cualquier lado",
   "vistas": 22,
   "likes": 0,
-  "horas": 18,
-  "vph": 1.2,
+  "horas": 21,
+  "vph": 1.1,
   "like_ratio": 0.0
+ },
+ {
+  "id": "UGzNhUZp2oU",
+  "titulo": "El peligro invisible que viaja a gran velocidad",
+  "vistas": 27,
+  "likes": 1,
+  "horas": 33,
+  "vph": 0.8,
+  "like_ratio": 3.7
  },
  {
   "id": "9An1EdVfghI",
   "titulo": "Apuesto a que no sabías esto sobre la memoria de tu móvil",
   "vistas": 17,
   "likes": 1,
-  "horas": 21,
-  "vph": 0.8,
+  "horas": 24,
+  "vph": 0.7,
   "like_ratio": 5.9
- },
- {
-  "id": "UGzNhUZp2oU",
-  "titulo": "El peligro invisible que viaja a gran velocidad",
-  "vistas": 24,
-  "likes": 1,
-  "horas": 30,
-  "vph": 0.8,
-  "like_ratio": 4.2
  },
  {
   "id": "osvNejEnKvE",
   "titulo": "Tu móvil mide a qué altura estás",
   "vistas": 18,
   "likes": 0,
-  "horas": 51,
-  "vph": 0.4,
+  "horas": 54,
+  "vph": 0.3,
   "like_ratio": 0.0
  },
  {
@@ -49,8 +49,8 @@
   "titulo": "El secreto detrás del color de los flamencos",
   "vistas": 9,
   "likes": 0,
-  "horas": 36,
-  "vph": 0.3,
+  "horas": 39,
+  "vph": 0.2,
   "like_ratio": 0.0
  },
  {
@@ -58,7 +58,7 @@
   "titulo": "Tu ordenador usa la física cuántica",
   "vistas": 1,
   "likes": 0,
-  "horas": 13,
+  "horas": 16,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -67,7 +67,7 @@
   "titulo": "Tu cerebro borra casi todo lo que ves hoy",
   "vistas": 2,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -76,7 +76,7 @@
   "titulo": "El peligro mortal que se oculta en el agua dulce",
   "vistas": 3,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -85,7 +85,7 @@
   "titulo": "De un cable submarino a internet: cómo los datos cruzan el océano",
   "vistas": 0,
   "likes": 0,
-  "horas": 22,
+  "horas": 25,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -94,7 +94,7 @@
   "titulo": "Cómo calculan los científicos la distancia exacta a las estrellas",
   "vistas": 1,
   "likes": 0,
-  "horas": 46,
+  "horas": 49,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -103,25 +103,7 @@
   "titulo": "El secreto mortal de la saliva de murciélago",
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
-  "vph": 0.0,
-  "like_ratio": 0
- },
- {
-  "id": "lmcFAr8e3NY",
-  "titulo": "Por qué tu lengua confunde los sabores",
-  "vistas": 0,
-  "likes": 0,
-  "horas": 54,
-  "vph": 0.0,
-  "like_ratio": 0
- },
- {
-  "id": "vfeI3t5z4SA",
-  "titulo": "La verdad oculta sobre la Torre de Pisa",
-  "vistas": 0,
-  "likes": 0,
-  "horas": 66,
+  "horas": 51,
   "vph": 0.0,
   "like_ratio": 0
  }
