@@ -2096,7 +2096,7 @@
   },
   "vistas": 7,
   "likes": 0,
-  "horas": 51,
+  "horas": 56,
   "vph": 0.1
  },
  {
@@ -2116,7 +2116,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 53,
   "vph": 0.0
  },
  {
@@ -2136,7 +2136,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 36,
+  "horas": 41,
   "vph": 0.0
  },
  {
@@ -2154,10 +2154,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 0,
-  "likes": 0,
-  "horas": 33,
-  "vph": 0.0
+  "vistas": 15,
+  "likes": 1,
+  "horas": 38,
+  "vph": 0.4
  },
  {
   "id": "q4Dxr0UIdsE",
@@ -2176,7 +2176,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 30,
+  "horas": 34,
   "vph": 0.0
  },
  {
@@ -2194,10 +2194,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 2,
-  "likes": 0,
-  "horas": 27,
-  "vph": 0.1
+  "vistas": 452,
+  "likes": 26,
+  "horas": 32,
+  "vph": 14.3
  },
  {
   "id": "UZh_K8JiHqk",
@@ -2214,10 +2214,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 0,
+  "vistas": 3,
   "likes": 0,
-  "horas": 24,
-  "vph": 0.0
+  "horas": 29,
+  "vph": 0.1
  },
  {
   "id": "k82NNzup44w",
@@ -2234,10 +2234,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 3,
+  "vistas": 6,
   "likes": 0,
-  "horas": 18,
-  "vph": 0.2
+  "horas": 22,
+  "vph": 0.3
  },
  {
   "id": "UGzNhUZp2oU",
@@ -2254,10 +2254,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 0,
-  "likes": 0,
-  "horas": 12,
-  "vph": 0.0
+  "vistas": 19,
+  "likes": 1,
+  "horas": 17,
+  "vph": 1.1
  },
  {
   "id": "YV-U6FXUTMA",
@@ -2273,7 +2273,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 11,
+  "vph": 0.0
  },
  {
   "id": "9An1EdVfghI",
@@ -2289,7 +2293,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
-  }
+  },
+  "vistas": 12,
+  "likes": 0,
+  "horas": 8,
+  "vph": 1.6
  },
  {
   "id": "siNWe15GM5Y",
@@ -2304,6 +2312,22 @@
    "gancho": 6.0,
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
+   "veracidad": 9.0
+  }
+ },
+ {
+  "id": "aclZMqrVC90",
+  "titulo": "Tu ordenador usa la física cuántica",
+  "fecha": "2026-12-30 00:51",
+  "variante": {
+   "categoria": "tecnología",
+   "gancho": "afirmación impactante",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 8.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 8.0,
    "veracidad": 9.0
   }
  }
