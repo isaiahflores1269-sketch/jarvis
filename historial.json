@@ -2096,7 +2096,7 @@
   },
   "vistas": 7,
   "likes": 0,
-  "horas": 56,
+  "horas": 63,
   "vph": 0.1
  },
  {
@@ -2116,7 +2116,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 53,
+  "horas": 60,
   "vph": 0.0
  },
  {
@@ -2136,7 +2136,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 41,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -2154,9 +2154,9 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 15,
-  "likes": 1,
-  "horas": 38,
+  "vistas": 18,
+  "likes": 0,
+  "horas": 45,
   "vph": 0.4
  },
  {
@@ -2176,7 +2176,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 34,
+  "horas": 42,
   "vph": 0.0
  },
  {
@@ -2194,10 +2194,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 452,
-  "likes": 26,
-  "horas": 32,
-  "vph": 14.3
+  "vistas": 784,
+  "likes": 40,
+  "horas": 39,
+  "vph": 20.2
  },
  {
   "id": "UZh_K8JiHqk",
@@ -2216,7 +2216,7 @@
   },
   "vistas": 3,
   "likes": 0,
-  "horas": 29,
+  "horas": 36,
   "vph": 0.1
  },
  {
@@ -2234,9 +2234,9 @@
    "titulo_miniatura": 8.0,
    "veracidad": 10.0
   },
-  "vistas": 6,
+  "vistas": 9,
   "likes": 0,
-  "horas": 22,
+  "horas": 30,
   "vph": 0.3
  },
  {
@@ -2254,10 +2254,10 @@
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
   },
-  "vistas": 19,
+  "vistas": 24,
   "likes": 1,
-  "horas": 17,
-  "vph": 1.1
+  "horas": 24,
+  "vph": 1.0
  },
  {
   "id": "YV-U6FXUTMA",
@@ -2274,10 +2274,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 0,
+  "vistas": 2,
   "likes": 0,
-  "horas": 11,
-  "vph": 0.0
+  "horas": 18,
+  "vph": 0.1
  },
  {
   "id": "9An1EdVfghI",
@@ -2294,10 +2294,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 12,
-  "likes": 0,
-  "horas": 8,
-  "vph": 1.6
+  "vistas": 17,
+  "likes": 1,
+  "horas": 15,
+  "vph": 1.1
  },
  {
   "id": "siNWe15GM5Y",
@@ -2313,7 +2313,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 22,
+  "likes": 0,
+  "horas": 12,
+  "vph": 1.8
  },
  {
   "id": "aclZMqrVC90",
@@ -2329,6 +2333,10 @@
    "retencion": 9.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 1,
+  "likes": 0,
+  "horas": 7,
+  "vph": 0.1
  }
 ]
