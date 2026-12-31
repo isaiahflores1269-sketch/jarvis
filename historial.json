@@ -2236,7 +2236,7 @@
   },
   "vistas": 6,
   "likes": 0,
-  "horas": 60,
+  "horas": 63,
   "vph": 0.1
  },
  {
@@ -2256,7 +2256,7 @@
   },
   "vistas": 27,
   "likes": 1,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.5
  },
  {
@@ -2276,7 +2276,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0
  },
  {
@@ -2296,7 +2296,7 @@
   },
   "vistas": 19,
   "likes": 1,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.4
  },
  {
@@ -2316,7 +2316,7 @@
   },
   "vistas": 22,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.5
  },
  {
@@ -2336,7 +2336,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 37,
+  "horas": 40,
   "vph": 0.0
  },
  {
@@ -2356,7 +2356,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 27,
+  "horas": 30,
   "vph": 0.0
  },
  {
@@ -2376,7 +2376,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -2396,7 +2396,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -2413,7 +2413,11 @@
    "retencion": 9.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
-  }
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 9,
+  "vph": 0.0
  },
  {
   "id": "WXgKxRwIp2o",
@@ -2445,6 +2449,22 @@
    "retencion": 9.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
+  }
+ },
+ {
+  "id": "FVlp5LXh8uQ",
+  "titulo": "El misterio de la lluvia de sangre en Europa",
+  "fecha": "2026-12-31 17:11",
+  "variante": {
+   "categoria": "naturaleza extrema",
+   "gancho": "dato con número sorprendente",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 10.0
   }
  }
 ]
