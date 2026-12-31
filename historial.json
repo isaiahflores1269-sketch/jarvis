@@ -2176,7 +2176,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 54,
+  "horas": 66,
   "vph": 0.0
  },
  {
@@ -2196,8 +2196,8 @@
   },
   "vistas": 811,
   "likes": 41,
-  "horas": 51,
-  "vph": 15.9
+  "horas": 63,
+  "vph": 12.9
  },
  {
   "id": "UZh_K8JiHqk",
@@ -2216,7 +2216,7 @@
   },
   "vistas": 3,
   "likes": 0,
-  "horas": 48,
+  "horas": 60,
   "vph": 0.1
  },
  {
@@ -2236,7 +2236,7 @@
   },
   "vistas": 6,
   "likes": 0,
-  "horas": 42,
+  "horas": 54,
   "vph": 0.1
  },
  {
@@ -2256,8 +2256,8 @@
   },
   "vistas": 27,
   "likes": 1,
-  "horas": 36,
-  "vph": 0.8
+  "horas": 48,
+  "vph": 0.6
  },
  {
   "id": "YV-U6FXUTMA",
@@ -2276,8 +2276,8 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 30,
-  "vph": 0.1
+  "horas": 42,
+  "vph": 0.0
  },
  {
   "id": "9An1EdVfghI",
@@ -2296,8 +2296,8 @@
   },
   "vistas": 17,
   "likes": 1,
-  "horas": 27,
-  "vph": 0.6
+  "horas": 39,
+  "vph": 0.4
  },
  {
   "id": "siNWe15GM5Y",
@@ -2316,8 +2316,8 @@
   },
   "vistas": 22,
   "likes": 0,
-  "horas": 24,
-  "vph": 0.9
+  "horas": 36,
+  "vph": 0.6
  },
  {
   "id": "aclZMqrVC90",
@@ -2336,8 +2336,8 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 19,
-  "vph": 0.1
+  "horas": 31,
+  "vph": 0.0
  },
  {
   "id": "ulBpc1PD1V8",
@@ -2356,7 +2356,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 9,
+  "horas": 21,
   "vph": 0.0
  },
  {
@@ -2373,7 +2373,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
-  }
+  },
+  "vistas": 1,
+  "likes": 0,
+  "horas": 18,
+  "vph": 0.1
  },
  {
   "id": "3h2tEyGop9s",
@@ -2388,6 +2392,26 @@
    "gancho": 6.0,
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
+   "veracidad": 9.0
+  },
+  "vistas": 0,
+  "likes": 0,
+  "horas": 12,
+  "vph": 0.0
+ },
+ {
+  "id": "Xv4NRMx3AMQ",
+  "titulo": "La verdad sobre la caída de Roma",
+  "fecha": "2026-12-31 08:09",
+  "variante": {
+   "categoria": "historia",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 8.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 8.0,
    "veracidad": 9.0
   }
  }
