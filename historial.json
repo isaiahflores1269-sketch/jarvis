@@ -2196,8 +2196,8 @@
   },
   "vistas": 811,
   "likes": 41,
-  "horas": 63,
-  "vph": 12.9
+  "horas": 66,
+  "vph": 12.3
  },
  {
   "id": "UZh_K8JiHqk",
@@ -2216,8 +2216,8 @@
   },
   "vistas": 3,
   "likes": 0,
-  "horas": 60,
-  "vph": 0.1
+  "horas": 63,
+  "vph": 0.0
  },
  {
   "id": "k82NNzup44w",
@@ -2236,7 +2236,7 @@
   },
   "vistas": 6,
   "likes": 0,
-  "horas": 54,
+  "horas": 57,
   "vph": 0.1
  },
  {
@@ -2256,8 +2256,8 @@
   },
   "vistas": 27,
   "likes": 1,
-  "horas": 48,
-  "vph": 0.6
+  "horas": 51,
+  "vph": 0.5
  },
  {
   "id": "YV-U6FXUTMA",
@@ -2276,7 +2276,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0
  },
  {
@@ -2294,10 +2294,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 17,
+  "vistas": 19,
   "likes": 1,
-  "horas": 39,
-  "vph": 0.4
+  "horas": 42,
+  "vph": 0.5
  },
  {
   "id": "siNWe15GM5Y",
@@ -2316,7 +2316,7 @@
   },
   "vistas": 22,
   "likes": 0,
-  "horas": 36,
+  "horas": 39,
   "vph": 0.6
  },
  {
@@ -2336,7 +2336,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 31,
+  "horas": 34,
   "vph": 0.0
  },
  {
@@ -2356,7 +2356,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -2376,8 +2376,8 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 18,
-  "vph": 0.1
+  "horas": 21,
+  "vph": 0.0
  },
  {
   "id": "3h2tEyGop9s",
@@ -2396,7 +2396,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 12,
+  "horas": 15,
   "vph": 0.0
  },
  {
@@ -2413,6 +2413,22 @@
    "retencion": 9.0,
    "titulo_miniatura": 8.0,
    "veracidad": 9.0
+  }
+ },
+ {
+  "id": "WXgKxRwIp2o",
+  "titulo": "Los extraños secretos de los dientes de tu conejo",
+  "fecha": "2026-12-31 11:10",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "dato con número sorprendente",
+   "voz": "es-ES-ElviraNeural"
+  },
+  "revision": {
+   "gancho": 7.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 9.0,
+   "veracidad": 10.0
   }
  }
 ]
