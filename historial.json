@@ -2196,8 +2196,8 @@
   },
   "vistas": 811,
   "likes": 41,
-  "horas": 66,
-  "vph": 12.3
+  "horas": 69,
+  "vph": 11.8
  },
  {
   "id": "UZh_K8JiHqk",
@@ -2216,7 +2216,7 @@
   },
   "vistas": 3,
   "likes": 0,
-  "horas": 63,
+  "horas": 66,
   "vph": 0.0
  },
  {
@@ -2236,7 +2236,7 @@
   },
   "vistas": 6,
   "likes": 0,
-  "horas": 57,
+  "horas": 60,
   "vph": 0.1
  },
  {
@@ -2256,7 +2256,7 @@
   },
   "vistas": 27,
   "likes": 1,
-  "horas": 51,
+  "horas": 54,
   "vph": 0.5
  },
  {
@@ -2276,7 +2276,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0
  },
  {
@@ -2296,8 +2296,8 @@
   },
   "vistas": 19,
   "likes": 1,
-  "horas": 42,
-  "vph": 0.5
+  "horas": 45,
+  "vph": 0.4
  },
  {
   "id": "siNWe15GM5Y",
@@ -2316,8 +2316,8 @@
   },
   "vistas": 22,
   "likes": 0,
-  "horas": 39,
-  "vph": 0.6
+  "horas": 42,
+  "vph": 0.5
  },
  {
   "id": "aclZMqrVC90",
@@ -2336,7 +2336,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 34,
+  "horas": 37,
   "vph": 0.0
  },
  {
@@ -2356,7 +2356,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0
  },
  {
@@ -2376,7 +2376,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 21,
+  "horas": 24,
   "vph": 0.0
  },
  {
@@ -2396,7 +2396,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 15,
+  "horas": 18,
   "vph": 0.0
  },
  {
@@ -2429,6 +2429,22 @@
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
+  }
+ },
+ {
+  "id": "_PSU3WR3jVw",
+  "titulo": "El error histórico oculto en tu calendario",
+  "fecha": "2026-12-31 14:10",
+  "variante": {
+   "categoria": "historia",
+   "gancho": "contradicción (todo lo que creías sobre X es falso)",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 9.0,
+   "titulo_miniatura": 8.0,
+   "veracidad": 9.0
   }
  }
 ]
