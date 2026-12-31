@@ -264,5 +264,19 @@
    "ritmo": "alto",
    "titulo_coherente": 10
   }
+ },
+ {
+  "id": "wl-fTyvvmo4",
+  "titulo": "Por que las tuberías en forma de S evitan los malos olores en casa",
+  "publicar": "2027-01-03T16:00:00+00:00",
+  "duracion": 363,
+  "fecha_creado": "2026-12-31 20:43",
+  "formato": "explicación a fondo",
+  "categoria": "ciencia cotidiana",
+  "revision": {
+   "veracidad": 10,
+   "ritmo": 9,
+   "titulo_coherente": 10
+  }
  }
 ]
