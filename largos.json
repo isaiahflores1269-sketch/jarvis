@@ -278,5 +278,19 @@
    "ritmo": 9,
    "titulo_coherente": 10
   }
+ },
+ {
+  "id": "AAF8i9peRoQ",
+  "titulo": "De las tarjetas perforadas a los circuitos integrados de silicio",
+  "publicar": "2027-01-04T16:00:00+00:00",
+  "duracion": 391,
+  "fecha_creado": "2027-01-01 21:04",
+  "formato": "viaje por un tema",
+  "categoria": "tecnología",
+  "revision": {
+   "veracidad": 9,
+   "ritmo": 9,
+   "titulo_coherente": 10
+  }
  }
 ]
