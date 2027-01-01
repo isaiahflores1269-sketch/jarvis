@@ -4,8 +4,8 @@
   "titulo": "Los extraños secretos de los dientes de tu conejo",
   "vistas": 12,
   "likes": 0,
-  "horas": 21,
-  "vph": 0.6,
+  "horas": 24,
+  "vph": 0.5,
   "like_ratio": 0.0
  },
  {
@@ -13,8 +13,8 @@
   "titulo": "La oscura verdad de los gladiadores romanos",
   "vistas": 5,
   "likes": 0,
-  "horas": 12,
-  "vph": 0.4,
+  "horas": 15,
+  "vph": 0.3,
   "like_ratio": 0.0
  },
  {
@@ -22,8 +22,8 @@
   "titulo": "Por qué tu gato es capaz de pasar por cualquier lado",
   "vistas": 22,
   "likes": 0,
-  "horas": 60,
-  "vph": 0.4,
+  "horas": 63,
+  "vph": 0.3,
   "like_ratio": 0.0
  },
  {
@@ -31,7 +31,7 @@
   "titulo": "Apuesto a que no sabías esto sobre la memoria de tu móvil",
   "vistas": 19,
   "likes": 1,
-  "horas": 63,
+  "horas": 66,
   "vph": 0.3,
   "like_ratio": 5.3
  },
@@ -40,7 +40,7 @@
   "titulo": "Los 8 edificios históricos que se hunden lentamente cada año",
   "vistas": 1,
   "likes": 0,
-  "horas": 16,
+  "horas": 19,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -49,7 +49,7 @@
   "titulo": "Por qué las cataratas Victoria forman una piscina natural en la cima",
   "vistas": 3,
   "likes": 0,
-  "horas": 40,
+  "horas": 43,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -58,7 +58,7 @@
   "titulo": "El misterio de la lluvia de sangre en Europa",
   "vistas": 0,
   "likes": 0,
-  "horas": 15,
+  "horas": 18,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -67,7 +67,7 @@
   "titulo": "El error histórico oculto en tu calendario",
   "vistas": 0,
   "likes": 0,
-  "horas": 18,
+  "horas": 21,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -76,7 +76,7 @@
   "titulo": "La verdad sobre la caída de Roma",
   "vistas": 0,
   "likes": 0,
-  "horas": 24,
+  "horas": 27,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -85,7 +85,7 @@
   "titulo": "El secreto mortal de la lengua de la jirafa",
   "vistas": 0,
   "likes": 0,
-  "horas": 36,
+  "horas": 39,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -94,7 +94,7 @@
   "titulo": "La verdad sobre las jorobas de los camellos",
   "vistas": 1,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -103,7 +103,7 @@
   "titulo": "Rayos cósmicos destruyen los datos de tu PC",
   "vistas": 0,
   "likes": 0,
-  "horas": 45,
+  "horas": 48,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -112,7 +112,7 @@
   "titulo": "Tu ordenador usa la física cuántica",
   "vistas": 1,
   "likes": 0,
-  "horas": 55,
+  "horas": 58,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -121,7 +121,7 @@
   "titulo": "De un cable submarino a internet: cómo los datos cruzan el océano",
   "vistas": 1,
   "likes": 0,
-  "horas": 64,
+  "horas": 67,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -130,7 +130,7 @@
   "titulo": "Tu cerebro borra casi todo lo que ves hoy",
   "vistas": 2,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.0,
   "like_ratio": 0.0
  }
