@@ -2336,7 +2336,7 @@
   },
   "vistas": 1,
   "likes": 0,
-  "horas": 67,
+  "horas": 72,
   "vph": 0.0
  },
  {
@@ -2356,7 +2356,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 57,
+  "horas": 62,
   "vph": 0.0
  },
  {
@@ -2376,7 +2376,7 @@
   },
   "vistas": 5,
   "likes": 0,
-  "horas": 54,
+  "horas": 59,
   "vph": 0.1
  },
  {
@@ -2396,8 +2396,8 @@
   },
   "vistas": 974,
   "likes": 14,
-  "horas": 48,
-  "vph": 20.3
+  "horas": 53,
+  "vph": 18.5
  },
  {
   "id": "Xv4NRMx3AMQ",
@@ -2416,7 +2416,7 @@
   },
   "vistas": 0,
   "likes": 0,
-  "horas": 36,
+  "horas": 41,
   "vph": 0.0
  },
  {
@@ -2434,10 +2434,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 412,
-  "likes": 5,
-  "horas": 33,
-  "vph": 12.5
+  "vistas": 692,
+  "likes": 8,
+  "horas": 38,
+  "vph": 18.4
  },
  {
   "id": "_PSU3WR3jVw",
@@ -2456,7 +2456,7 @@
   },
   "vistas": 2,
   "likes": 0,
-  "horas": 30,
+  "horas": 35,
   "vph": 0.1
  },
  {
@@ -2474,10 +2474,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
   },
-  "vistas": 0,
+  "vistas": 4,
   "likes": 0,
-  "horas": 27,
-  "vph": 0.0
+  "horas": 32,
+  "vph": 0.1
  },
  {
   "id": "eoU76P42U2c",
@@ -2494,10 +2494,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 563,
-  "likes": 11,
-  "horas": 24,
-  "vph": 23.5
+  "vistas": 587,
+  "likes": 12,
+  "horas": 29,
+  "vph": 20.5
  },
  {
   "id": "AOZ9jhejB9Q",
@@ -2514,10 +2514,10 @@
    "titulo_miniatura": 9.0,
    "veracidad": 9.0
   },
-  "vistas": 38,
+  "vistas": 41,
   "likes": 0,
-  "horas": 9,
-  "vph": 4.2
+  "horas": 14,
+  "vph": 3.0
  },
  {
   "id": "GOOe-VIIMw0",
@@ -2533,7 +2533,11 @@
    "retencion": 8.0,
    "titulo_miniatura": 9.0,
    "veracidad": 10.0
-  }
+  },
+  "vistas": 30,
+  "likes": 1,
+  "horas": 11,
+  "vph": 2.8
  },
  {
   "id": "9nY2U_ot6KQ",
@@ -2548,6 +2552,22 @@
    "gancho": 8.0,
    "retencion": 9.0,
    "titulo_miniatura": 9.0,
+   "veracidad": 9.0
+  }
+ },
+ {
+  "id": "BzaoauHxSZY",
+  "titulo": "Lo que la saliva de tu perro hace en tu piel",
+  "fecha": "2027-01-02 00:49",
+  "variante": {
+   "categoria": "animales",
+   "gancho": "reto al espectador (apuesto a que no sabías...)",
+   "voz": "es-ES-AlvaroNeural"
+  },
+  "revision": {
+   "gancho": 6.0,
+   "retencion": 8.0,
+   "titulo_miniatura": 8.0,
    "veracidad": 9.0
   }
  }
