@@ -4,8 +4,8 @@
   "titulo": "Lo que la saliva de tu perro hace en tu piel",
   "vistas": 810,
   "likes": 11,
-  "horas": 7,
-  "vph": 110.8,
+  "horas": 10,
+  "vph": 78.6,
   "like_ratio": 1.4
  },
  {
@@ -13,35 +13,35 @@
   "titulo": "Los extraños secretos de los dientes de tu conejo",
   "vistas": 889,
   "likes": 9,
-  "horas": 45,
-  "vph": 19.8,
+  "horas": 48,
+  "vph": 18.5,
   "like_ratio": 1.0
- },
- {
-  "id": "eoU76P42U2c",
-  "titulo": "La oscura verdad de los gladiadores romanos",
-  "vistas": 588,
-  "likes": 12,
-  "horas": 36,
-  "vph": 16.4,
-  "like_ratio": 2.0
  },
  {
   "id": "3h2tEyGop9s",
   "titulo": "El secreto mortal de la lengua de la jirafa",
   "vistas": 974,
   "likes": 13,
-  "horas": 60,
-  "vph": 16.3,
+  "horas": 63,
+  "vph": 15.5,
   "like_ratio": 1.3
+ },
+ {
+  "id": "eoU76P42U2c",
+  "titulo": "La oscura verdad de los gladiadores romanos",
+  "vistas": 588,
+  "likes": 12,
+  "horas": 39,
+  "vph": 15.1,
+  "like_ratio": 2.0
  },
  {
   "id": "AOZ9jhejB9Q",
   "titulo": "El peligro invisible que flota sobre tu cabeza",
   "vistas": 45,
   "likes": 0,
-  "horas": 21,
-  "vph": 2.1,
+  "horas": 24,
+  "vph": 1.9,
   "like_ratio": 0.0
  },
  {
@@ -49,8 +49,8 @@
   "titulo": "Por qué parpadeas 15.000 veces al día",
   "vistas": 34,
   "likes": 2,
-  "horas": 18,
-  "vph": 1.9,
+  "horas": 21,
+  "vph": 1.6,
   "like_ratio": 5.9
  },
  {
@@ -58,8 +58,8 @@
   "titulo": "El veneno mortal oculto en tu ropa victoriana",
   "vistas": 3,
   "likes": 0,
-  "horas": 12,
-  "vph": 0.3,
+  "horas": 15,
+  "vph": 0.2,
   "like_ratio": 0.0
  },
  {
@@ -67,7 +67,7 @@
   "titulo": "El misterio de la tinta invisible de la Declaración",
   "vistas": 2,
   "likes": 0,
-  "horas": 16,
+  "horas": 19,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -76,7 +76,7 @@
   "titulo": "El misterio de la lluvia de sangre en Europa",
   "vistas": 4,
   "likes": 0,
-  "horas": 39,
+  "horas": 42,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -85,7 +85,7 @@
   "titulo": "La verdad sobre las jorobas de los camellos",
   "vistas": 5,
   "likes": 0,
-  "horas": 66,
+  "horas": 69,
   "vph": 0.1,
   "like_ratio": 0.0
  },
@@ -94,7 +94,7 @@
   "titulo": "Los 8 edificios históricos que se hunden lentamente cada año",
   "vistas": 1,
   "likes": 0,
-  "horas": 40,
+  "horas": 43,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -103,7 +103,7 @@
   "titulo": "El error histórico oculto en tu calendario",
   "vistas": 2,
   "likes": 0,
-  "horas": 42,
+  "horas": 45,
   "vph": 0.0,
   "like_ratio": 0.0
  },
@@ -112,7 +112,7 @@
   "titulo": "La verdad sobre la caída de Roma",
   "vistas": 0,
   "likes": 0,
-  "horas": 48,
+  "horas": 51,
   "vph": 0.0,
   "like_ratio": 0
  },
@@ -121,17 +121,8 @@
   "titulo": "Por qué las cataratas Victoria forman una piscina natural en la cima",
   "vistas": 3,
   "likes": 0,
-  "horas": 64,
+  "horas": 67,
   "vph": 0.0,
   "like_ratio": 0.0
- },
- {
-  "id": "ulBpc1PD1V8",
-  "titulo": "Rayos cósmicos destruyen los datos de tu PC",
-  "vistas": 0,
-  "likes": 0,
-  "horas": 69,
-  "vph": 0.0,
-  "like_ratio": 0
  }
 ]
